@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 19:15z",
+ "generated": "2026-11-29 19:43z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -243,144 +243,108 @@
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
    {
-    "title": "Data centres are incompatible with renewable energy targets",
-    "url": "https://www.macrobusiness.com.au/2026/11/data-centres-are-incompatible-with-renewable-energy-targets-2/",
-    "domain": "macrobusiness.com.au",
-    "when": "Nov 23 · 03:30z"
+    "title": "OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+    "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+    "domain": "arynews.tv",
+    "when": "Nov 29 · 15:30z"
    },
    {
-    "title": "COP 31 Plants A Big Wet Kiss On Failed Carbon Capture Technology",
-    "url": "https://cleantechnica.com/2026/11/23/cop-31-plants-a-big-wet-kiss-on-failed-carbon-capture-technology/",
-    "domain": "cleantechnica.com",
-    "when": "Nov 23 · 22:30z"
+    "title": "Crude Oil Braces For Volatile Week , OPEC+ Decision & Supply Risks To Drive Prices",
+    "url": "https://www.freepressjournal.in/business/crude-oil-braces-for-volatile-week-opec-decision-supply-risks-to-drive-prices",
+    "domain": "freepressjournal.in",
+    "when": "Nov 29 · 13:15z"
    },
    {
-    "title": "  Iran sees Democrats as weak : Trump links surge in drone , missile attacks to US midterm wins",
-    "url": "https://timesofindia.indiatimes.com/world/us/iran-sees-democrats-as-weak-trump-links-surge-in-drone-missile-attacks-to-us-midterm-wins/articleshow/136086441.cms",
+    "title": "Opec+ fails to agree on key 2027 decisions as rifts emerge",
+    "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
+    "domain": "timeslive.co.za",
+    "when": "Nov 29 · 18:30z"
+   },
+   {
+    "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
+    "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
+    "domain": "insidermonkey.com",
+    "when": "Nov 29 · 16:30z"
+   },
+   {
+    "title": "Iran war to keep OPEC+ oil output unchanged",
+    "url": "https://www.illawarramercury.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+    "domain": "illawarramercury.com.au",
+    "when": "Nov 29 · 12:15z"
+   },
+   {
+    "title": "OPEC+ set to keep oil output unchanged as Iran war persists",
+    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+    "domain": "cnbc.com",
+    "when": "Nov 29 · 14:45z"
+   },
+   {
+    "title": "Opec+ delays review of member oil output capacity , defers 2027 quota decision to June",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms",
     "domain": "timesofindia.indiatimes.com",
-    "when": "Nov 23 · 02:30z"
+    "when": "Nov 29 · 18:45z"
    },
    {
-    "title": "Canadian dollar on its longest daily losing streak in more than a decade",
-    "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-on-its-longest-daily-losing-streak-in-more-than-a/",
-    "domain": "theglobeandmail.com",
-    "when": "Nov 23 · 21:30z"
+    "title": "India Targets 317 GW Thermal Power Capacity By FY36",
+    "url": "https://www.businessworld.in/article/india-targets-317-gw-thermal-power-capacity-by-fy36-635736",
+    "domain": "businessworld.in",
+    "when": "Nov 29 · 10:15z"
    },
    {
-    "title": "BT BIG STORY : India growth story faces a twin squeeze from inflation and the rupee",
-    "url": "https://www.businesstoday.in/latest/economy/story/bt-big-story-indias-growth-story-faces-a-twin-squeeze-from-inflation-and-the-rupee-568837-2026-11-20",
-    "domain": "businesstoday.in",
-    "when": "Nov 23 · 03:30z"
+    "title": "EDITORIAL : The impact of misinformation",
+    "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868604",
+    "domain": "taipeitimes.com",
+    "when": "Nov 29 · 16:45z"
    },
    {
-    "title": "China or Europe ? How Africa can refine its future foreign policy",
-    "url": "https://www.standardmedia.co.ke/opinion/article/2001562876/china-or-europe-how-africa-can-refine-its-future-foreign-policy",
-    "domain": "standardmedia.co.ke",
-    "when": "Nov 23 · 21:30z"
+    "title": "Iran says Strait of Hormuz to remain closed until  enemy  ",
+    "url": "https://www.pakistantoday.com.pk/2026/11/29/iran-says-strait-of-hormuz-to-remain-closed-until-enemy-recognises-strength-unity-of-iranian-nation",
+    "domain": "pakistantoday.com.pk",
+    "when": "Nov 29 · 14:45z"
    },
    {
-    "title": "Central Hudson expects electric supply costs to rise slightly in winter",
-    "url": "https://www.dailyfreeman.com/2026/11/23/central-hudson-expects-electric-supply-costs-to-rise-slightly-in-winter/",
-    "domain": "dailyfreeman.com",
-    "when": "Nov 23 · 21:30z"
-   },
-   {
-    "title": "Investigation is underway following Alabama natural gas pipeline fire",
-    "url": "https://www.apr.org/news/2026-11-22/investigation-is-underway-following-alabama-natural-gas-pipeline-fire",
-    "domain": "apr.org",
-    "when": "Nov 23 · 02:30z"
-   },
-   {
-    "title": "It time for monetary policy in India to act and contain inflationary expectations",
-    "url": "https://www.livemint.com/opinion/online-views/its-time-for-monetary-policy-in-india-to-act-and-contain-inflationary-expectations-11795361112974.html",
-    "domain": "livemint.com",
-    "when": "Nov 23 · 03:30z"
-   },
-   {
-    "title": "Frontier Nuclear and Minerals Inc .: Frontier Nuclear Announces Receipt of Nasdaq Notice Regarding Delayed Filing of Annual Report on Form 20 - F",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70208913-frontier-nuclear-and-minerals-inc-frontier-nuclear-announces-receipt-of-nasdaq-notice-regarding-delayed-filing-of-annual-report-on-form-20-f-296.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Nov 23 · 22:30z"
-   },
-   {
-    "title": "Europe Laments - The COP31 Global Climate Change Assembly Ends Without a Draft Agreement",
-    "url": "https://theconservativetreehouse.com/blog/2026/11/22/europe-laments-the-cop31-global-climate-change-assembly-ends-without-a-draft-agreement/",
-    "domain": "theconservativetreehouse.com",
-    "when": "Nov 23 · 00:30z"
-   },
-   {
-    "title": "How Kim Jong Un gets away with building nukes and ghosting Trump",
-    "url": "https://www.livemint.com/global/how-kim-jong-un-gets-away-with-building-nukes-and-ghosting-trump-11795397191350.html",
-    "domain": "livemint.com",
-    "when": "Nov 23 · 03:30z"
-   },
-   {
-    "title": "GIFT Nifty up 144 pts ; Tata Steel , AESL , Waaree , GMR Airports , IndusInd Bank among stocks in focus",
-    "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-144-points-tata-steel-aesl-waaree-gmr-airports-indusind-bank-among-stocks-in-focus-568965-2026-11-23",
-    "domain": "businesstoday.in",
-    "when": "Nov 23 · 03:30z"
-   },
-   {
-    "title": "Trump blames US voters for ignoring his warnings about Democrats and Iran after midterm elections",
-    "url": "https://aa.com.tr/en/americas/trump-blames-us-voters-for-ignoring-his-warnings-about-democrats-and-iran-after-midterm-elections/4133900",
-    "domain": "aa.com.tr",
-    "when": "Nov 23 · 02:30z"
-   },
-   {
-    "title": "Historic Winner of RRC Seat Wants Faster Permits",
-    "url": "https://www.rigzone.com/news/wire/historic_winner_of_rrc_seat_wants_faster_permits-23-nov-2026-185151-article/",
-    "domain": "rigzone.com",
-    "when": "Nov 23 · 22:30z"
+    "title": "Taiwan referendum backs return to nuclear power , overturns decades - old energy policy",
+    "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwan-referendum-backs-return-to-nuclear-power-overturns-decades-old-energy-policy/articleshow/136261614.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "when": "Nov 29 · 07:30z"
    }
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
    {
-    "title": "An Explosion at a School in Eastern Afghanistan Kills 7 , Wounds More than 90",
-    "url": "https://english.aawsat.com/world/5346541-explosion-school-eastern-afghanistan-kills-7-wounds-more-90",
-    "domain": "english.aawsat.com",
-    "when": "Nov 28 · 12:45z"
+    "title": "Australia urged to go west to spark a green iron boom",
+    "url": "https://www.illawarramercury.com.au/story/9400216/australia-urged-to-go-west-to-spark-a-green-iron-boom/",
+    "domain": "illawarramercury.com.au",
+    "when": "Nov 29 · 18:45z"
    },
    {
-    "title": "Afghan school explosion kills 7 and leaves over 90 injured after blast next door",
-    "url": "https://www.dailystar.co.uk/news/world-news/breaking-afghan-school-explosion-kills-37924850",
-    "domain": "dailystar.co.uk",
-    "when": "Nov 28 · 12:45z"
+    "title": "Explosion at School in Afghanistan Kills 10 , Wounds 110",
+    "url": "https://www.deccanchronicle.com/world/explosion-at-school-in-afghanistan-kills-10-wounds-110-2008988",
+    "domain": "deccanchronicle.com",
+    "when": "Nov 29 · 01:45z"
    },
    {
-    "title": "Black Kos , Week In Review : Black International Authors",
-    "url": "https://www.dailykos.com/stories/2026/11/27/800133923/community/black-kos-week-in-review-black-international-authors/",
-    "domain": "dailykos.com",
-    "when": "Nov 28 · 01:45z"
+    "title": "Afghan school explosion leaves 10 dead | The Arkansas Democrat - Gazette",
+    "url": "https://www.arkansasonline.com/news/2026/nov/29/afghan-school-explosion-leaves-10-dead/",
+    "domain": "arkansasonline.com",
+    "when": "Nov 29 · 13:45z"
    },
    {
-    "title": "10 dead , 110 wounded in Afghanistan school explosion - National",
-    "url": "https://globalnews.ca/news/12170074/afghanistan-school-explosion/",
-    "domain": "globalnews.ca",
-    "when": "Nov 28 · 16:45z"
-   },
-   {
-    "title": "Explosion at school in eastern Afghanistan kills 10 and wounds 110 , mostly children",
-    "url": "https://www.theglobeandmail.com/world/article-explosion-at-school-in-eastern-afghanistan-kills-10-and-wounds-110/",
-    "domain": "theglobeandmail.com",
-    "when": "Nov 28 · 16:45z"
+    "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+    "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+    "domain": "theguardian.com",
+    "when": "Nov 28 · 21:15z"
    },
    {
     "title": "An explosion at a school in eastern Afghanistan kills 10 , wounds 110",
-    "url": "https://wnyc.org/npr/nx-s1-6056284",
-    "domain": "wnyc.org",
-    "when": "Nov 28 · 18:15z"
+    "url": "https://www.chicagotribune.com/2026/11/28/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110/",
+    "domain": "chicagotribune.com",
+    "when": "Nov 28 · 21:15z"
    },
    {
-    "title": "Arab News | An explosion at a school in eastern Afghanistan kills 10 , wounds 110",
-    "url": "https://www.arabnews.com/world/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110-3014390",
-    "domain": "arabnews.com",
-    "when": "Nov 28 · 15:30z"
-   },
-   {
-    "title": "Blast at explosives depot next to school leaves 10 dead and injures dozens more",
-    "url": "https://www.thetelegraphandargus.co.uk/news/national/26771544.blast-explosives-depot-next-school-leaves-10-dead-injures-dozens/",
-    "domain": "thetelegraphandargus.co.uk",
-    "when": "Nov 28 · 15:30z"
+    "title": "Afghan school explosion leaves 10 dead | Northwest Arkansas Democrat - Gazette",
+    "url": "https://www.nwaonline.com/news/2026/nov/29/afghan-school-explosion-leaves-10-dead/",
+    "domain": "nwaonline.com",
+    "when": "Nov 29 · 10:45z"
    }
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
@@ -819,82 +783,76 @@
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
    {
-    "title": "InfraCredit backs GPC N27 . 5bn 10 - year infrastructure bond",
-    "url": "https://punchng.com/infracredit-backs-gpcs-n27-5bn-10-year-infrastructure-bond/",
-    "domain": "punchng.com",
-    "when": "Nov 28 · 16:45z"
+    "title": "Federal Reserve Finds Nearly $1 Trillion in Bank AI Exposure",
+    "url": "https://econotimes.com/Federal-Reserve-Finds-Nearly-1-Trillion-in-Bank-AI-Exposure-1781400",
+    "domain": "econotimes.com",
+    "when": "Nov 28 · 20:30z"
    },
    {
-    "title": "Core Inflation Has Run 0 . 3 % a Month Since August - Here How to Make Your Savings Keep Up",
-    "url": "https://www.aol.com/articles/core-inflation-run-0-3-001300000.html",
+    "title": "The Best 3 Dividend ETFs to Buy for Income in 2027",
+    "url": "https://www.aol.com/articles/best-3-dividend-etfs-buy-110902000.html",
     "domain": "aol.com",
-    "when": "Nov 28 · 01:45z"
+    "when": "Nov 29 · 12:45z"
    },
    {
-    "title": "History Says the Nasdaq Wild Ride Probably Isnt Over . Here the Case for QQQI and Its 14 % Yield . ",
-    "url": "https://www.fool.com/investing/2026/11/27/history-says-nasdaq-wild-ride-isnt-over-heres-case-for-qqqi-14-yield/",
+    "title": "Proven 9 - 10 % Yields To Supercharge Your Early Retirement",
+    "url": "https://seekingalpha.com/article/4972827-proven-9-10-percent-yields-to-supercharge-your-early-retirement",
+    "domain": "seekingalpha.com",
+    "when": "Nov 29 · 14:30z"
+   },
+   {
+    "title": "Michael Burry Stock Tracker Puts Oracle Five - Year Default Risk at 23 % ",
+    "url": "https://econotimes.com/Michael-Burry-Stock-Tracker-Puts-Oracle-s-Five-Year-Default-Risk-at-23-1781431",
+    "domain": "econotimes.com",
+    "when": "Nov 29 · 01:45z"
+   },
+   {
+    "title": "These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year",
+    "url": "https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?source=iedfolrf0000001",
     "domain": "fool.com",
-    "when": "Nov 28 · 02:30z"
+    "when": "Nov 29 · 18:15z"
    },
    {
-    "title": "Arab News | Startup Wrap : Saudi fintech and AI deals headline latest regional startup funding activity",
-    "url": "https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142",
-    "domain": "arabnews.com",
-    "when": "Nov 28 · 12:45z"
+    "title": "BNB Chain Exploit : $5 . 7M Stolen From POTS Money",
+    "url": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/",
+    "domain": "newsbtc.com",
+    "when": "Nov 29 · 13:45z"
    },
    {
-    "title": "BPCL clears Rs 1 . 27 lakh crore AP refinery",
-    "url": "https://dailypioneer.com/business/bpcl-board-approves-rs-127-lakh-crore-andhra-pradesh-refinery-project",
-    "domain": "dailypioneer.com",
-    "when": "Nov 28 · 15:30z"
+    "title": "Here How Many PepsiCo Shares Youd Need for $1 , 000 a Year in Dividends",
+    "url": "https://www.aol.com/articles/heres-many-pepsico-shares-youd-112502000.html",
+    "domain": "aol.com",
+    "when": "Nov 29 · 12:45z"
    },
    {
-    "title": "My First $1 Million : Senior Pastor at a Church , Los Angeles",
-    "url": "https://www.kiplinger.com/personal-finance/my-first-million-81-church-pastor-los-angeles",
-    "domain": "kiplinger.com",
-    "when": "Nov 28 · 18:30z"
+    "title": "UAE raises Dh180 million through debut digital bonds",
+    "url": "https://thearabianpost.com/uae-raises-dh180-million-through-debut-digital-bonds/",
+    "domain": "thearabianpost.com",
+    "when": "Nov 29 · 10:15z"
    },
    {
-    "title": "Weekly Funding Roundup : The startup deals you may have missed in week of November 29",
-    "url": "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-november-29-14090753.html",
-    "domain": "moneycontrol.com",
-    "when": "Nov 28 · 09:45z"
+    "title": "ROSEN , SKILLED INVESTOR COUNSEL , Encourages Barclays PLC Investors ... ",
+    "url": "https://www.pr-inside.com/rosen-skilled-investor-counsel-encourages-barclays-plc-investors-r5248525.htm",
+    "domain": "pr-inside.com",
+    "when": "Nov 29 · 03:30z"
    },
    {
-    "title": "CBN Targets Doubling Private Sector Credit - to - GDP Ratio By 2030",
-    "url": "https://leadership.ng/cbn-targets-doubling-private-sector-credit-to-gdp-ratio-by-2030/",
-    "domain": "leadership.ng",
-    "when": "Nov 27 · 23:45z"
+    "title": "Moneymaxxing explained : 5 ways to make the most of your money",
+    "url": "https://www.fox13now.com/life/money/moneymaxxing-explained-5-ways-to-make-the-most-of-your-money",
+    "domain": "fox13now.com",
+    "when": "Nov 29 · 09:15z"
    },
    {
-    "title": "Musasizi calls for long - term financing to drive Uganda $500bn economy goal – NTV Uganda",
-    "url": "https://ntv.co.ug/news/musasizi-calls-for-long-term-financing-to-drive-ugandas-500bn-economy-goal",
-    "domain": "ntv.co.ug",
-    "when": "Nov 28 · 16:45z"
-   },
-   {
-    "title": "Invest in the Insurers Behind Your Life Policy and Annuity for Passive Income : $90 , 000 Across These 3 Life Insurers Pays More Than $3 , 500 a Year",
-    "url": "https://247wallst.com/investing/2026/11/28/invest-in-the-insurers-behind-your-life-policy-and-annuity-for-passive-income-90000-across-these-3-life-insurers-pays-more-than-3500-a-year/",
-    "domain": "247wallst.com",
-    "when": "Nov 28 · 17:30z"
+    "title": "Wealth Beyond Returns - BW Businessworld",
+    "url": "https://www.businessworld.in/article/wealth-beyond-returns-635739",
+    "domain": "businessworld.in",
+    "when": "Nov 29 · 10:15z"
    },
    {
     "title": "How moneymaxxing can help you manage your finances",
-    "url": "https://www.nbcchicago.com/news/national-international/moneymaxxing-manage-your-finances/4022085/",
-    "domain": "nbcchicago.com",
-    "when": "Nov 28 · 18:30z"
-   },
-   {
-    "title": "How moneymaxxing can help you manage your finances – Winnipeg Free Press",
-    "url": "https://www.winnipegfreepress.com/arts-and-life/life/2026/11/28/how-moneymaxxing-can-help-you-manage-your-finances",
-    "domain": "winnipegfreepress.com",
-    "when": "Nov 28 · 10:45z"
-   },
-   {
-    "title": "Can Spare Change Build Wealth ? What to Know Before Trying Micro - Investing",
-    "url": "https://www.theepochtimes.com/bright/can-spare-change-build-wealth-what-to-know-before-trying-micro-investing-6126900",
-    "domain": "theepochtimes.com",
-    "when": "Nov 28 · 15:45z"
+    "url": "https://www.nbcwashington.com/news/national-international/moneymaxxing-manage-your-finances/4188771/",
+    "domain": "nbcwashington.com",
+    "when": "Nov 29 · 15:15z"
    }
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
