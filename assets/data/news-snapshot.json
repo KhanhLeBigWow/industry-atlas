@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 13:53z",
+ "generated": "2026-12-04 20:06z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -323,94 +323,82 @@
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
    {
-    "title": "When the government becomes a shareholder : How to read a State deal in a mining stock",
-    "url": "http://www.kitco.com/opinion/2026-12-01/when-government-becomes-shareholder-how-read-state-deal-mining-stock",
-    "domain": "kitco.com",
-    "when": "Dec 1 · 21:30z"
+    "title": "PRC Influence in Tajikistan  Green Mineral Sector Growing",
+    "url": "https://jamestown.org/prc-influence-in-tajikistans-green-minerals-sector-growing/",
+    "domain": "jamestown.org",
+    "when": "Dec 4 · 01:30z"
    },
    {
-    "title": "Jeffrey Epstien associate Børge Brende spotted in Fortescue Perth HQ",
-    "url": "https://www.afr.com/rear-window/fortescue-hosts-ex-jeffrey-epstein-associate-20261202-p61itg",
-    "domain": "afr.com",
-    "when": "Dec 1 · 21:30z"
+    "title": "Indonesia discovers over $200 billion in rare earth reserves : Prabowo",
+    "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+    "domain": "cnbc.com",
+    "when": "Dec 4 · 06:15z"
    },
    {
-    "title": "South Africa economy grows 0 . 4 % in third quarter",
-    "url": "https://www.enca.com/business-top-stories/south-africas-economy-grows-04-third-quarter",
-    "domain": "enca.com",
-    "when": "Dec 1 · 11:30z"
+    "title": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
+    "url": "https://www.dailymirror.lk/international/Indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/107-356408",
+    "domain": "dailymirror.lk",
+    "when": "Dec 4 · 03:30z"
    },
    {
-    "title": "Japan is Just  Months  Away From Running Out of a Critical Rare Earth Mineral . Here Why Rare Earths are Becoming AI Biggest Bottleneck . ",
-    "url": "https://247wallst.com/investing/2026/10/21/japan-is-just-months-away-from-running-out-of-a-critical-rare-earth-mineral-heres-why-rare-earths-are-becoming-ais-biggest-bottleneck/",
-    "domain": "247wallst.com",
-    "when": "Dec 1 · 22:30z"
+    "title": "Andrew Forrest : Fortescue chairman pushes real zero agenda with world largest electric ore truck",
+    "url": "https://www.smh.com.au/environment/climate-change/twiggy-forrest-just-built-a-green-energy-grid-big-enough-to-power-perth-20261204-p61j88.html",
+    "domain": "smh.com.au",
+    "when": "Dec 4 · 03:30z"
    },
    {
-    "title": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
-    "url": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
-    "domain": "mining.com",
-    "when": "Dec 2 · 00:30z"
+    "title": "Australia is still giving miners $5 billion a year in diesel rebates . It doesnt add up",
+    "url": "http://www.sydneysun.com/news/279482267/australia-is-still-giving-miners-5-billion-a-year-in-diesel-rebates-it-doesnt-add-up",
+    "domain": "sydneysun.com",
+    "when": "Dec 4 · 01:30z"
    },
    {
-    "title": "Nuclear Sector Worst - Hit Names ( NYSE : SMR ), ( NYSE : OKLO ), ( NYSEAMERICAN : UUUU ) Bounce As Losses Reaching 74 % Raise Recovery Questions",
-    "url": "https://www.foreignpolicyjournal.com/2026/12/01/nuclear-sectors-worst-hit-names-nyse-smr-nyse-oklo-nyseamerican-uuuu-bounce-as-losses-reaching-74-raise-recovery-questions/",
-    "domain": "foreignpolicyjournal.com",
-    "when": "Dec 2 · 04:00z"
+    "title": "Big Hits : Core cranks up NT lithium , AIC and Normandy deliver Aussie gold",
+    "url": "https://www.smh.com.au/business/companies/big-hits-core-cranks-up-nt-lithium-aic-and-normandy-deliver-aussie-gold-20261204-p61jz7.html",
+    "domain": "smh.com.au",
+    "when": "Dec 4 · 06:30z"
    },
    {
-    "title": "AGC turns bargain NSW land grab into high - grade discoveries",
-    "url": "https://www.brisbanetimes.com.au/business/companies/agc-turns-bargain-nsw-land-grab-into-high-grade-discoveries-20261202-p61j2x.html",
-    "domain": "brisbanetimes.com.au",
-    "when": "Dec 2 · 00:30z"
+    "title": "Fortescue Solomon mine : Yindjibarndi Ngurra Aboriginal Corporation alleges environmental damage to sacred sites and waterways",
+    "url": "https://www.watoday.com.au/national/western-australia/fortescue-accused-of-stonewalling-native-title-group-on-water-level-claims-20261204-p61jv5.html",
+    "domain": "watoday.com.au",
+    "when": "Dec 4 · 04:30z"
    },
    {
-    "title": "Economy grows by 0 . 4 % in third quarter",
-    "url": "https://www.sanews.gov.za/south-africa/economy-grows-04-third-quarter",
-    "domain": "sanews.gov.za",
-    "when": "Dec 1 · 11:30z"
+    "title": "Fortescue decarbonisation plan : Andrew Forrest hits back at critics as company launches first electric haul truck in the Pilbara",
+    "url": "https://www.theage.com.au/national/western-australia/fortescue-s-9-billion-elephant-has-a-few-pimples-but-forrest-is-focused-on-the-future-20261204-p61jms.html",
+    "domain": "theage.com.au",
+    "when": "Dec 4 · 01:30z"
    },
    {
-    "title": "Rancho Cordova auto parts fire complicated by batteries",
-    "url": "https://www.kcra.com/article/rancho-cordova-auto-parts-fire-lithium-batteries/74581730",
-    "domain": "kcra.com",
-    "when": "Dec 2 · 02:45z"
+    "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan",
+    "url": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
+    "domain": "smh.com.au",
+    "when": "Dec 4 · 06:30z"
    },
    {
-    "title": "Kodiak Copper Corp .: Kodiak Drilling Expands Gold - Rich West Deposit , Supporting Mineral Resource Growth",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70271417-kodiak-copper-corp-kodiak-drilling-expands-gold-rich-west-deposit-supporting-mineral-resource-growth-296.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Dec 1 · 11:30z"
-   },
-   {
-    "title": "Sorrento Resources Announces Appointment of Matthew Stewart as a Director",
-    "url": "https://www.cantechletter.com/newswires/sorrento-resources-announces-appointment-of-matthew-stewart-as-a-director/",
-    "domain": "cantechletter.com",
-    "when": "Dec 2 · 04:00z"
-   },
-   {
-    "title": "PNG rejects independence for Bougainville region",
-    "url": "https://www.enca.com/opinion/png-rejects-independence-bougainville-region",
-    "domain": "enca.com",
-    "when": "Dec 2 · 06:30z"
-   },
-   {
-    "title": "Tulip Battery Licensing Program Expands US ITC and US District Court Actions Against EVE Energy",
-    "url": "https://www.prnewswire.com/news-releases/tulip-battery-licensing-program-expands-us-itc-and-us-district-court-actions-against-eve-energy-302953880.html",
+    "title": "Blue Moon Reports Multiple Assays from Bulk Samples at Apex , Initial Positive Ore Sorting Results and Provides Project Update",
+    "url": "https://www.prnewswire.com/news-releases/blue-moon-reports-multiple-assays-from-bulk-samples-at-apex-initial-positive-ore-sorting-results-and-provides-project-update-302957322.html",
     "domain": "prnewswire.com",
-    "when": "Dec 1 · 20:30z"
+    "when": "Dec 3 · 21:30z"
    },
    {
-    "title": "COP31 electrification pledge more complex than it sounds | News | Eco - Business",
-    "url": "https://www.eco-business.com/news/cop31s-electrification-pledge-more-complex-than-it-sounds/",
-    "domain": "eco-business.com",
-    "when": "Dec 2 · 03:00z"
+    "title": "Where to Find Every New Resource in Subnautica 2 Early Access 2 . 0",
+    "url": "https://hardcoregamer.com/subnautica-2-new-resources-tar-trek-update/",
+    "domain": "hardcoregamer.com",
+    "when": "Dec 4 · 06:15z"
    },
    {
-    "title": "Magna Mining Announces Filing of the NI 43 - 101 Pre - Feasibility Technical Report for the Crean Hill Project in Sudbury , Ontario",
-    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/2983-tsx/nicu/215799-magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario.html",
-    "domain": "juniorminingnetwork.com",
-    "when": "Dec 2 · 02:15z"
+    "title": "Analysis : RI 70 percent mining revenue ambition faces trade - offs - Academia",
+    "url": "http://www.thejakartapost.com/opinion/2026/12/04/analysis-ris-70-percent-mining-revenue-ambition-faces-trade-offs",
+    "domain": "thejakartapost.com",
+    "when": "Dec 4 · 02:30z"
+   },
+   {
+    "title": "Expert : Belarus gains access to 700 - million - strong ASEAN market by partnering with Vietnam",
+    "url": "https://www.sb.by/en/expert-belarus-gains-access-to-700-million-strong-asean-market-by-partnering-with-vietnam.html",
+    "domain": "sb.by",
+    "when": "Dec 4 · 11:00z"
    }
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
@@ -587,88 +575,94 @@
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
    {
-    "title": "Signet Jewelers Blames Mortgage - Rate Spike For Bridal Slump , But UBS Isnt Engaged",
-    "url": "https://www.zerohedge.com/markets/signet-jewelers-says-mortgage-rate-shock-coincided-soft-wedding-ring-demand",
-    "domain": "zerohedge.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Luxury retail in Australia : Declining sales and economic pressure fail to stop the expansion of high - end brands in Sydney",
+    "url": "https://www.theage.com.au/business/consumer-affairs/sky-high-rents-new-stores-luxury-retail-defies-the-downturn-just-20261204-p61jlf.html",
+    "domain": "theage.com.au",
+    "when": "Dec 4 · 06:15z"
    },
    {
-    "title": "Police : Couple stole $100K in cosmetics from Walgreens stores",
-    "url": "https://www.dailyherald.com/2026/12/02/arlington-heights-police-couple-stole-100k-in-cosmetics-from-walgreens-stores/",
-    "domain": "dailyherald.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "PYMNTS | Senators Urge DOJ to Review DoorDash - Instacart Acquisition",
+    "url": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/",
+    "domain": "pymnts.com",
+    "when": "Dec 4 · 04:30z"
    },
    {
-    "title": "Platypus and Hype DC owner Accent Group reports $2 . 6m loss for NZ business as takeover fight continues",
-    "url": "https://www.nzherald.co.nz/business/platypus-and-hype-dc-owner-accent-group-reports-26m-loss-for-nz-business-as-takeover-fight-continues/premium/PSC44TSXDZBJXLSVHWYPCVWCEU/",
-    "domain": "nzherald.co.nz",
-    "when": "Dec 3 · 01:30z"
+    "title": "PYMNTS | Ulta Beauty Taps ChatGPT and TikTok to Fuel eCommerce Growth",
+    "url": "https://www.pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth/",
+    "domain": "pymnts.com",
+    "when": "Dec 4 · 04:30z"
    },
    {
-    "title": "Americans gave $4 . 4B on GivingTuesday as participation rose for the annual day of nonprofit support",
-    "url": "https://www.wral.com/news/ap/2a374-americans-gave-4-4b-on-givingtuesday-as-participation-rose-for-the-annual-day-of-nonprofit-support/",
-    "domain": "wral.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Bolton - by - Bowland man fined for £1 , 054 DHL fuel card fraud",
+    "url": "https://www.lancashiretelegraph.co.uk/news/26786853.bolton-by-bowland-man-fined-1-054-dhl-fuel-card-fraud/",
+    "domain": "lancashiretelegraph.co.uk",
+    "when": "Dec 4 · 06:15z"
    },
    {
-    "title": "Trump succeeds at something no president has since 1918 : shrinking America population",
-    "url": "https://fortune.com/2026/12/02/trump-succeeds-president-1918-shrinking-america-population/",
-    "domain": "fortune.com",
-    "when": "Dec 2 · 23:30z"
+    "title": "Cyber Monday Spending Sets $15 . 6B Record Amid Media Blackout",
+    "url": "https://newsbusters.org/blogs/business/joseph-vazquez/2026/12/03/system-failure-explosive-cyber-monday-spending-record-gets",
+    "domain": "newsbusters.org",
+    "when": "Dec 4 · 02:30z"
    },
    {
-    "title": "Company says gift cards , loyalty program end Dec . 12",
-    "url": "https://www.wdbj7.com/2026/12/03/clothing-retailer-childrens-place-close-all-stores/",
-    "domain": "wdbj7.com",
-    "when": "Dec 3 · 02:30z"
-   },
-   {
-    "title": "The Riviera Maya Overwater Bungalows Are at the Center of a New All - Inclusive Resort Partnership",
-    "url": "https://www.caribjournal.com/2026/12/02/riviera-maya-overwater-bungalows-all-inclusive/",
-    "domain": "caribjournal.com",
-    "when": "Dec 3 · 02:30z"
-   },
-   {
-    "title": "Amazon lays off hundreds in HR , corporate and retail roles",
-    "url": "https://www.columbian.com/news/2026/dec/02/amazon-lays-off-hundreds-in-hr-corporate-and-retail-roles/",
-    "domain": "columbian.com",
-    "when": "Dec 3 · 03:30z"
-   },
-   {
-    "title": "Asia - Pacific IPOs dont perform well after their debuts , says a study",
-    "url": "https://www.businesstimes.com.sg/companies-markets/asia-pacific-weakest-region-ipos-aftermarket-capital-group",
+    "title": "BOSS courts life beyond the boardroom",
+    "url": "https://www.businesstimes.com.sg/lifestyle/bt-luxe/bt-luxe/boss-courts-life-beyond-boardroom",
     "domain": "businesstimes.com.sg",
-    "when": "Dec 3 · 01:30z"
+    "when": "Dec 4 · 05:30z"
    },
    {
-    "title": "Data harmonization forms the base for agentic retail",
-    "url": "https://siliconangle.com/2026/12/02/data-harmonization-base-agentic-retail-catalyst-awsreinvent/",
-    "domain": "siliconangle.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "The biggest sales period of the year continues , but not all small businesses have a plan beyond it",
+    "url": "https://www.smartcompany.com.au/partner-content/the-biggest-sales-period-of-the-year-continues-but-not-all-small-businesses-have-a-plan-beyond-it/",
+    "domain": "smartcompany.com.au",
+    "when": "Dec 4 · 03:30z"
    },
    {
-    "title": "Trump keeps donating his $400K salary for the cameras . Billions made from crypto , ordinary investors left holding the bag . Now a possible capital gains tax cut . Convenient timing . ",
-    "url": "https://www.investmentwatchblog.com/trump-keeps-donating-his-400k-salary-for-the-cameras-billions-made-from-crypto-ordinary-investors-left-holding-the-bag-now-a-possible-capital-gains-tax-cut-convenient-timing/",
-    "domain": "investmentwatchblog.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Is AI keeping your gas prices artificially high ? ",
+    "url": "https://www.theblaze.com/lifestyle/is-ai-keeping-your-gas-prices-artificially-high",
+    "domain": "theblaze.com",
+    "when": "Dec 3 · 22:30z"
    },
    {
-    "title": "4 wanted on theft , fraud charges in Montgomery County",
-    "url": "https://www.wsfa.com/2026/12/02/4-wanted-theft-fraud-charges-montgomery-county/",
-    "domain": "wsfa.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Euro - Area Retail Volume Rises 0 . 4 % In October After September Drop",
+    "url": "https://econotimes.com/Euro-Area-Retail-Volume-Rises-0-4-In-October-After-September-Drop-1783289",
+    "domain": "econotimes.com",
+    "when": "Dec 4 · 11:00z"
    },
    {
-    "title": "Pretty sure Obamacare performed exactly as designed . It was meant to wreck the private system so as to usher in government run health care . ",
-    "url": "https://www.investmentwatchblog.com/pretty-sure-obamacare-performed-exactly-as-designed-it-was-meant-to-wreck-the-private-system-so-as-to-usher-in-government-run-health-care/",
-    "domain": "investmentwatchblog.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "ICI : Money Market Fund Assets Hit Record $8 Trillion",
+    "url": "https://www.prnewswire.com/news-releases/ici-money-market-fund-assets-hit-record-8-trillion-302957343.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 3 · 21:30z"
    },
    {
-    "title": "Jio shares : $2 3 bn annual revenue potential from Accenture JV , say analysts ; targets",
-    "url": "https://www.businesstoday.in/markets/stocks/story/jio-platforms-shares-2-3-bn-annual-revenue-potential-from-accenture-jv-say-analysts-targets-570882-2026-12-03",
+    "title": "Gold , silver prices on December 4 : Check latest in Delhi , Mumbai , Kolkata , other cities",
+    "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-4-check-latest-in-delhi-mumbai-kolkata-other-cities-571182-2026-12-04",
     "domain": "businesstoday.in",
-    "when": "Dec 3 · 03:30z"
+    "when": "Dec 4 · 06:30z"
+   },
+   {
+    "title": "Car Dealerships : How Much Money Do They Make ? ",
+    "url": "https://www.motor1.com/features/817657/how-much-dealerships-make-on-a-new-car/",
+    "domain": "motor1.com",
+    "when": "Dec 3 · 21:30z"
+   },
+   {
+    "title": "Why Morgan Stanley added Reliance Industries to its focus list ; multi year breakout ahead ? ",
+    "url": "https://www.businesstoday.in/markets/stocks/story/why-morgan-stanley-added-reliance-industries-to-its-focus-list-multi-year-breakout-ahead-571336-2026-12-04",
+    "domain": "businesstoday.in",
+    "when": "Dec 4 · 11:00z"
+   },
+   {
+    "title": "BMW iX5 Long Wheelbase Is Heaviest BMW Ever",
+    "url": "https://www.motor1.com/news/817705/bmw-ix5-heaviest-bmw-ever/",
+    "domain": "motor1.com",
+    "when": "Dec 3 · 21:30z"
+   },
+   {
+    "title": "FLOWERS FOODS ANNOUNCES RETIREMENT OF CHIEF BRAND OFFICER",
+    "url": "https://www.prnewswire.com/news-releases/flowers-foods-announces-retirement-of-chief-brand-officer-302957132.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 3 · 21:30z"
    }
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
@@ -921,28 +915,52 @@
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
    {
-    "title": "Stock Market Today Live , December 3 : Stock to buy today : ABB India",
-    "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece",
+    "title": "S & P Warns AI Buildout Could Raise Credit Risks in 2027",
+    "url": "https://econotimes.com/S-P-Warns-AI-Buildout-Could-Raise-Credit-Risks-in-2027-1783285",
+    "domain": "econotimes.com",
+    "when": "Dec 4 · 11:00z"
+   },
+   {
+    "title": "Inflation first : RBI signals resolve to contain inflation",
+    "url": "https://www.moneycontrol.com/news/opinion/inflation-first-rbi-signals-resolve-to-contain-inflation-14096102.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 4 · 11:00z"
+   },
+   {
+    "title": "Indian stocks to open on flat note as all eyes on RBI - The HinduBusinessLine",
+    "url": "https://www.thehindubusinessline.com/markets/indian-stocks-to-open-on-flat-note-as-all-eyes-on-rbi/article71775669.ece",
     "domain": "thehindubusinessline.com",
-    "when": "Dec 3 · 02:30z"
+    "when": "Dec 4 · 04:30z"
    },
    {
-    "title": "China central bank to assess AI impact , keep policy supportive , governor says",
-    "url": "https://ksevradio.com/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says/",
-    "domain": "ksevradio.com",
-    "when": "Dec 3 · 03:30z"
+    "title": "China central bank to strengthen financing support for AI companies",
+    "url": "http://www.china.org.cn/2026-12/04/content_118800254.shtml",
+    "domain": "china.org.cn",
+    "when": "Dec 4 · 04:30z"
    },
    {
-    "title": "Small borrowers pay higher interest on bank loans : RBI Data",
-    "url": "https://economictimes.indiatimes.com/industry/banking/finance/small-borrowers-pay-higher-interest-on-bank-loans-rbi-data/articleshow/136389650.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+    "url": "https://www.aol.com/articles/us-chip-curbs-prompt-tighter-083301000.html",
+    "domain": "aol.com",
+    "when": "Dec 4 · 11:00z"
    },
    {
-    "title": "Authorities Weigh Early End to Conch Season as Catch Nears Quota",
-    "url": "https://www.sanpedrosun.com/business-and-economy/2026/12/02/authorities-weigh-early-end-to-conch-season-as-catch-nears-quota/",
-    "domain": "sanpedrosun.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "10 Oversold Dividend Stocks To Buy for 2027",
+    "url": "https://www.insidermonkey.com/news/10-oversold-dividend-stocks-to-buy-for-2027-1870389/",
+    "domain": "insidermonkey.com",
+    "when": "Dec 4 · 03:30z"
+   },
+   {
+    "title": "Partner Insight : CIO view : Comfortable with being uncomfortable",
+    "url": "https://www.investmentweek.co.uk/sponsored/4539893/partner-insight-cio-view-comfortable-uncomfortable",
+    "domain": "investmentweek.co.uk",
+    "when": "Dec 4 · 11:00z"
+   },
+   {
+    "title": "9 Low - Risk Investments That Could Quietly Cost You Money Going Into 2027",
+    "url": "http://www.bignewsnetwork.com/news/279482329/9-low-risk-investments-that-could-quietly-cost-you-money-going-into-2027",
+    "domain": "bignewsnetwork.com",
+    "when": "Dec 3 · 21:30z"
    }
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
