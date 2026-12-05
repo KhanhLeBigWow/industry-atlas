@@ -1,158 +1,116 @@
 {
- "generated": "2026-12-04 20:06z",
+ "generated": "2026-12-05 19:39z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
-    "title": "Nvidia and other AI stocks recover more of their losses as Wall Street winning streak hits 3 days",
-    "url": "https://www.erienewsnow.com/news/international/nvidia-and-other-ai-stocks-recover-more-of-their-losses-as-wall-streets-winning-streak/article_eb4deb34-071c-59ff-b9bc-6560001d05c0.html",
-    "domain": "erienewsnow.com",
-    "when": "Dec 1 · 21:30z"
+    "title": "Govt considering industry demands on capital gains tax , STT : FM Sitharaman",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528756.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Dow Adds 112 , Nasdaq Rallies 321 , S & P 500 Rises 59",
-    "url": "https://tvnewscheck.com/business/article/dow-adds-112-nasdaq-rallies-321-sp-500-rises-59/",
-    "domain": "tvnewscheck.com",
-    "when": "Dec 2 · 02:15z"
+    "title": "Eyes turn to Fed rate decision after surprise US job losses",
+    "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+    "domain": "aa.com.tr",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Gold falls Rs1 , 900 / tola amid stronger dollar",
-    "url": "https://tribune.com.pk/story/2643399/gold-falls-rs1900tola-amid-stronger-dollar",
-    "domain": "tribune.com.pk",
-    "when": "Dec 2 · 00:30z"
+    "title": "U . S . loses 6 , 000 jobs but unemployment falls as retirements , immigration crackdown reshape job marke – Butler Eagle",
+    "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/",
+    "domain": "butlereagle.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "What would a 10 % credit card rate cap mean for borrowers ? ",
-    "url": "https://www.aol.com/articles/10-credit-card-rate-cap-000044000.html",
-    "domain": "aol.com",
-    "when": "Dec 2 · 03:00z"
-   },
-   {
-    "title": "Mortgage Rates Jump Higher",
-    "url": "https://www.mortgagenewsdaily.com:443/markets/mortgage-rates-12012026",
-    "domain": "mortgagenewsdaily.com",
-    "when": "Dec 2 · 00:30z"
-   },
-   {
-    "title": "Inflation , growth and Central Bank independence",
-    "url": "https://www.ft.lk/columns/Inflation-growth-and-Central-Bank-independence/4-800873",
-    "domain": "ft.lk",
-    "when": "Dec 2 · 04:00z"
-   },
-   {
-    "title": "Canadian dollar steadies against US counterpart as oil prices jump",
-    "url": "http://www.kitco.com/news/off-the-wire/2026-12-01/canadian-dollar-steadies-against-us-counterpart-oil-prices-jump",
-    "domain": "kitco.com",
-    "when": "Dec 1 · 21:30z"
-   },
-   {
-    "title": "Asian Equities Climb as AI Optimism Persists",
-    "url": "https://www.morningstar.com/news/dow-jones/2026120110035/asian-equities-climb-as-ai-optimism-persists",
-    "domain": "morningstar.com",
-    "when": "Dec 2 · 04:30z"
-   },
-   {
-    "title": "USD / CHF Forecast - 01 / 12 : Dollar Gains Ground Against Franc",
-    "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/01-usdchf-remains-supported/252361",
-    "domain": "dailyforex.com",
-    "when": "Dec 1 · 11:30z"
-   },
-   {
-    "title": "2027 Housing Market : Hope for a Rebound , Plan Around Reality",
-    "url": "https://www.mtdemocrat.com/news/national/2027-housing-market-hope-for-a-rebound-plan-around-reality/article_d80128d3-bb93-5c6a-b89f-b6a800badbf3.html",
-    "domain": "mtdemocrat.com",
-    "when": "Dec 1 · 21:30z"
-   },
-   {
-    "title": "Fireblocks Seeks OCC Approval to Become a National Trust Bank",
-    "url": "https://econotimes.com/Fireblocks-Seeks-OCC-Approval-to-Become-a-National-Trust-Bank-1782308",
-    "domain": "econotimes.com",
-    "when": "Dec 1 · 20:30z"
-   },
-   {
-    "title": "US job openings rose to 7 . 7 million in October , most since 2024 , but hiring remains subdued",
-    "url": "https://krmg.com/2026/12/01/us-job-openings-rose-to-7-7-million-in-october-most-since-2024-but-hiring-remains-subdued/",
-    "domain": "krmg.com",
-    "when": "Dec 1 · 20:30z"
+    "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
+    "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+    "domain": "butlereagle.com",
+    "when": "Dec 5 · 12:30z"
    }
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
    {
-    "title": "AWS re : Invent : Amazon steps up chip challenge – Gadget",
-    "url": "https://gadget.co.za/awsnvidiachip194t/",
-    "domain": "gadget.co.za",
-    "when": "Dec 3 · 03:30z"
+    "title": "AI - driven cyber threats to intensify in 2027 , risks may become systemic : Report",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528751.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "  It Going To Get A Lot Worse : Chinese AI Hacking Tool Lets Any 15 - Year - Old Run Global Cyberattacks",
-    "url": "https://www.zerohedge.com/ai/its-going-get-lot-worse-chinese-ai-hacking-tool-lets-any-15-year-old-run-global-cyberattacks",
-    "domain": "zerohedge.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Increasing fraud , cheating in public service recruitment",
+    "url": "https://ottawacitizen.com/public-service/increasing-fraud-cheating-public-service-report/",
+    "domain": "ottawacitizen.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Experts Urge Congress to Hold AI Agent Operators Liable",
-    "url": "https://www.bankinfosecurity.com/experts-urge-congress-to-hold-ai-agent-operators-liable-a-33582",
-    "domain": "bankinfosecurity.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Govt considering industry demands on capital gains tax , STT : FM Sitharaman",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528756.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "City of LA aims to regulate all kinds of data centers via zoning code",
-    "url": "https://www.dailynews.com/2026/12/02/city-of-la-aims-to-regulate-all-kinds-of-data-centers-via-zoning-code/",
-    "domain": "dailynews.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Control AI Or Risk  Extinction In The Next Few Years , Skype Co - Founder And Anthropic Investor Tallinn Warns",
+    "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549",
+    "domain": "ibtimes.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "McMinn Central High students put cybersecurity skills to the test and win first place",
-    "url": "https://www.local3news.com/local-news/mcminn-central-high-students-put-cybersecurity-skills-to-the-test-and-win-first-place/article_fd4fcef5-4009-4ae6-ab24-29331f545806.html",
-    "domain": "local3news.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Royal Mail users warned of scam targeting Brits in Christmas run - up",
+    "url": "https://www.aol.co.uk/articles/royal-mail-users-warned-scam-120000000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Cybersecurity expert sounds alarm on downplayed cyberattack on Canada defences",
-    "url": "https://www.chch.com/chch-news/cybersecurity-expert-sounds-alarm-on-downplayed-cyberattack-on-canadas-defences/",
-    "domain": "chch.com",
-    "when": "Dec 3 · 02:30z"
-   },
-   {
-    "title": "How AI Automates Hardware Hacking , Without Replacing Hackers",
-    "url": "https://www.bankinfosecurity.com/how-ai-automates-hardware-hacking-without-replacing-hackers-a-33578",
-    "domain": "bankinfosecurity.com",
-    "when": "Dec 3 · 00:30z"
-   },
-   {
-    "title": "Jensen Huang contradicts own statement , now admits Nvidia chips were diverted to China",
-    "url": "https://timesofindia.indiatimes.com/world/us/jensen-huang-contradicts-own-statement-now-admits-nvidia-chips-were-diverted-to-china/articleshow/136397761.cms",
+    "title": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
+    "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
     "domain": "timesofindia.indiatimes.com",
-    "when": "Dec 3 · 03:30z"
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "The Middle East Emerging Axis of Power",
-    "url": "https://dailytimes.com.pk/1590420/the-middle-easts-emerging-axis-of-power/",
-    "domain": "dailytimes.com.pk",
-    "when": "Dec 3 · 02:30z"
+    "title": "British spy chief warns of AI peril and cyber disruption ahead",
+    "url": "http://www.dailyadvance.com/news/world/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead/article_81d12b2e-add8-5555-94da-fe7de03228d8.html",
+    "domain": "dailyadvance.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "New FBI Campaign Aims to Help Americans Defend Against Cyberattacks After Recent Incidents",
-    "url": "https://www.theepochtimes.com/us/new-fbi-campaign-aims-to-help-americans-defend-against-cyberattacks-after-recent-incidents-6132150",
-    "domain": "theepochtimes.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Days after NSA warning , Google and Mozilla stops using widely used encryption standard over AI threat",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-nsa-warning-google-and-mozilla-move-away-from-widely-used-encryption-standard-over-ai-threat/articleshow/136479318.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Cybersecurity pros urge stronger defenses as AI threats increase",
-    "url": "https://www.hometownregister.com/news/national/cybersecurity-pros-urge-stronger-defenses-as-ai-threats-increase/article_ff988cc8-2463-55de-a748-d36d3035fbac.html",
-    "domain": "hometownregister.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Carney says some data compromised in suspected AI cyber attacks",
+    "url": "https://ottawacitizen.com/public-service/suspected-ai-cyber-attacks-compromise-government-data/",
+    "domain": "ottawacitizen.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Contractors worry about  shadow AI  use by employees",
-    "url": "https://www.constructiondive.com/news/contractors-shadow-ai-employees-cybersecurity/876169/",
-    "domain": "constructiondive.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+    "url": "https://www.eadt.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+    "domain": "eadt.co.uk",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Jensen Huang acknowledges some Nvidia chips were diverted to China",
-    "url": "https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/",
-    "domain": "siliconangle.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "TRUSTNOW Earns Forbes India DGEMS 2026 Recognition for Trusted AI Innovation",
+    "url": "http://www.bignewsnetwork.com/news/279485145/trustnow-earns-forbes-india-dgems-2026-recognition-for-trusted-ai-innovation",
+    "domain": "bignewsnetwork.com",
+    "when": "Dec 5 · 12:30z"
+   },
+   {
+    "title": "How young people can adapt to AI and a changing job market",
+    "url": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686",
+    "domain": "dw.com",
+    "when": "Dec 5 · 12:30z"
+   },
+   {
+    "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
+    "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+    "domain": "vox.com",
+    "when": "Dec 5 · 12:30z"
+   },
+   {
+    "title": "Trump and his team have sided with the enemy - Las Vegas Sun News",
+    "url": "https://lasvegassun.com/news/2026/dec/05/trump-and-his-team-have-sided-with-the-enemy/",
+    "domain": "lasvegassun.com",
+    "when": "Dec 5 · 12:30z"
    }
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
@@ -761,156 +719,24 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "Private capital giants fasten seatbelts for stake in $33b WestConnex",
-    "url": "https://www.afr.com/street-talk/private-capital-giants-fasten-seatbelts-for-stake-in-33b-westconnex-20261130-p61ifn",
-    "domain": "afr.com",
-    "when": "Nov 30 · 05:30z"
+    "title": "Arkells loved this new Ottawa venue . It used to be a Chapters",
+    "url": "https://ottawacitizen.com/life/what-makes-a-great-ottawa-music-venue-we-asked-arkells/",
+    "domain": "ottawacitizen.com",
+    "when": "Dec 5 · 12:30z"
    },
    {
-    "title": "Tier One Silver Inc .: Tier One Silver Withdraws Private Placement Financing and Provides Update on Ruta de Cobre Transaction",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70265202-tier-one-silver-inc-tier-one-silver-withdraws-private-placement-financing-and-provides-update-on-ruta-de-cobre-transaction-296.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Nov 30 · 21:45z"
-   },
-   {
-    "title": "Anthropic Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang . Is That Reason Alone to Buy the Stock ? ",
-    "url": "https://www.aol.com/articles/anthropic-unique-corporate-governance-structure-052002000.html",
-    "domain": "aol.com",
-    "when": "Nov 30 · 06:45z"
-   },
-   {
-    "title": "Gordon Mining Enters into Definitive Agreement to Acquire Three Tungsten Properties in New Brunswick , Including Coac Stream near the Former Lake George Mine",
-    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/3036-cse/gord/215680-gordon-mining-enters-into-definitive-agreement-to-acquire-three-tungsten-properties-in-new-brunswick-including-coac-stream-near-the-former-lake-george-mine.html",
-    "domain": "juniorminingnetwork.com",
-    "when": "Nov 30 · 22:30z"
-   },
-   {
-    "title": "Apollo Tubes calls Board meet after investor pushback on Tata Steel deal",
-    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apollo-tubes-calls-board-meet-after-after-investor-pushback-on-tata-steel-deal/articleshow/136279082.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Nov 30 · 03:30z"
-   },
-   {
-    "title": "APL Apollo Board To Review Shareholder Feedback On Tata Steel Deal On Dec 1",
-    "url": "https://www.businessworld.in/article/apl-apollo-board-to-review-shareholder-feedback-on-tata-steel-deal-on-dec-1-635756",
-    "domain": "businessworld.in",
-    "when": "Nov 30 · 05:45z"
-   },
-   {
-    "title": "Nielsen Closes Deal to Buy DoubleVerify",
-    "url": "https://www.tvtechnology.com/business/mergers-acquisitions/nielsen-closes-deal-to-buy-doubleverify",
-    "domain": "tvtechnology.com",
-    "when": "Nov 30 · 21:45z"
-   },
-   {
-    "title": "Ex - MLA Nisith Ranjan Das passes away in 91",
-    "url": "https://timesofindia.indiatimes.com/city/guwahati/ex-mla-nisith-ranjan-das-passes-away-in-91/articleshow/136273457.cms",
-    "domain": "timesofindia.indiatimes.com",
-    "when": "Nov 30 · 00:30z"
-   },
-   {
-    "title": "Australia Challenger gets revised takeover offer from Japan Daiichi Life unit",
-    "url": "https://www.dealstreetasia.com/stories/challenger-daiichi-life-unit-502562",
-    "domain": "dealstreetasia.com",
-    "when": "Nov 30 · 00:45z"
-   },
-   {
-    "title": "Southwest Heritage Bank Announces Acquisition Agreement with Peak Credit Union",
-    "url": "http://www.stlouisstar.com/news/279468811/southwest-heritage-bank-announces-acquisition-agreement-with-peak-credit-union",
-    "domain": "stlouisstar.com",
-    "when": "Nov 30 · 01:15z"
+    "title": "THE WEEK IN REVIEW 30 . 11 - 4 . 12 . 2026 - Radio Romania International",
+    "url": "https://www.rri.ro/en/news-and-current-affairs/the-week-in-review/the-week-in-review-30-11-4-12-2026-id1090912.html",
+    "domain": "rri.ro",
+    "when": "Dec 5 · 12:30z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
    {
-    "title": "Radhakishan Damani , Amansa Investments , Enam Holdings invest around Rs 170 crore in Encube Ethicals ahead of IPO",
-    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/radhakishan-damani-amansa-investments-enam-holdings-invest-around-rs-170-crore-in-encube-ethicals-ahead-of-ipo/articleshow/136361049.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 2 · 06:30z"
-   },
-   {
-    "title": "Cyberattack fears , regulatory push lift security stocks to new highs amid strong IPO demand",
-    "url": "https://www.koreatimes.co.kr/economy/20261201/cyberattack-fears-regulatory-push-lift-security-stocks-to-new-highs-amid-strong-ipo-demand",
-    "domain": "koreatimes.co.kr",
-    "when": "Dec 1 · 11:30z"
-   },
-   {
-    "title": "Cambodia bourse welcomes 13th equity - listed firm after 6 . 5 mln USD IPO by property developer",
-    "url": "http://www.laosnews.net/news/279478750/cambodia-bourse-welcomes-13th-equity-listed-firm-after-65-mln-usd-ipo-by-property-developer",
-    "domain": "laosnews.net",
-    "when": "Dec 2 · 05:30z"
-   },
-   {
-    "title": "India emerged as world largest IPO market in October : SEBI – The Indian Awaaz",
-    "url": "https://theindianawaaz.com/india-emerged-as-worlds-largest-ipo-market-in-october-sebi/",
-    "domain": "theindianawaaz.com",
-    "when": "Dec 1 · 20:30z"
-   },
-   {
-    "title": "Nio shares plummet 10 . 5 % after weak Q4 forecast - The Business Times",
-    "url": "https://www.businesstimes.com.sg/companies-markets/nio-shares-plummet-10-5-after-weak-q4-revenue-and-deliveries-forecast",
-    "domain": "businesstimes.com.sg",
-    "when": "Dec 2 · 05:30z"
-   },
-   {
-    "title": "Fervo Energy ( FRVO ) Powers Up With Massive 17 % Gain . What Going On ? ",
-    "url": "https://www.insidermonkey.com/news/fervo-energy-frvo-powers-up-with-massive-17-gain-whats-going-on-1872950/",
-    "domain": "insidermonkey.com",
-    "when": "Dec 2 · 03:00z"
-   },
-   {
-    "title": "Dangote Refinery noncommittal on JSE listing after Nigerian IPO",
-    "url": "https://www.businessday.co.za/companies/2026-12-02-dangote-refinery-noncommittal-on-jse-listing-after-nigerian-ipo/",
-    "domain": "businessday.co.za",
-    "when": "Dec 2 · 05:30z"
-   },
-   {
-    "title": "Wall Street ends higher as bruised AI trade steadies",
-    "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
-    "domain": "businesstimes.com.sg",
-    "when": "Dec 1 · 22:30z"
-   },
-   {
-    "title": "S & P 500 , Nasdaq hit two - week highs as Nvidia - led AI rebound extends",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 1 · 21:30z"
-   },
-   {
-    "title": "GIC to invest in Japanese food retailer TRIAL Holdings",
-    "url": "https://sbr.com.sg/markets-investing/news/gic-invest-in-japanese-food-retailer-trial-holdings",
-    "domain": "sbr.com.sg",
-    "when": "Dec 2 · 03:00z"
-   },
-   {
-    "title": "SpaceX Gets Approval for 1 Million Orbital Data Centers . Here My No . 1 Concern . ",
-    "url": "https://www.fool.com/investing/2026/12/01/spacex-gets-approval-for-1-million-orbital-data-centers-here-s-my-no-1-concern/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 2 · 04:30z"
-   },
-   {
-    "title": "Dangote becomes world 27th richest after refinery IPO - Blueprint Newspapers Limited",
-    "url": "https://blueprint.ng/dangote-becomes-worlds-27th-richest-after-refinery-ipo/",
-    "domain": "blueprint.ng",
-    "when": "Dec 1 · 22:30z"
-   },
-   {
-    "title": "Amazon seeks $13 billion through convertible bonds . New AI model and chip unveiled . ",
-    "url": "https://www.investmentwatchblog.com/amazon-seeks-13-billion-through-convertible-bonds-new-ai-model-and-chip-unveiled/",
-    "domain": "investmentwatchblog.com",
-    "when": "Dec 2 · 02:45z"
-   },
-   {
-    "title": "OpenAI and Anthropic Slow AI Race As Safety Costs Mount",
-    "url": "https://www.businessinsider.com/openai-anthropic-slow-ai-race-safety-costs-mount-2026-12",
-    "domain": "businessinsider.com",
-    "when": "Dec 1 · 11:30z"
-   },
-   {
-    "title": "Swara Baby Products IPO opens for subscription : Should you apply ? Check rating & reviews",
-    "url": "https://www.businesstoday.in/markets/ipo-corner/story/swara-baby-products-ipo-opens-for-subscription-today-should-you-apply-check-rating-reviews-570636-2026-12-02",
-    "domain": "businesstoday.in",
-    "when": "Dec 2 · 05:30z"
+    "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
+    "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+    "domain": "butlereagle.com",
+    "when": "Dec 5 · 12:30z"
    }
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
