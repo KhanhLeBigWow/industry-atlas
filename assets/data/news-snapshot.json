@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 19:39z",
+ "generated": "2026-12-06 19:42z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -361,88 +361,58 @@
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
    {
-    "title": "NSV raises S$70 million in first close of inaugural fund to build next - gen biotech companies",
-    "url": "https://www.prnewswire.com/news-releases/nsv-raises-s70-million-in-first-close-of-inaugural-fund-to-build-next-gen-biotech-companies-302951061.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 2 · 00:30z"
+    "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
+    "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
+    "domain": "reason.com",
+    "when": "Dec 6 · 16:00z"
    },
    {
-    "title": "OFRM Shareholder Notice : Once Upon a Farm Investors that Suffered Losses are Reminded of BFA Law Ongoing Securities Investigation",
-    "url": "https://www.prnewswire.com/news-releases/ofrm-shareholder-notice-once-upon-a-farm-investors-that-suffered-losses-are-reminded-of-bfa-laws-ongoing-securities-investigation-302953205.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 1 · 11:30z"
-   },
-   {
-    "title": "ADC Therapeutics Announces New Employee Inducement Grant",
-    "url": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-new-employee-inducement-grant-302953085.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 1 · 21:30z"
-   },
-   {
-    "title": "Korean drugmakers step up global search for next novel medicines",
-    "url": "https://www.koreaherald.com/article/10956667",
-    "domain": "koreaherald.com",
-    "when": "Dec 2 · 04:30z"
-   },
-   {
-    "title": "BioScience Health Innovations Targets Disruption of $2 . 27 Billion Testosterone Replacement Market with TPrime365 ( TM ) and Proprietary MODS Max ( TM ) Delivery Technology",
-    "url": "http://www.newjerseytelegraph.com/news/279477904/bioscience-health-innovations-targets-disruption-of-227-billion-testosterone-replacement-market-with-tprime365tm-and-proprietary-mods-maxtm-delivery-technology",
-    "domain": "newjerseytelegraph.com",
-    "when": "Dec 1 · 20:30z"
-   },
-   {
-    "title": "Health - 1540 WADK Newport",
-    "url": "https://wadk.com/health-news/ae521326105f796259dac34b860073a3",
-    "domain": "wadk.com",
-    "when": "Dec 2 · 00:30z"
-   },
-   {
-    "title": "Lung lesion model could accelerate development of effective TB treatments",
-    "url": "https://www.news-medical.net/news/20261201/Lung-lesion-model-could-accelerate-development-of-effective-TB-treatments.aspx",
-    "domain": "news-medical.net",
-    "when": "Dec 2 · 04:00z"
-   },
-   {
-    "title": "Amplia gives new pancreatic cancer drug extra firepower",
-    "url": "https://www.theage.com.au/business/companies/amplia-gives-new-pancreatic-cancer-drug-extra-firepower-20261202-p61j8k.html",
-    "domain": "theage.com.au",
-    "when": "Dec 2 · 05:30z"
-   },
-   {
-    "title": "FDA OKs renal denervation catheter for radial access",
-    "url": "https://www.healio.com/news/nephrology/20261201/fda-approves-renal-denervation-catheter-for-radial-access-in-uncontrolled-hypertension",
-    "domain": "healio.com",
-    "when": "Dec 2 · 00:30z"
-   },
-   {
-    "title": "Japan is  positively changing  for drugmakers , industry chief says",
-    "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
-    "domain": "asia.nikkei.com",
-    "when": "Dec 2 · 04:30z"
-   },
-   {
-    "title": "Mumbai FDA suspends two food businesses after inspections find storage and hygiene lapses",
-    "url": "https://www.nyoooz.com/mumbai/fda-suspends-two-food-businesses-after-inspections-find-2026-12-01",
-    "domain": "nyoooz.com",
-    "when": "Dec 2 · 03:30z"
-   },
-   {
-    "title": "Regeneron Reported Record Sales for Dupixent , Eylea HD , and Libtayo . Buy , Sell , or Hold ? ",
-    "url": "https://www.fool.com/investing/2026/12/01/regeneron-reported-record-sales-for-dupixent-eylea-hd-and-libtayo-buy-sell-or-hold/?source=iedfolrf0000001",
+    "title": "The Best 3 Healthcare Stocks to Buy for 2027",
+    "url": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027/",
     "domain": "fool.com",
-    "when": "Dec 2 · 00:30z"
+    "when": "Dec 6 · 16:00z"
    },
    {
-    "title": "Recall alert : KIND recalls granola over possible allergy risk concerns",
-    "url": "https://www.wftv.com/news/trending/recall-alert-kind-recalls-granola-over-possible-allergy-risk-concerns/ULDMTBPSGVA5TKBXFTNW6JWEZE/",
-    "domain": "wftv.com",
-    "when": "Dec 1 · 20:30z"
+    "title": "Revumenib Beat Ziftomenib on Overall Response in Relapsed NPM1 Leukemia , but Only in an Indirect Trial Comparison",
+    "url": "https://www.medicaldaily.com/revumenib-ziftomenib-npm1-aml-comparison-482070",
+    "domain": "medicaldaily.com",
+    "when": "Dec 6 · 16:00z"
    },
    {
-    "title": "  Possible Love  wins 2 New York Film Critics Circle awards",
-    "url": "https://www.koreaherald.com/article/10956118",
-    "domain": "koreaherald.com",
-    "when": "Dec 2 · 00:30z"
+    "title": "Agenus Reports Long - Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy - Resistant Cancers at ESMO Asia 2026",
+    "url": "https://www.thewhig.com/press-releases/business-wire/agenus-reports-long-term-survival-and-broad-clinical-activity-with-botbal-across-five-historically-immunotherapy-resistant-cancers-at-esmo-asia-2026/",
+    "domain": "thewhig.com",
+    "when": "Dec 6 · 04:15z"
+   },
+   {
+    "title": "Eli Lilly Stock Is Near $1 , 400 a Share . Is a Stock Split Next ? ",
+    "url": "https://www.aol.com/articles/eli-lilly-stock-near-1-205002000.html",
+    "domain": "aol.com",
+    "when": "Dec 5 · 21:30z"
+   },
+   {
+    "title": "Ebola Vaccine Designed for the Bundibugyo Strain Begins Efficacy Testing in Congo as Confirmed Deaths Pass 6 , 100",
+    "url": "https://www.medicaldaily.com/bundibugyo-ebola-vaccine-efficacy-trial-congo-482074",
+    "domain": "medicaldaily.com",
+    "when": "Dec 6 · 16:00z"
+   },
+   {
+    "title": "The simple frying trick that will leave less oil in a latke or a sufganiya",
+    "url": "http://www.jpost.com/health-and-wellness/nutrition/article-916817",
+    "domain": "jpost.com",
+    "when": "Dec 6 · 07:30z"
+   },
+   {
+    "title": "Why Bangladesh parents turn to pharmacies instead of doctors",
+    "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-parents-turn-pharmacies-instead-doctors-4353456",
+    "domain": "thedailystar.net",
+    "when": "Dec 5 · 21:30z"
+   },
+   {
+    "title": "Bangladesh Heritage and GI Battles |Heritage , intellectual property and GI battles : Who really owns Bangladesh creative economy ? ",
+    "url": "https://www.thedailystar.net/slow-reads/wisdom/news/heritage-intellectual-property-and-gi-battles-who-really-owns-bangladeshs-creative-economy-4353546",
+    "domain": "thedailystar.net",
+    "when": "Dec 5 · 21:30z"
    }
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
@@ -719,16 +689,64 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "Arkells loved this new Ottawa venue . It used to be a Chapters",
-    "url": "https://ottawacitizen.com/life/what-makes-a-great-ottawa-music-venue-we-asked-arkells/",
-    "domain": "ottawacitizen.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Pang Zhang - Whitaker",
+    "url": "https://natlawreview.com/author/pang-zhang-whitaker",
+    "domain": "natlawreview.com",
+    "when": "Dec 6 · 07:30z"
    },
    {
-    "title": "THE WEEK IN REVIEW 30 . 11 - 4 . 12 . 2026 - Radio Romania International",
-    "url": "https://www.rri.ro/en/news-and-current-affairs/the-week-in-review/the-week-in-review-30-11-4-12-2026-id1090912.html",
-    "domain": "rri.ro",
-    "when": "Dec 5 · 12:30z"
+    "title": "BTRC to auction 8 . 4MHz spectrum at Tk 1 , 618cr base price",
+    "url": "https://www.thedailystar.net/business/economy/news/btrc-auction-84mhz-spectrum-tk-1618cr-base-price-4353631",
+    "domain": "thedailystar.net",
+    "when": "Dec 5 · 21:30z"
+   },
+   {
+    "title": "Oprah Winfrey invested $43 . 2 million in Weight Watchers to buy a 10 % stake ; she also joined its board and received the option to purchase another 5 % of the company",
+    "url": "https://timesofindia.indiatimes.com/world/us/oprah-winfrey-invested-43-2-million-in-weight-watchers-to-buy-a-10-stake-she-also-joined-its-board-and-received-the-option-to-purchase-another-5-of-the-company/articleshow/136483072.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "when": "Dec 5 · 21:15z"
+   },
+   {
+    "title": "The Taylor Swift pregnancy discourse is finally here",
+    "url": "https://krdo.com/entertainment/cnn-entertainment/2026/12/05/the-taylor-swift-pregnancy-discourse-is-finally-here/",
+    "domain": "krdo.com",
+    "when": "Dec 5 · 21:30z"
+   },
+   {
+    "title": "Giving AI models bodies : Chinese firms recruit talent for embodied intelligence",
+    "url": "https://www.globaltimes.cn/page/202612/1375720.shtml",
+    "domain": "globaltimes.cn",
+    "when": "Dec 6 · 16:00z"
+   },
+   {
+    "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94 % in 2027 , According to Wall Street",
+    "url": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street/",
+    "domain": "fool.com",
+    "when": "Dec 6 · 16:00z"
+   },
+   {
+    "title": "Collateral damage",
+    "url": "https://www.sundaytimes.lk/261206/business-times/collateral-damage-665701.html",
+    "domain": "sundaytimes.lk",
+    "when": "Dec 6 · 04:15z"
+   },
+   {
+    "title": "Couche - Tard eyes $8 billion Cumberland Farms deal , sources say",
+    "url": "http://www.milwaukeesun.com/news/279484144/couche-tard-eyes-usd8-billion-cumberland-farms-deal-sources-say",
+    "domain": "milwaukeesun.com",
+    "when": "Dec 6 · 16:00z"
+   },
+   {
+    "title": "The Hidden Cost of Artificial Intelligence : When Machines Think , Humans Stop Learning",
+    "url": "https://slguardian.org/the-hidden-cost-of-artificial-intelligence-when-machines-think-humans-stop-learning/",
+    "domain": "slguardian.org",
+    "when": "Dec 6 · 16:00z"
+   },
+   {
+    "title": "New federal plan would sell public lands ,  consolidate  staff",
+    "url": "https://www.spokanepublicradio.org/2026-12-05/new-federal-plan-would-sell-public-lands-consolidate-staff",
+    "domain": "spokanepublicradio.org",
+    "when": "Dec 6 · 04:15z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
@@ -791,52 +809,64 @@
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
    {
-    "title": "Meritage , Wendy franchisor reach court - approved settlement over $146 . 9M claim",
-    "url": "https://www.wzzm13.com/article/money/business/meritage-wendys-franchisor-reach-court-approved-settlement-over-146-million-claim/69-818f366f-ddf2-4e0e-b2cb-9f4c55588c9c",
-    "domain": "wzzm13.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "How Iran transboundary waters put Iraq in a bind - AL - MONITOR : The Middle Eastʼs leading independent news source since 2012",
+    "url": "https://www.al-monitor.com/originals/2026/12/how-irans-transboundary-waters-put-iraq-bind",
+    "domain": "al-monitor.com",
+    "when": "Dec 6 · 07:30z"
    },
    {
-    "title": "Company says gift cards , loyalty program end Dec . 12",
-    "url": "https://www.wdbj7.com/2026/12/03/clothing-retailer-childrens-place-close-all-stores/",
-    "domain": "wdbj7.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
+    "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
+    "domain": "sundaytimes.lk",
+    "when": "Dec 6 · 04:15z"
    },
    {
-    "title": "Character . ai sells app and ongoing business for $24 . 7M cash in bankruptcy auction",
-    "url": "https://www.thenews.com.pk/latest/1426151-characterai-sells-app-and-ongoing-business-for-247m-cash-in-bankruptcy-auction",
-    "domain": "thenews.com.pk",
-    "when": "Dec 3 · 00:30z"
+    "title": "David Puig wins Nedbank Challenge and gives ex - LIV players a sweep of European tour events",
+    "url": "https://www.aol.com/articles/david-puig-wins-nedbank-challenge-145959000.html",
+    "domain": "aol.com",
+    "when": "Dec 6 · 16:00z"
    },
    {
-    "title": "The Children Place is closing all stores",
-    "url": "https://www.10tv.com/article/news/nation-world/the-childrens-place-closing-all-stores/507-33fdf138-8805-443e-83da-97d7a270a2c3",
-    "domain": "10tv.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "The strange case of Puerto Rico perfectly predicted court ruling",
+    "url": "https://www.theblaze.com/columns/opinion/the-strange-case-of-puerto-ricos-perfectly-predicted-court-ruling",
+    "domain": "theblaze.com",
+    "when": "Dec 5 · 21:30z"
    },
    {
-    "title": "Kitchen Table Kibitzing 12 / 2 / 26 : Great Moments in Finding Out",
-    "url": "https://www.dailykos.com/stories/2026/12/2/800134945/community/kitchen-table-kibitzing-12-2-26-t/",
-    "domain": "dailykos.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Microsoft Stock Just Lost $320 Billion in a Week , More Than Nvidia . Here What Investors Should Do",
+    "url": "https://www.aol.com/articles/microsoft-stock-just-lost-320-201947000.html",
+    "domain": "aol.com",
+    "when": "Dec 5 · 21:30z"
    },
    {
-    "title": "Spin Ends California Service , Leaving Lime as SF Only Rental Scooter Operator",
-    "url": "https://sfist.com/2026/12/02/spin-ends-california-service-leaving-lime-as-sfs-only-rental-scooter-operator/",
-    "domain": "sfist.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Cocoa Processing Company PLC stabilizes cash after debt restructuring – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "url": "https://thestatesmanonline.com/cocoa-processing-company-plc-stabilizes-cash-after-debt-restructuring/",
+    "domain": "thestatesmanonline.com",
+    "when": "Dec 6 · 16:00z"
    },
    {
-    "title": "Children Place clothing retailer closing all stores – Daily Herald",
-    "url": "https://www.dailyherald.com/2026/12/02/childrens-place-clothing-retailer-closing-all-stores/",
-    "domain": "dailyherald.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Property Buzz : The $40bn question – who really pays for Australia trust crackdown ? ",
+    "url": "https://www.smartpropertyinvestment.com.au/investor-strategy/28399-property-buzz-the-40bn-question-who-really-pays-for-australia-s-trust-crackdown",
+    "domain": "smartpropertyinvestment.com.au",
+    "when": "Dec 5 · 21:30z"
    },
    {
-    "title": "Children Place clothing retailer closing all stores – Wilkes - Barre Citizen Voice",
-    "url": "https://www.citizensvoice.com/2026/12/02/childrens-place-clothing-retailer-closing-all-stores/",
-    "domain": "citizensvoice.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "Kenny | What Victorian Labor loss could mean for Albanese | Glen Innes Examiner",
+    "url": "https://www.gleninnesexaminer.com.au/story/9403687/kenny-what-victorian-labors-loss-could-mean-for-albanese/",
+    "domain": "gleninnesexaminer.com.au",
+    "when": "Dec 5 · 21:30z"
+   },
+   {
+    "title": "Claude Coke : Prevent Automated Crime by Agents",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "domain": "ghollbeck.github.io",
+    "when": "Dec 6 · 04:15z"
+   },
+   {
+    "title": "Connect to the Capitol : Johnson talks what next , Wilson wants state agency audit data",
+    "url": "https://abcnews4.com/news/state/connect-to-the-capitol-johnson-talks-whats-next-wilson-wants-state-agency-audit-data",
+    "domain": "abcnews4.com",
+    "when": "Dec 6 · 16:00z"
    }
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
