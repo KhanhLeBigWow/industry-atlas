@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 19:42z",
+ "generated": "2026-12-08 00:52z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -29,254 +29,272 @@
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
    {
-    "title": "AI - driven cyber threats to intensify in 2027 , risks may become systemic : Report",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528751.html",
+    "title": "Biggest stock movers Monday : RGTI , BHF , and more",
+    "url": "https://seekingalpha.com/news/4679874-biggest-stock-movers-monday-rgti-bhf-and-more",
+    "domain": "seekingalpha.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Microsoft stock is getting crushed . OpenAI slowdown may be to blame",
+    "url": "https://www.aol.com/articles/microsoft-stock-getting-crushed-openais-105251000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "A Human – AI Interaction Model",
+    "url": "https://link.springer.com/book/10.1007/978-3-658-52632-0",
+    "domain": "link.springer.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Botswana plans national data exchange hub to simplify public services",
+    "url": "https://weekendpost.co.bw/botswana-plans-national-data-exchange-hub-to-simplify-public-services/",
+    "domain": "weekendpost.co.bw",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Scam defenses are growing . So are losses , Aspen finds",
+    "url": "https://www.americanbanker.com/news/scam-defenses-are-growing-so-are-losses-aspen-finds",
+    "domain": "americanbanker.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "India space sector offers major investment opportunities , says SES Co - Founder",
+    "url": "http://www.calcuttanews.net/news/279488308/india-space-sector-offers-major-investment-opportunities-says-ses-co-founder",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Retail Corporate Bond Issuance on Rise in Japan",
+    "url": "https://www.nippon.com/en/articles/-/58519",
+    "domain": "nippon.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Japan to Revamp School Curricula for AI Era",
+    "url": "https://www.nippon.com/en/articles/-/58515",
+    "domain": "nippon.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Arthamrit Technologies Sets Out to Transform Odisha Business Landscape with AI , IT and Financial Solutions",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261207/4529490.html",
     "domain": "news.webindia123.com",
-    "when": "Dec 5 · 12:30z"
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Increasing fraud , cheating in public service recruitment",
-    "url": "https://ottawacitizen.com/public-service/increasing-fraud-cheating-public-service-report/",
-    "domain": "ottawacitizen.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
+    "url": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
+    "domain": "livemint.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Govt considering industry demands on capital gains tax , STT : FM Sitharaman",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528756.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "NATO streamlines procurement path for Quantum System Twister UAS",
+    "url": "https://www.flightglobal.com/defence/2026/12/nato-streamlines-procurement-path-for-quantum-systems-twister-uas/",
+    "domain": "flightglobal.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Control AI Or Risk  Extinction In The Next Few Years , Skype Co - Founder And Anthropic Investor Tallinn Warns",
-    "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549",
-    "domain": "ibtimes.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "India Demography , Strong Consumption Favour It In A Fragmented Global Economy : Bain CEO",
+    "url": "https://www.freepressjournal.in/business/indias-demography-strong-consumption-favour-it-in-a-fragmented-global-economy-bain-ceo",
+    "domain": "freepressjournal.in",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Royal Mail users warned of scam targeting Brits in Christmas run - up",
-    "url": "https://www.aol.co.uk/articles/royal-mail-users-warned-scam-120000000.html",
-    "domain": "aol.co.uk",
-    "when": "Dec 5 · 12:30z"
+    "title": "Stock Market Investors Get Bad News As President Trump Economy Hits a $2 Trillion Milestone",
+    "url": "https://www.aol.com/articles/stock-market-investors-bad-news-104502000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "600 , 000 Russian troops dead : Ukraine war bleeds Moscow military and economy , MI6 chief claims",
-    "url": "https://timesofindia.indiatimes.com/world/europe/600000-russian-troops-dead-ukraine-war-bleeds-moscows-military-and-economy-mi6-chief-claims/articleshow/136479504.cms",
-    "domain": "timesofindia.indiatimes.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Black Box shares surge 15 % after Rs 74 crore block deal ; biggest single - day gain in over 3 years",
+    "url": "https://www.moneycontrol.com/news/business/markets/black-box-shares-surge-15-after-rs-74-crore-block-deal-biggest-single-day-gain-in-over-3-years-14097920.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "British spy chief warns of AI peril and cyber disruption ahead",
-    "url": "http://www.dailyadvance.com/news/world/british-spy-chief-warns-of-ai-peril-and-cyber-disruption-ahead/article_81d12b2e-add8-5555-94da-fe7de03228d8.html",
-    "domain": "dailyadvance.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "Days after NSA warning , Google and Mozilla stops using widely used encryption standard over AI threat",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-nsa-warning-google-and-mozilla-move-away-from-widely-used-encryption-standard-over-ai-threat/articleshow/136479318.cms",
-    "domain": "timesofindia.indiatimes.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "Carney says some data compromised in suspected AI cyber attacks",
-    "url": "https://ottawacitizen.com/public-service/suspected-ai-cyber-attacks-compromise-government-data/",
-    "domain": "ottawacitizen.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
-    "url": "https://www.eadt.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
-    "domain": "eadt.co.uk",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "TRUSTNOW Earns Forbes India DGEMS 2026 Recognition for Trusted AI Innovation",
-    "url": "http://www.bignewsnetwork.com/news/279485145/trustnow-earns-forbes-india-dgems-2026-recognition-for-trusted-ai-innovation",
-    "domain": "bignewsnetwork.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "How young people can adapt to AI and a changing job market",
-    "url": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686",
-    "domain": "dw.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
-    "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
-    "domain": "vox.com",
-    "when": "Dec 5 · 12:30z"
-   },
-   {
-    "title": "Trump and his team have sided with the enemy - Las Vegas Sun News",
-    "url": "https://lasvegassun.com/news/2026/dec/05/trump-and-his-team-have-sided-with-the-enemy/",
-    "domain": "lasvegassun.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Android Users Alert ! Govt Issues High - Risk Security Warning ; Check Affected Devices , Steps to Prevent Hacking",
+    "url": "https://www.jagranjosh.com/general-knowledge/android-smartphone-users-alert-govt-high-risk-security-warning-android-17-devices-hacking-cyber-attack-1820014534-1",
+    "domain": "jagranjosh.com",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Warren Buffett Invested Little in India , But Inspired Many",
-    "url": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html",
+    "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
+    "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
     "domain": "livemint.com",
-    "when": "Dec 3 · 00:30z"
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "MLBPA Accuses MLB of  Lie About Salary Cap After Owners Initiate Lockout",
-    "url": "https://www.si.com/mlb/mlbpa-players-union-says-owners-lying-about-salary-cap-lockout",
-    "domain": "si.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ? ",
+    "url": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
+    "domain": "livemint.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Complaints against private banks rise 29 %, NBFCs see 44 % surge",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/complaints-against-private-banks-rise-29-nbfcs-see-44-surge/articleshow/136396599.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 3 · 02:30z"
-   },
-   {
-    "title": "Louisiana Democrat history of racially charged posts comes into focus",
-    "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4820407/democrat-flip-louisiana-district-runoff-unethical-tax-break-comments/",
-    "domain": "washingtonexaminer.com",
-    "when": "Dec 3 · 01:30z"
-   },
-   {
-    "title": "Why do ER visits come with separate bills from the hospital and the doctor ? ",
-    "url": "https://attackofthefanboy.com/news/man-says-he-took-his-son-to-the-emergency-room-for-a-high-fever-and-gets-blue-gatorade-and-tylenol-then-he-opens-the-bill-4548-for-tylenol/",
-    "domain": "attackofthefanboy.com",
-    "when": "Dec 3 · 02:30z"
-   },
-   {
-    "title": "Dean Murray promoted at RiverStone International",
-    "url": "https://www.royalgazette.com/reinsurance/business/article/20261202/dean-murray-promoted-at-riverstone-international/",
-    "domain": "royalgazette.com",
-    "when": "Dec 3 · 01:30z"
-   },
-   {
-    "title": "Northern Star says no view yet on Gold Field revised $25 . 6 billion offer",
-    "url": "https://www.aol.com/articles/northern-star-says-no-view-214713000.html",
+    "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+    "url": "https://www.aol.com/articles/us-banks-face-pushback-efforts-100320000.html",
     "domain": "aol.com",
-    "when": "Dec 3 · 02:30z"
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Changes could be on the way for how banks advertise home loan rates - with Westpac no longer advertising  special  home loan rates - 03 - Dec - 2026",
-    "url": "https://home.nzcity.co.nz/news/article.aspx?id=459166",
-    "domain": "home.nzcity.co.nz",
-    "when": "Dec 3 · 01:30z"
+    "title": "Arthamrit Technologies Sets Out to Transform Odisha Business Landscape with AI , IT and Financial Solutions",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261207/4529490.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "SBP identifies over 2 , 000 illegal betting platforms , closes",
-    "url": "https://www.pakistantoday.com.pk/2026/12/03/sbp-identifies-over-2000-illegal-betting-platforms-closes-500-bank-accounts",
-    "domain": "pakistantoday.com.pk",
-    "when": "Dec 3 · 02:30z"
+    "title": "Wall Street 2027 Stock Market Forecasts Are In . Here Why Im Ignoring Them . ",
+    "url": "https://www.aol.com/articles/wall-street-2027-stock-market-110702000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Why Warren Buffett largely stayed away from India booming economy",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Stocks ease as caution prevails before Nvidia earnings",
+    "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+    "domain": "bendigoadvertiser.com.au",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Pretty sure Obamacare performed exactly as designed . It was meant to wreck the private system so as to usher in government run health care . ",
-    "url": "https://www.investmentwatchblog.com/pretty-sure-obamacare-performed-exactly-as-designed-it-was-meant-to-wreck-the-private-system-so-as-to-usher-in-government-run-health-care/",
-    "domain": "investmentwatchblog.com",
-    "when": "Dec 3 · 02:30z"
+    "title": "What does a 50 bps rate hike mean for your home loan ? ",
+    "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-home-loan-emi-interest-cost-impact-11796620706031.html",
+    "domain": "livemint.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Nigeria AI Conference Goes Continental – THISDAYLIVE",
-    "url": "https://www.thisdaylive.com/2026/12/03/nigerias-ai-conference-goes-continental/",
-    "domain": "thisdaylive.com",
-    "when": "Dec 3 · 01:30z"
+    "title": "Couche - Tard in exclusive talks for Cumberland Farms , sources say",
+    "url": "http://www.calcuttanews.net/news/279484144/couche-tard-in-exclusive-talks-for-cumberland-farms-sources-say",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Cleve and Black Range wind farms enter federal environmental review with battery storage",
-    "url": "https://pravdareport.com/news/world/175413-sa-wind-energy-projects-environmental-assessment/",
-    "domain": "pravdareport.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Sergeyenko : Parliamentary Assembly legislative efforts focused on improving people lives",
+    "url": "https://www.sb.by/en/sergeyenko-parliamentary-assembly-s-legislative-efforts-focus-on-improving-people-s-lives.html",
+    "domain": "sb.by",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Potatoes , Eggs , and a Can of Fish : The 40 - Minute Holiday Dish That Saves the Table",
-    "url": "https://pravdareport.com/news/recipes/175415-oceanic-salad-recipe/",
-    "domain": "pravdareport.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "This blood test may be better to measure harmful cholesterol – NBC New York",
+    "url": "https://www.nbcnewyork.com/news/health/blood-test-better-way-measure-harmful-cholesterol-than-ldl-panel/6580371/",
+    "domain": "nbcnewyork.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Singapore police report $63 . 9 million lost to business e - mail compromise scams in 2026",
-    "url": "https://pravdareport.com/news/world/175414-singapore-business-email-fraud-losses/",
-    "domain": "pravdareport.com",
-    "when": "Dec 3 · 00:30z"
+    "title": "Wise expands in the Middle East , launches multi - currency account in the UAE",
+    "url": "https://www.zawya.com/en/press-release/wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-uae-2825987",
+    "domain": "zawya.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "What is happening in the US Treasury bond market ? ",
+    "url": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Medicare Costs Are Increasing in 2027 . Here What Seniors Need to Know . ",
+    "url": "https://www.aol.com/articles/medicare-costs-increasing-2027-heres-104202000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "End of era after 170 years as system 1 million use to be axed - what it means for you",
+    "url": "https://www.mirror.co.uk/money/end-era-after-170-years-37951759",
+    "domain": "mirror.co.uk",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Contributor : Teachers shouldnt have to live two hours from school",
+    "url": "https://www.latimes.com/opinion/story/2026-12-07/los-angeles-teacher-housing-affordability-commute-time",
+    "domain": "latimes.com",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
    {
-    "title": "Crude oil price today : Brent futures gain as OPEC+ delays 2027 production decision",
-    "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-as-opec-delays-2027-production-decision/article71759722.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Nov 30 · 05:15z"
+    "title": "AIIB commits USD 1 . 25 billion to seven Indian financial institutions for climate mitigation projects",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261207/4529492.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-    "url": "https://www.adn.com/nation-world/2026/11/29/opec-fails-to-agree-on-2027-output-targets-amid-infighting-over-quotas/",
-    "domain": "adn.com",
-    "when": "Nov 30 · 02:45z"
-   },
-   {
-    "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-    "url": "https://www.zawya.com/en/business/commodities/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge-2621289",
-    "domain": "zawya.com",
-    "when": "Nov 30 · 21:45z"
-   },
-   {
-    "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
-    "url": "https://www.chicagotribune.com/2026/11/29/major-opec-members-end-meeting-not-disclosing-2027-targets/",
-    "domain": "chicagotribune.com",
-    "when": "Nov 30 · 02:30z"
-   },
-   {
-    "title": "OPEC+ members end meeting without disclosing 2027 production targets",
-    "url": "https://www.dailynews.com/2026/11/30/opec-members-meeting-2027/",
-    "domain": "dailynews.com",
-    "when": "Nov 30 · 21:45z"
-   },
-   {
-    "title": "Strategic petroleum reserve , minimum industry stocks studied to safeguard fuel supply",
-    "url": "https://www.thestar.com.my/news/nation/2026/11/30/strategic-petroleum-reserve-minimum-industry-stocks-studied-to-safeguard-fuel-supply",
-    "domain": "thestar.com.my",
-    "when": "Nov 30 · 04:45z"
-   },
-   {
-    "title": "Andy Burnham government dealt major  vase is broken  warning as bills set to soar",
-    "url": "https://www.dailystar.co.uk/news/latest-news/andy-burnhams-government-dealt-major-37927654",
-    "domain": "dailystar.co.uk",
-    "when": "Nov 30 · 06:45z"
-   },
-   {
-    "title": "Asian markets advance following last week rally on Wall Street",
-    "url": "https://www.aol.com/articles/asian-markets-advance-following-last-041102000.html",
+    "title": "8 Standout Stocks Warren Buffett Wants His Successor , Greg Abel , to Hold  Indefinitely  ",
+    "url": "https://www.aol.com/articles/8-standout-stocks-warren-buffett-102602000.html",
     "domain": "aol.com",
-    "when": "Nov 30 · 04:45z"
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "HSBC AM launches Australian renewables platform , eyes bolt - on expansion",
-    "url": "https://www.dealstreetasia.com/stories/hsbc-am-launches-australian-renewables-platform-502603",
-    "domain": "dealstreetasia.com",
-    "when": "Nov 30 · 05:30z"
+    "title": "The CIO at $1 . 6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
+    "url": "https://www.aol.com/articles/cio-1-6-trillion-tiaa-101501000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Coal India enters the race for Actis - owned BluPine Energy in $1 . 8 billion deal",
-    "url": "https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html",
-    "domain": "livemint.com",
-    "when": "Nov 30 · 06:45z"
+    "title": "Kim Jong - un humiliated as desperate North Korea crowdfunds for new warships",
+    "url": "https://www.aol.co.uk/articles/kim-jong-un-humiliated-desperate-110100000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Kevin Hern sworn in early as Oklahoma newest senator",
-    "url": "https://www.cbsnews.com/news/kevin-hern-sworn-in-early-as-oklahomas-newest-senator/",
-    "domain": "cbsnews.com",
-    "when": "Nov 30 · 22:30z"
+    "title": "WW3 fears as Putin  to launch new nuke - capable hypersonic missile  - NATO rushes in planes",
+    "url": "https://www.aol.co.uk/articles/ww3-fears-putin-launch-nuke-105900000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Oil heads for first monthly loss in five on Middle East exports",
-    "url": "https://dunyanews.tv/en/Business/985622-oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
-    "domain": "dunyanews.tv",
-    "when": "Nov 30 · 04:45z"
+    "title": "QatarEnergy North Field West Expansion Faces",
+    "url": "https://aogdigital.com/news/544829-qatarenergys-north-field-west-expansion-faces-hormuzrelated-setback",
+    "domain": "aogdigital.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "India must turn its Nepal advantage into lasting influence",
+    "url": "https://www.moneycontrol.com/news/opinion/india-must-turn-its-nepal-advantage-into-lasting-influence-14097940.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Sensex , Nifty open flat with modest gains as investors track global cues , Fed policy decision",
+    "url": "http://www.calcuttanews.net/news/279487888/sensex-nifty-open-flat-with-modest-gains-as-investors-track-global-cues-fed-policy-decision",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Adani Group plans Rs 1 lakh crore investment in Telangana data centres over five years : Jeet Adani",
+    "url": "http://www.calcuttanews.net/news/279488311/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centres-over-five-years-jeet-adani",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
+    "url": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "This week : Funding deadline sets stage for end - of - year legislative frenzy",
+    "url": "http://www.rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy",
+    "domain": "rollcall.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Oil Climbs Nearly 2 % as Tanker Attacks Fuel Supply",
+    "url": "https://aogdigital.com/news/544831-oil-climbs-nearly-2-as-tanker-attacks-fuel-supply-fears",
+    "domain": "aogdigital.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Botswana faces painful choices as debt mounts",
+    "url": "https://weekendpost.co.bw/botswana-faces-painful-choices-as-debt-mounts/",
+    "domain": "weekendpost.co.bw",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "AI is cracking math hardest problems and sparking a reckoning for mathematicians",
+    "url": "https://www.latimes.com/california/story/2026-12-07/ai-math-controversy-riemann-hypothesis-caltech-ucla-uc-berkeley",
+    "domain": "latimes.com",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
@@ -417,88 +435,94 @@
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
    {
-    "title": "Output More Than Doubles at PI united states Massachusetts Plant",
-    "url": "https://www.azom.com/news.aspx?newsID=66118",
-    "domain": "azom.com",
-    "when": "Dec 2 · 05:30z"
+    "title": "Telangana launches 12 sectoral policies , 51 industrial parks across 16 districts to attract investments",
+    "url": "https://www.moneycontrol.com/news/india/telangana-launches-12-sectoral-policies-51-industrial-parks-across-16-districts-to-attract-investments-14098038.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Trading ideas : Kinergy Advancement , AirAsia , PETRONAS Dagangan , Eco World , Cypark , Kee Ming , Public Bank , UMS Integration , MTT Shipping , Datasonic",
-    "url": "https://www.thestar.com.my/business/business-news/2026/12/02/trading-ideas-kinergy-advancement-airasia-petronas-dagangan-eco-world-cypark-kee-ming-public-bank-ums-integration-mtt-shipping-datasonic",
-    "domain": "thestar.com.my",
-    "when": "Dec 2 · 02:30z"
+    "title": "Honeywell Aerospace snaps up Reaction Engine assets",
+    "url": "https://www.flightglobal.com/aerospace/2026/12/honeywell-aerospace-snaps-up-reaction-engines-assets/",
+    "domain": "flightglobal.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "PI united states More Than Doubles Output with Expanded Metrology",
-    "url": "https://www.azosensors.com/news.aspx?newsID=17013",
-    "domain": "azosensors.com",
-    "when": "Dec 2 · 05:30z"
+    "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
+    "url": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
+    "domain": "aol.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "PI united states More Than Doubles Output for Photonics Demand",
-    "url": "https://www.azooptics.com/News.aspx?newsID=30840",
-    "domain": "azooptics.com",
-    "when": "Dec 2 · 05:30z"
+    "title": "BKM Holding eyes closer partnership with Russia Nizhny Novgorod Region",
+    "url": "https://www.sb.by/en/bkm-holding-eyes-closer-partnership-with-russia-s-nizhny-novgorod-region.html",
+    "domain": "sb.by",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Navy ready to back industry roadmap for civil - military shipbuilding : CNS",
-    "url": "https://www.business-standard.com/external-affairs-defence-security/news/navy-ready-to-back-industry-roadmap-for-civil-military-shipbuilding-cns-126120100761_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 1 · 11:30z"
+    "title": "India Demography , Strong Consumption Favour It In A Fragmented Global Economy : Bain CEO",
+    "url": "https://www.freepressjournal.in/business/indias-demography-strong-consumption-favour-it-in-a-fragmented-global-economy-bain-ceo",
+    "domain": "freepressjournal.in",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "RedChip to Host Virtual Investor Conference Showcasing Companies Powering America Defense and Industrial Renaissance on December 9 - 10",
-    "url": "http://www.newjerseytelegraph.com/news/279478167/redchip-to-host-virtual-investor-conference-showcasing-companies-powering-america-defense-and-industrial-renaissance-on-december-9-10",
-    "domain": "newjerseytelegraph.com",
-    "when": "Dec 2 · 00:30z"
+    "title": "How Silicon Valley is tethered to China  Robot Valley  ",
+    "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
+    "domain": "latimes.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Nghe An , Vietnam : Industrial Parks and Manufacturing FDI",
-    "url": "https://www.vietnam-briefing.com/news/nghe-an-industrial-parks-manufacturing-investment.html",
-    "domain": "vietnam-briefing.com",
-    "when": "Dec 1 · 11:30z"
+    "title": "Supply chain backlogs amid Transnet security incident",
+    "url": "https://www.itweb.co.za/article/supply-chain-backlogs-amid-transnet-security-incident/dgp45qaBAgYvX9l8",
+    "domain": "itweb.co.za",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "MTAR Technologies share price surges 33 % in one week ; here why",
-    "url": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 2 · 06:30z"
-   },
-   {
-    "title": "Canadian dollar steadies against US counterpart as oil prices jump",
-    "url": "http://www.kitco.com/news/off-the-wire/2026-12-01/canadian-dollar-steadies-against-us-counterpart-oil-prices-jump",
-    "domain": "kitco.com",
-    "when": "Dec 1 · 21:30z"
-   },
-   {
-    "title": "US Under Secy Helberg to visit India to advance Pax Silica , deepen economic ties",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261202/4527161.html",
+    "title": "  No politics when it comes to national interest : Revanth Reddy thanks Rajnath Singh at Invest Telangana Global Summit",
+    "url": "https://news.webindia123.com/news/Articles/India/20261207/4529422.html",
     "domain": "news.webindia123.com",
-    "when": "Dec 2 · 04:30z"
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
-    "url": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
-    "domain": "mining.com",
-    "when": "Dec 2 · 00:30z"
+    "title": "Shining a spotlight on Jewish history at the National Menorah Lighting – WTOP News",
+    "url": "https://wtop.com/dc/2026/12/shining-a-spotlight-on-jewish-history-at-the-national-menorah-lighting/",
+    "domain": "wtop.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "UK manufacturing growth reaches six - month high despite  stubborn  inflation",
-    "url": "https://www.eadt.co.uk/news/national/26777514.uk-manufacturing-growth-reaches-six-month-high-despite-stubborn-inflation/",
-    "domain": "eadt.co.uk",
-    "when": "Dec 1 · 11:30z"
+    "title": "Housing relief arrives on Okinawa as Marine base opens 224 new homes",
+    "url": "https://www.stripes.com/branches/marine_corps/2026-12-07/military-housing-camp-foster-okinawa-23688048.html",
+    "domain": "stripes.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Business activity and new sales orders slump : Absa PMI",
-    "url": "https://www.businessday.co.za/economy/2026-12-02-absa-pmi-stuck-in-negative-territory-as-business-activity-new-sales-orders-slump/",
-    "domain": "businessday.co.za",
-    "when": "Dec 2 · 05:30z"
+    "title": "Thune Eyes  Megadeal  as Shutdown Looms",
+    "url": "https://politicalwire.com/2026/12/07/thune-eyes-megadeal-as-shutdown-looms/",
+    "domain": "politicalwire.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Ukraine Tech - Fueled Fight for Freedom Changing Rules of Warfare",
-    "url": "https://www.breitbart.com/politics/2026/12/01/war-of-the-machines-ukraines-technology-fueled-fight-for-freedom-changing-rules-of-warfare/",
-    "domain": "breitbart.com",
-    "when": "Dec 2 · 03:00z"
+    "title": "Xiaomi 18 Pro Max launches in SA : New era of smartphone innovation with dual - 200MP Leica cameras , AI - powered back display",
+    "url": "https://www.itweb.co.za/article/xiaomi-18-pro-max-launches-in-sa-new-era-of-smartphone-innovation-with-dual-200mp-leica-cameras-ai-powered-back-display/xnklOvz1Xaoq4Ymz",
+    "domain": "itweb.co.za",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation",
+    "domain": "thestar.com.my",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Mike Huckabee Hits Back As Tucker Carlson Calls Tenure  Daily Humiliation  ",
+    "url": "https://www.newsweek.com/mike-huckabee-hits-back-tucker-carlson-calls-israel-tenure-daily-humiliation-12799210",
+    "domain": "newsweek.com",
+    "when": "Dec 7 · 11:45z"
+   },
+   {
+    "title": "Congress Faces Crunch Time for Government Funding",
+    "url": "https://politicalwire.com/2026/12/07/congress-faces-crunch-time-for-government-funding/",
+    "domain": "politicalwire.com",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
@@ -751,10 +775,10 @@
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
    {
-    "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
-    "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
-    "domain": "butlereagle.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Couche - Tard in exclusive talks for Cumberland Farms , sources say",
+    "url": "http://www.calcuttanews.net/news/279484144/couche-tard-in-exclusive-talks-for-cumberland-farms-sources-say",
+    "domain": "calcuttanews.net",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
@@ -809,64 +833,22 @@
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
    {
-    "title": "How Iran transboundary waters put Iraq in a bind - AL - MONITOR : The Middle Eastʼs leading independent news source since 2012",
-    "url": "https://www.al-monitor.com/originals/2026/12/how-irans-transboundary-waters-put-iraq-bind",
-    "domain": "al-monitor.com",
-    "when": "Dec 6 · 07:30z"
+    "title": "Byron Allen rebranding Local Now OTT platform as BuzzFeed TV | News",
+    "url": "https://www.c21media.net/news/byron-allen-rebranding-local-now-ott-platform-as-buzzfeed-tv/",
+    "domain": "c21media.net",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
-    "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
-    "domain": "sundaytimes.lk",
-    "when": "Dec 6 · 04:15z"
+    "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
+    "url": "https://www.livemint.com/news/india/mother-gifted-three-flats-worth-rs-45-lakh-each-to-daughters-why-karnataka-hc-backed-cancellation-of-deeds-11796635063657.html",
+    "domain": "livemint.com",
+    "when": "Dec 7 · 11:45z"
    },
    {
-    "title": "David Puig wins Nedbank Challenge and gives ex - LIV players a sweep of European tour events",
-    "url": "https://www.aol.com/articles/david-puig-wins-nedbank-challenge-145959000.html",
-    "domain": "aol.com",
-    "when": "Dec 6 · 16:00z"
-   },
-   {
-    "title": "The strange case of Puerto Rico perfectly predicted court ruling",
-    "url": "https://www.theblaze.com/columns/opinion/the-strange-case-of-puerto-ricos-perfectly-predicted-court-ruling",
-    "domain": "theblaze.com",
-    "when": "Dec 5 · 21:30z"
-   },
-   {
-    "title": "Microsoft Stock Just Lost $320 Billion in a Week , More Than Nvidia . Here What Investors Should Do",
-    "url": "https://www.aol.com/articles/microsoft-stock-just-lost-320-201947000.html",
-    "domain": "aol.com",
-    "when": "Dec 5 · 21:30z"
-   },
-   {
-    "title": "Cocoa Processing Company PLC stabilizes cash after debt restructuring – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-    "url": "https://thestatesmanonline.com/cocoa-processing-company-plc-stabilizes-cash-after-debt-restructuring/",
-    "domain": "thestatesmanonline.com",
-    "when": "Dec 6 · 16:00z"
-   },
-   {
-    "title": "Property Buzz : The $40bn question – who really pays for Australia trust crackdown ? ",
-    "url": "https://www.smartpropertyinvestment.com.au/investor-strategy/28399-property-buzz-the-40bn-question-who-really-pays-for-australia-s-trust-crackdown",
-    "domain": "smartpropertyinvestment.com.au",
-    "when": "Dec 5 · 21:30z"
-   },
-   {
-    "title": "Kenny | What Victorian Labor loss could mean for Albanese | Glen Innes Examiner",
-    "url": "https://www.gleninnesexaminer.com.au/story/9403687/kenny-what-victorian-labors-loss-could-mean-for-albanese/",
-    "domain": "gleninnesexaminer.com.au",
-    "when": "Dec 5 · 21:30z"
-   },
-   {
-    "title": "Claude Coke : Prevent Automated Crime by Agents",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/",
-    "domain": "ghollbeck.github.io",
-    "when": "Dec 6 · 04:15z"
-   },
-   {
-    "title": "Connect to the Capitol : Johnson talks what next , Wilson wants state agency audit data",
-    "url": "https://abcnews4.com/news/state/connect-to-the-capitol-johnson-talks-whats-next-wilson-wants-state-agency-audit-data",
-    "domain": "abcnews4.com",
-    "when": "Dec 6 · 16:00z"
+    "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
+    "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
+    "domain": "livemint.com",
+    "when": "Dec 7 · 11:45z"
    }
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
