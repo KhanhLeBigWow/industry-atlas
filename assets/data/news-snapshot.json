@@ -1,30 +1,48 @@
 {
- "generated": "2026-12-11 04:49z",
+ "generated": "2026-12-12 04:37z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
-    "title": "Govt considering industry demands on capital gains tax , STT : FM Sitharaman",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261205/4528756.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
+    "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
+    "domain": "hawaiinewsnow.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Eyes turn to Fed rate decision after surprise US job losses",
-    "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
-    "domain": "aa.com.tr",
-    "when": "Dec 5 · 12:30z"
+    "title": "Joe Scarborough Rips Trump Over Nvidia Stocks Claim",
+    "url": "https://radaronline.com/p/joe-scarborough-lashes-out-trump-nvidia-stocks-managed-independently/",
+    "domain": "radaronline.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "U . S . loses 6 , 000 jobs but unemployment falls as retirements , immigration crackdown reshape job marke – Butler Eagle",
-    "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/",
-    "domain": "butlereagle.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc . ",
+    "url": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
+    "domain": "nationalpost.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
-    "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
-    "domain": "butlereagle.com",
-    "when": "Dec 5 · 12:30z"
+    "title": "Montana woman reflects on pioneering America cashmere industry",
+    "url": "https://www.ktvh.com/news/montana-ag-network/from-goat-to-garment-montana-woman-reflects-on-pioneering-americas-cashmere-industry",
+    "domain": "ktvh.com",
+    "when": "Dec 12 · 01:30z"
+   },
+   {
+    "title": "Micron Is Down 36 % From Its High . History Suggests a $5 , 000 Investment Now Will Be Worth This Much by the End of 2027 . ",
+    "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 12 · 01:30z"
+   },
+   {
+    "title": "Elauwit Connection Announces Leadership Transition and Market Update",
+    "url": "https://www.stratfordbeaconherald.com/press-releases/newsfile/elauwit-connection-announces-leadership-transition-and-market-update/",
+    "domain": "stratfordbeaconherald.com",
+    "when": "Dec 12 · 01:30z"
+   },
+   {
+    "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+    "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+    "domain": "newyorktelegraph.com",
+    "when": "Dec 12 · 01:30z"
    }
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
@@ -109,94 +127,82 @@
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
-    "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
-    "domain": "livemint.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Health - care shocks keep coming in  27 no thanks to the GOP",
+    "url": "https://nypost.com/2026/12/11/opinion/health-care-shocks-keep-coming-in-27-no-thanks-to-the-gop/",
+    "domain": "nypost.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ? ",
-    "url": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
-    "domain": "livemint.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Surprise employee health insurance fund loses nearly $3 million in three months",
+    "url": "https://www.abc15.com/news/region-west-valley/surprise/surprise-employee-health-insurance-fund-loses-nearly-3-million-in-three-months-as-medical-costs-rise",
+    "domain": "abc15.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
-    "url": "https://www.aol.com/articles/us-banks-face-pushback-efforts-100320000.html",
-    "domain": "aol.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Insurers seek clarity on tax treatment of mark - to - market gains under Indian Accounting Standards",
+    "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/insurers-seek-clarity-on-tax-treatment-of-mark-to-market-gains-under-indian-accounting-standards/articleshow/136665957.cms",
+    "domain": "economictimes.indiatimes.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Arthamrit Technologies Sets Out to Transform Odisha Business Landscape with AI , IT and Financial Solutions",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261207/4529490.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "  Get Covered Illinoi Insurance Enrollment Extension - Effingham News and Sports Leader , 979XFM and KJ Country 102 . 3",
+    "url": "https://www.thexradio.com/news/local-news/53181-get-covered-illinois-insurance-enrollment-extension/",
+    "domain": "thexradio.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Wall Street 2027 Stock Market Forecasts Are In . Here Why Im Ignoring Them . ",
-    "url": "https://www.aol.com/articles/wall-street-2027-stock-market-110702000.html",
-    "domain": "aol.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Proposed Maryland alcohol tax increase raises concerns among Eastern Shore businesses",
+    "url": "https://www.wboc.com/news/proposed-maryland-alcohol-tax-increase-raises-concerns-among-eastern-shore-businesses/article_18cd2576-7dbd-4ff3-84ee-6dc89418f9c6.html",
+    "domain": "wboc.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Stocks ease as caution prevails before Nvidia earnings",
-    "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-    "domain": "bendigoadvertiser.com.au",
-    "when": "Dec 7 · 11:45z"
+    "title": "Trump orders federal cybersecurity review as AI - fueled attacks hit states",
+    "url": "https://toronto.citynews.ca/2026/12/11/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+    "domain": "toronto.citynews.ca",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "What does a 50 bps rate hike mean for your home loan ? ",
-    "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-home-loan-emi-interest-cost-impact-11796620706031.html",
-    "domain": "livemint.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+    "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Couche - Tard in exclusive talks for Cumberland Farms , sources say",
-    "url": "http://www.calcuttanews.net/news/279484144/couche-tard-in-exclusive-talks-for-cumberland-farms-sources-say",
-    "domain": "calcuttanews.net",
-    "when": "Dec 7 · 11:45z"
+    "title": "Chambliss Hires Reed Galloway And Hollie Mayes",
+    "url": "https://www.chattanoogan.com/2026/12/11/527200/Chambliss-Hires-Reed-Galloway-And.aspx",
+    "domain": "chattanoogan.com",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Sergeyenko : Parliamentary Assembly legislative efforts focused on improving people lives",
-    "url": "https://www.sb.by/en/sergeyenko-parliamentary-assembly-s-legislative-efforts-focus-on-improving-people-s-lives.html",
-    "domain": "sb.by",
-    "when": "Dec 7 · 11:45z"
+    "title": "Charities under the pump as Christmas demand surges",
+    "url": "https://www.examiner.com.au/story/9407834/charities-under-the-pump-as-christmas-demand-surges/",
+    "domain": "examiner.com.au",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "This blood test may be better to measure harmful cholesterol – NBC New York",
-    "url": "https://www.nbcnewyork.com/news/health/blood-test-better-way-measure-harmful-cholesterol-than-ldl-panel/6580371/",
-    "domain": "nbcnewyork.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "How insurance quietly reshapes our homes",
+    "url": "https://www.wknofm.org/2026-12-11/how-insurance-quietly-reshapes-our-homes",
+    "domain": "wknofm.org",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Wise expands in the Middle East , launches multi - currency account in the UAE",
-    "url": "https://www.zawya.com/en/press-release/wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-uae-2825987",
-    "domain": "zawya.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Florida new anti - DEI law , investigation uncovers insurer hidden profits , and more",
+    "url": "https://news.wjct.org/show/florida-roundup/2026-12-11/floridas-new-anti-dei-law-investigation-uncovers-insurers-hidden-profits-and-more",
+    "domain": "news.wjct.org",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "What is happening in the US Treasury bond market ? ",
-    "url": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
-    "domain": "aol.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Accused suitcase murderer  bizarre  courtroom antics",
+    "url": "https://www.examiner.com.au/story/9407832/accused-suitcase-murderers-bizarre-courtroom-antics/",
+    "domain": "examiner.com.au",
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Medicare Costs Are Increasing in 2027 . Here What Seniors Need to Know . ",
-    "url": "https://www.aol.com/articles/medicare-costs-increasing-2027-heres-104202000.html",
-    "domain": "aol.com",
-    "when": "Dec 7 · 11:45z"
-   },
-   {
-    "title": "End of era after 170 years as system 1 million use to be axed - what it means for you",
-    "url": "https://www.mirror.co.uk/money/end-era-after-170-years-37951759",
-    "domain": "mirror.co.uk",
-    "when": "Dec 7 · 11:45z"
-   },
-   {
-    "title": "Contributor : Teachers shouldnt have to live two hours from school",
-    "url": "https://www.latimes.com/opinion/story/2026-12-07/los-angeles-teacher-housing-affordability-commute-time",
-    "domain": "latimes.com",
-    "when": "Dec 7 · 11:45z"
+    "title": "Tiverton trader raises Pokémon card safety concerns before Christmas",
+    "url": "https://www.midweekherald.co.uk/news/26812317.tiverton-trader-raises-pok-mon-card-safety-concerns-christmas/",
+    "domain": "midweekherald.co.uk",
+    "when": "Dec 12 · 01:30z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
@@ -973,82 +979,16 @@
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
    {
-    "title": "Kevin Warsh Had to Sell More Than $100 Million of Investments to Run the Fed , and a Certificate Lets Him Put Off the Tax . A 69 - Year - Old Retiree Selling $1 Million of One Stock Owes About $190 , 000",
-    "url": "https://www.aol.com/articles/kevin-warsh-had-sell-more-222300000.html",
-    "domain": "aol.com",
-    "when": "Dec 9 · 23:45z"
-   },
-   {
-    "title": "Britannia invests ₹200 crore in NIIF Infrastructure Finance through preference shares",
-    "url": "https://www.thehindubusinessline.com/companies/britannia-invests-200-crore-in-niif-infrastructure-finance-through-preference-shares/article71794236.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 9 · 06:30z"
-   },
-   {
-    "title": "Completion of acquisition of Underdog | Company Announcement",
-    "url": "https://www.investegate.co.uk/announcement/rns/ig-group-holdings--igg/completion-of-acquisition-of-underdog/9917446",
-    "domain": "investegate.co.uk",
-    "when": "Dec 9 · 15:15z"
-   },
-   {
-    "title": "SP Apparels to invest ₹25 crore in retail subsidiary - The HinduBusinessLine",
-    "url": "https://www.thehindubusinessline.com/companies/sp-apparels-to-invest-25-crore-in-retail-subsidiary/article71794043.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 9 · 06:30z"
-   },
-   {
-    "title": "Buy Fortis Healthcare ; target of Rs 1030 : Choice Institutional Equities",
-    "url": "https://www.moneycontrol.com/news/business/stocks/buy-fortis-healthcare-target-of-rs-1030-choice-institutional-equities-14099622.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 9 · 06:30z"
-   },
-   {
-    "title": "PM Modi Prague trip : Defence industry collaboration in focus amid old heavy engineering partnership",
-    "url": "https://economictimes.indiatimes.com/news/defence/pm-modis-prague-trip-defence-industry-collaboration-in-focus-amid-old-heavy-engineering-partnership/articleshow/136581649.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 9 · 06:30z"
-   },
-   {
-    "title": "Knight Electric Renews 9K - SF Lease at 599 11th Avenue",
-    "url": "https://commercialobserver.com/2026/12/knight-electric-renews-lease-599-11th-avenue/",
-    "domain": "commercialobserver.com",
-    "when": "Dec 9 · 23:45z"
-   },
-   {
-    "title": "Data Centre Firms Raise $1 . 6 Bn In 2026 , 60 Times 2025 Level",
-    "url": "https://www.businessworld.in/article/data-centre-firms-raise-1-6-bn-in-2026-60-times-2025-level-637367",
-    "domain": "businessworld.in",
-    "when": "Dec 9 · 06:30z"
-   },
-   {
-    "title": "Romania : AJ Brand Seeks To Buy 50 % In I . A . O Business Solution , Developer (…) ",
-    "url": "https://www.romaniapress.com/news=198679",
-    "domain": "romaniapress.com",
-    "when": "Dec 9 · 23:45z"
-   },
-   {
-    "title": "Romania : Samsung Launches Contactless Payment Service Samsung Pay In Romania",
-    "url": "https://www.romaniapress.com/news=198678",
-    "domain": "romaniapress.com",
-    "when": "Dec 9 · 23:45z"
-   },
-   {
-    "title": "Romania : French Group SYCLEF Acquires Romanian Industrial Refrigeration (…) ",
-    "url": "https://www.romaniapress.com/news=198677",
-    "domain": "romaniapress.com",
-    "when": "Dec 9 · 23:45z"
-   },
-   {
-    "title": "Gloo ( GLOO ) Q3 2026 Earnings Call Transcript",
-    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/gloo-gloo-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+    "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+    "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
     "domain": "fool.com",
-    "when": "Dec 9 · 15:15z"
+    "when": "Dec 12 · 01:30z"
    },
    {
-    "title": "Dynacor Adopts Shareholder Rights Plan to Protect Against  Creeping  Bids and Unequal Treatment of Shareholders",
-    "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/dynacor-adopts-shareholder-rights-plan-to-protect-against-creeping-bids-and-unequal-treatment-of-shareholders/",
-    "domain": "chathamdailynews.ca",
-    "when": "Dec 9 · 23:45z"
+    "title": "Total Metals Announces Closing of First Tranche of Non - Brokered Private Placement",
+    "url": "https://nationalpost.com/press-releases/globe-newswire/total-metals-announces-closing-of-first-tranche-of-non-brokered-private-placement/",
+    "domain": "nationalpost.com",
+    "when": "Dec 12 · 01:30z"
    }
   ]
  }
