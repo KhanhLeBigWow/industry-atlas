@@ -1,226 +1,250 @@
 {
- "generated": "2026-12-14 02:49z",
+ "generated": "2026-12-15 09:03z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
-    "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
-    "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
-    "domain": "hawaiinewsnow.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+    "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/",
+    "domain": "ironmountaindailynews.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Joe Scarborough Rips Trump Over Nvidia Stocks Claim",
-    "url": "https://radaronline.com/p/joe-scarborough-lashes-out-trump-nvidia-stocks-managed-independently/",
-    "domain": "radaronline.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+    "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+    "domain": "bakersfieldnow.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc . ",
-    "url": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
-    "domain": "nationalpost.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "The S & P 500 is Nearly 10 % Below Its Peak . Analysts Said There Could be More Pain Ahead . ",
+    "url": "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857",
+    "domain": "ibtimes.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Montana woman reflects on pioneering America cashmere industry",
-    "url": "https://www.ktvh.com/news/montana-ag-network/from-goat-to-garment-montana-woman-reflects-on-pioneering-americas-cashmere-industry",
-    "domain": "ktvh.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "Bitcoin weakens as macro headwinds compound security concerns",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Micron Is Down 36 % From Its High . History Suggests a $5 , 000 Investment Now Will Be Worth This Much by the End of 2027 . ",
-    "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+    "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
+    "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+    "domain": "timesofoman.com",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "Rising retail credit and weak wages pose risks to India economic rebound",
+    "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "Is Walmart Soaring Share Price Signaling a Recession Is Imminent ? Jim Paulsen Thinks It Might Be . ",
+    "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/",
     "domain": "fool.com",
-    "when": "Dec 12 · 01:30z"
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Elauwit Connection Announces Leadership Transition and Market Update",
-    "url": "https://www.stratfordbeaconherald.com/press-releases/newsfile/elauwit-connection-announces-leadership-transition-and-market-update/",
-    "domain": "stratfordbeaconherald.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+    "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+    "domain": "klcc.org",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-    "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-    "domain": "newyorktelegraph.com",
-    "when": "Dec 12 · 01:30z"
+    "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+    "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+    "domain": "businesstimes.com.sg",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "Is a Stock Market Crash Coming in 2027 ? Here What History Says . ",
+    "url": "https://www.fool.com/investing/2026/12/14/is-a-stock-market-crash-coming-in-2027-heres-what-history-says/",
+    "domain": "fool.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "White House says there is no active criminal investigation of the Fed Cook before hearing",
+    "url": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
+    "domain": "wsls.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "SentinelOne Is Among A Dozen On Best Stock Lists | Investor Business Daily",
+    "url": "https://www.investors.com/research/which-stocks-just-came-on-and-off-ibd-top-stock-screens-3/",
+    "domain": "investors.com",
+    "when": "Dec 15 · 03:30z"
    }
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
    {
-    "title": "UK Atomic Energy Authority hit by cyber incident",
-    "url": "https://tribune.com.pk/story/2645374/uk-atomic-energy-authority-hit-by-cyber-incident",
-    "domain": "tribune.com.pk",
-    "when": "Dec 13 · 16:45z"
+    "title": "Prolonged global outages raise cyber terror concerns , India needs dedicated cyber laws : Expert",
+    "url": "http://www.neworleanssun.com/news/279503010/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert",
+    "domain": "neworleanssun.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats",
-    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats",
-    "domain": "thestar.com.my",
-    "when": "Dec 13 · 03:00z"
+    "title": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
+    "url": "https://www.businessinsider.com/cybersecurity-stocks-record-gains-ai-hacks-encryption-crwd-panw-2026-12",
+    "domain": "businessinsider.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-    "url": "https://www.kcra.com/article/ssa-cuts-state-unemployment-connections-amid-cyberattacks/74685274",
-    "domain": "kcra.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June . Could A Nvidia Forecast Cut Be The Turning Point ? ",
+    "url": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852",
+    "domain": "ibtimes.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
-    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
-    "domain": "thestar.com.my",
-    "when": "Dec 13 · 03:00z"
+    "title": "US government agencies targeted in AI - driven attacks exploiting Microsoft flaw",
+    "url": "https://www.thehindubusinessline.com/info-tech/us-government-agencies-targeted-in-ai-driven-cyberattacks-exploiting-microsoft-vulnerability/article71816361.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Britain Burnham heads to G20 with ambitious AI aims",
-    "url": "https://www.canberratimes.com.au/story/9408289/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
-    "domain": "canberratimes.com.au",
-    "when": "Dec 13 · 16:45z"
+    "title": "Kotak Mahindra Bank to double cybersecurity budget share to 20 % ",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Pakistan , Huawei discuss cooperation in AI , connectivity",
-    "url": "https://www.radio.gov.pk/13-12-2026/pakistan-huawei-to-strengthen-cooperation-in-ai-connectivity",
-    "domain": "radio.gov.pk",
-    "when": "Dec 13 · 16:45z"
+    "title": "Hackers exploited Microsoft flaw to target federal , state and local agencies , security firms say",
+    "url": "https://www.news4jax.com/business/2026/12/14/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/",
+    "domain": "news4jax.com",
+    "when": "Dec 15 · 03:30z"
    },
    {
-    "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ? ",
-    "url": "https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/?source=iedfolrf0000001",
+    "title": "G20 leaders warn of AI catastrophe , cybersecurity risks as Trump backs US AI push",
+    "url": "https://www.thehindubusinessline.com/news/world/g20-leaders-warn-of-ai-catastrophe-as-trump-pushes-us-dominance-in-technology-race/article71816359.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "US Patent Office confirms hacking , says impact  very limited  ",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-patent-office-confirms-hacking-says-impact-very-limited/articleshow/136735162.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "G20 summit opens with leaders split on AI governance , trade and Ukraine",
+    "url": "https://www.timesleader.com/news/1771544/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine",
+    "domain": "timesleader.com",
+    "when": "Dec 15 · 03:30z"
+   },
+   {
+    "title": "AI - powered hackers targeted US nuclear and space facilities",
+    "url": "http://www.cambodiantimes.com/news/279504410/ai-powered-hackers-targeted-us-nuclear-and-space-facilities-researchers",
+    "domain": "cambodiantimes.com",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "  Humans must remain in charge : Albanese warns of looming AI and cyber risks , calls for action at G20",
+    "url": "http://www.myanmarnews.net/news/279504000/humans-must-remain-in-charge-albanese-warns-of-looming-ai-and-cyber-risks-calls-for-action-at-g20",
+    "domain": "myanmarnews.net",
+    "when": "Dec 15 · 03:30z"
+   },
+   {
+    "title": "Jamii LLM : Breaking language barriers , unlocking opportunities",
+    "url": "https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/",
+    "domain": "dailynews.co.tz",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "Micron Stock Has Become a Solid Buy After This Latest Development",
+    "url": "https://www.fool.com/investing/2026/12/14/micron-stock-has-become-a-solid-buy-after-this-latest-development/",
     "domain": "fool.com",
-    "when": "Dec 13 · 03:00z"
-   },
-   {
-    "title": "Trinity College systems face disruption after  cybersecurity incident  – The Irish Times",
-    "url": "https://www.irishtimes.com/ireland/education/2026/12/13/trinity-college-systems-face-disruption-after-cybersecurity-incident/",
-    "domain": "irishtimes.com",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "In HelloNation , Managed IT Services Expert John Brenner Explains What Multi - Factor Authentication Really Protects",
-    "url": "https://www.prnewswire.com/news-releases/in-hellonation-managed-it-services-expert-john-brenner-explains-what-multi-factor-authentication-really-protects-302964672.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "Delhi L - G T . S . Sandhu hosts Lieutenant Governor of Maryland , hints at partnership",
-    "url": "https://www.prokerala.com/news/articles/a1848512.html",
-    "domain": "prokerala.com",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "Elon Musk  T  country warning in China sparks debate online",
-    "url": "https://www.thenews.com.pk/latest/1427523-elon-musks-t-country-warning-in-china-sparks-debate-online",
-    "domain": "thenews.com.pk",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "The disappearing craft of India hand - painted film posters",
-    "url": "https://www.thestar.com.my/lifestyle/culture/2026/12/13/the-disappearing-craft-of-india039s-hand-painted-film-posters",
-    "domain": "thestar.com.my",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "Sgcarmart system hit by unauthorised data access in cyber security incident",
-    "url": "https://www.asiaone.com/singapore/sgcarmart-customers-personal-data-security-incident",
-    "domain": "asiaone.com",
-    "when": "Dec 13 · 16:45z"
-   },
-   {
-    "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
-    "url": "https://www.timminspress.com/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
-    "domain": "timminspress.com",
-    "when": "Dec 13 · 16:45z"
+    "when": "Dec 14 · 17:45z"
    }
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Report : Anthropic Posted Job Listing for AI Robot Security Researcher",
-    "url": "https://www.breitbart.com/politics/2026/12/12/report-anthropic-posted-job-listing-for-ai-robot-security-researcher/",
-    "domain": "breitbart.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Perennial Value backs Nexis ahead of 2028 exit as robotics player raises capital for expansion",
+    "url": "https://www.afr.com/street-talk/perennial-value-backs-perth-based-robotics-biz-ahead-of-2028-exit-20261215-p61m1i",
+    "domain": "afr.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Gilligan Island Actor Jim Backus Starred In An Unaired TV Pilot Based On A Classic  50s Movie",
-    "url": "https://www.slashfilm.com/2339106/gilligans-island-jim-backus-unaired-pilot-50s-movie-father-of-the-bride/",
-    "domain": "slashfilm.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Advocates seek state oversight of Indiana utility ownership changes after AES buyout – Inside INdiana Business",
+    "url": "https://www.insideindianabusiness.com/articles/advocates-seek-state-oversight-of-indiana-utility-ownership-changes-after-aes-buyout",
+    "domain": "insideindianabusiness.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-    "url": "https://www.whec.com/ap-top-news/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/",
-    "domain": "whec.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "PR News | Definition 6 Returns to Independent Ownership",
+    "url": "https://www.odwyerpr.com/story/public/25762/2026-12-14/definition-6-returns-independent-ownership.html",
+    "domain": "odwyerpr.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Android users warned of malware impersonating united kingdom banks",
-    "url": "https://www.swindonadvertiser.co.uk/news/26814206.android-users-warned-malware-impersonating-uk-banks/",
-    "domain": "swindonadvertiser.co.uk",
-    "when": "Dec 13 · 16:45z"
+    "title": "Your Insurer Can See Your Credit . In a Few States , It Cant . ",
+    "url": "https://247wallst.com/personal-finance/2026/12/14/your-insurer-can-see-your-credit-in-a-few-states-it-cant/",
+    "domain": "247wallst.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-    "url": "https://www.kcra.com/article/ssa-cuts-state-unemployment-connections-amid-cyberattacks/74685274",
-    "domain": "kcra.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "How to handle insurance in the shared economy",
+    "url": "https://www.news4jax.com/money/2026/12/14/how-to-handle-insurance-in-the-shared-economy/",
+    "domain": "news4jax.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Will 2027 Be the year of the global Euro ? ",
-    "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-    "domain": "interest.co.nz",
-    "when": "Dec 13 · 03:00z"
+    "title": "Kotak Mahindra Bank to double cybersecurity budget share to 20 % ",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "DWP hands older state pensioners early £739 this Christmas with two digit code",
-    "url": "https://www.express.co.uk/finance/personalfinance/2273502/dwp-hands-state-pensioners-early",
-    "domain": "express.co.uk",
-    "when": "Dec 13 · 16:45z"
+    "title": "RBI AI guidance puts bank oversight and customer protection in focus",
+    "url": "https://www.business-standard.com/opinion/editorial/rbi-s-ai-guidance-puts-banks-oversight-and-customer-protection-in-focus-126121401420_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Lego buys all of Legoland , Gardaland , the London Eye and Madame Tussauds",
-    "url": "https://www.thevermilion.com/lego-buys-all-of-legoland-gardaland-the-london-eye-and-madame-tussauds/article_23855/",
-    "domain": "thevermilion.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Senate body leans against fixed export dates for kinnow , mango - Business",
+    "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+    "domain": "dawn.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "JD Vance : Socialists Like Mamdani Sell Retribution",
-    "url": "https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/",
-    "domain": "breitbart.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Cyber attack warnings : How much money should you keep in a second bank account ? ",
+    "url": "https://www.oneroof.co.nz/news/cyber-attack-warnings-how-much-money-should-you-keep-in-a-second-bank-account-50709",
+    "domain": "oneroof.co.nz",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Dual Republican Victories in Louisiana Officially Bring Midterms to an End",
-    "url": "https://townhall.com/news/frank-camp/2026/12/13/dual-republican-victories-in-louisiana-officially-bring-midterms-to-an-end-n2687989",
-    "domain": "townhall.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Rising retail credit and weak wages pose risks to India economic rebound",
+    "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Sgcarmart system hit by unauthorised data access in cyber security incident",
-    "url": "https://www.asiaone.com/singapore/sgcarmart-customers-personal-data-security-incident",
-    "domain": "asiaone.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "UMass study : New York single - payer plan could lower overall health care costs about 11 % ",
+    "url": "https://www.wcax.com/2026/12/14/umass-study-new-york-single-payer-plan-could-lower-overall-health-care-costs-about-11/",
+    "domain": "wcax.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "3 teenagers to be charged over stolen motorcycle",
-    "url": "https://www.straitstimes.com/singapore/3-teenagers-to-be-charged-after-allegedly-stealing-motorcycle-in-sengkang",
-    "domain": "straitstimes.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Bonus : Insurers made record profits last year . Where is the risk hiding ? From  How We Survive  ",
+    "url": "https://www.marketplace.org/episode/2026/12/02/bonus-insurers-made-record-profits-last-year-where-is-the-risk-hiding-from-how-we-survive",
+    "domain": "marketplace.org",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Absa Next launches as all ‑ in ‑ one finance app targeting one million users in first year",
-    "url": "https://kenya-today.com/report-absa-next-launches-as-allinone-finance-app-targeting-one-million-users-in-first-year-42391/",
-    "domain": "kenya-today.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Zurich life insurance repricing raises in - force policy questions",
+    "url": "https://www.insurancebusinessmag.com/au/news/life-insurance/zurich-life-insurance-repricing-raises-inforce-policy-questions-601072.aspx",
+    "domain": "insurancebusinessmag.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "3 teenagers arrested for stealing motorcycle in Sengkang ; 1 probed for underage riding",
-    "url": "https://www.asiaone.com/singapore/sengkang-stolen-motorcycle-teenagers-arrested",
-    "domain": "asiaone.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "After Woolworths , cyber cover is no longer a technology issue",
+    "url": "https://www.insurancebusinessmag.com/au/news/cyber/after-woolworths-cyber-cover-is-no-longer-a-technology-issue-601081.aspx",
+    "domain": "insurancebusinessmag.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Principal Financial 401 ( k ) Outage : No Restore Date Given to Employers",
-    "url": "https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/",
-    "domain": "breitbart.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Today mortgage rates : 30 - year fixed 6 . 75 %– 7 . 5 % as posted lender rates hold across the board",
+    "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html",
+    "domain": "aol.com",
+    "when": "Dec 14 · 17:45z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
@@ -477,168 +501,168 @@
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
    {
-    "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-    "url": "https://abc7.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/",
-    "domain": "abc7.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Boeing Is Now Archer Aviation Biggest Shareholder . Here What Boeing Got -- and What Archer Gave Up . ",
+    "url": "https://www.aol.com/articles/boeing-now-archer-aviations-biggest-170502000.html",
+    "domain": "aol.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Supply Chain Management vs . Logistics : What the Difference ? ",
-    "url": "https://smallbiztrends.com/what-is-difference-between-supply-chain-management-and-logistics/",
-    "domain": "smallbiztrends.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "How Spitfire builders made Bournemouth an airliner boomtown",
+    "url": "https://www.bournemouthecho.co.uk/news/26803575.spitfire-builders-made-bournemouth-airliner-boomtown/",
+    "domain": "bournemouthecho.co.uk",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "  Mumbai more serious place for raising money than London : Sanjeev Sanyal says India manufacturing is growing",
-    "url": "https://www.businesstoday.in/latest/economy/story/mumbai-more-serious-place-for-raising-money-than-london-sanjeev-sanyal-says-indias-manufacturing-is-growing-572980-2026-12-13",
-    "domain": "businesstoday.in",
-    "when": "Dec 13 · 16:45z"
+    "title": "Holiday shipping costs rise as free delivery minimums climb",
+    "url": "https://www.ktiv.com/2026/12/14/why-online-shoppers-may-have-spend-more-free-shipping-this-holiday-season/",
+    "domain": "ktiv.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "  Bring down business costs , outperform Vietnam : Amitabh Kant message to states after India Canada trade deal",
-    "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13",
-    "domain": "businesstoday.in",
-    "when": "Dec 13 · 16:45z"
+    "title": "Aerospace growth must be a national mission : Defence Secretary",
+    "url": "https://dailypioneer.com/india/aerospace-growth-must-be-a-national-mission-defence-secretary",
+    "domain": "dailypioneer.com",
+    "when": "Dec 15 · 03:30z"
    },
    {
-    "title": "Iran Replaces All Air Defense Systems Lost in US - israeli War , Top Commander Says",
-    "url": "https://www.islamicinvitationturkey.com/iran-replaces-all-air-defense-systems-lost-in-us-israeli-war-top-commander-says/",
-    "domain": "islamicinvitationturkey.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Boeing stock down on 777X engine setback , as first deliveries may be at risk",
+    "url": "https://www.aol.com/articles/boeing-stock-down-777x-engine-171214000.html",
+    "domain": "aol.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Ahsan urges industries to focus on capacity , quality , innovation",
-    "url": "https://www.radio.gov.pk/13-12-2026/ahsan-urges-industries-to-focus-on-capacity-quality-innovation",
-    "domain": "radio.gov.pk",
-    "when": "Dec 13 · 16:45z"
+    "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
+    "url": "http://www.neworleanssun.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
+    "domain": "neworleanssun.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues . ",
-    "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
-    "domain": "newsroompanama.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "UK healthcare imports rise 22 % to £34 . 1bn in five years | Richmond and Twickenham Times",
+    "url": "https://www.richmondandtwickenhamtimes.co.uk/news/26817969.uk-healthcare-imports-rise-22-34-1bn-five-years/",
+    "domain": "richmondandtwickenhamtimes.co.uk",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Elon Musk  T  country warning in China sparks debate online",
-    "url": "https://www.thenews.com.pk/latest/1427523-elon-musks-t-country-warning-in-china-sparks-debate-online",
-    "domain": "thenews.com.pk",
-    "when": "Dec 13 · 16:45z"
+    "title": "Supply Chain Disruptions ⋆ Electronics Weekly",
+    "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
+    "domain": "electronicsweekly.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-    "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Trump , Vietnam Tô Lâm sign trade pact slashing tariffs , locking in $2 . 6B in U . S . farm goods and 20 Boeing jets – One America News Network",
+    "url": "https://www.oann.com/newsroom/trump-vietnams-to-lam-sign-trade-pact-slashing-tariffs-locking-in-2-6b-in-u-s-farm-goods-and-20-boeing-jets/",
+    "domain": "oann.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Panettone loaves are a Christmas tradition . Here are some favorites",
-    "url": "https://www.bostonherald.com/2026/12/13/panettone-loaves-christmas/",
-    "domain": "bostonherald.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Trezor Discloses Further Data Leak Affecting 114K Customers",
+    "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+    "domain": "cointelegraph.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Asheville welcomes back  The Big Fish  sculpture after Helene",
-    "url": "https://www.wyff4.com/article/helene-big-fish-asheville-river-arts/74686012",
-    "domain": "wyff4.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "Semiconductor and tech infrastructure jobs boost US tech employment in November",
+    "url": "https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html",
+    "domain": "computerworld.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Pierre Fabre Pharmaceuticals announces updated Phase 3 tabelecleucel data at American Society of Hematology meeting in Epstein - Barr virus - positive post - transplant lymphoproliferative disease ( EBV+ PTLD ) ",
-    "url": "https://www.prnewswire.com/news-releases/pierre-fabre-pharmaceuticals-announces-updated-phase-3-tabelecleucel-data-at-american-society-of-hematology-meeting-in-epstein-barr-virus-positive-post-transplant-lymphoproliferative-disease-ebv-ptld-302966069.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 13 · 16:45z"
+    "title": "India plans to phase out mercury thermometers , blood pressure monitors by 2030",
+    "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/india-plans-to-phase-out-mercury-thermometers-blood-pressure-monitors-by-2030/articleshow/136745345.cms",
+    "domain": "economictimes.indiatimes.com",
+    "when": "Dec 15 · 04:30z"
    }
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
    {
-    "title": "Amazon eyes 10 % of India retail textile , apparel exports by 2030",
-    "url": "https://economictimes.indiatimes.com/tech/technology/amazon-eyes-10-of-indias-retail-textile-apparel-exports-by-2030/articleshow/136626826.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Chewy vs . Booking : Here the Stock Id Choose",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/14/chewy-vs-booking-here-s-the-stock-i-d-choose/",
+    "domain": "fool.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Maserati outlines new strategy with Chinese partners and two additional models",
-    "url": "https://www.timeslive.co.za/motoring/2026-12-10-maserati-outlines-new-strategy-with-chinese-partners-and-two-additional-models/",
-    "domain": "timeslive.co.za",
-    "when": "Dec 10 · 15:00z"
+    "title": "Is Walmart Soaring Share Price Signaling a Recession Is Imminent ? Jim Paulsen Thinks It Might Be . ",
+    "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/",
+    "domain": "fool.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Did This Porsche Salesman Try To Up - Sell Her ? ",
-    "url": "https://brobible.com/culture/article/porsche-texas-salesman-link/",
-    "domain": "brobible.com",
-    "when": "Dec 10 · 15:00z"
-   },
-   {
-    "title": "Five - Star Living . No Checkout Time . ",
-    "url": "https://www.theyeshivaworld.com/news/promotions/2634795/five-star-living-no-checkout-time.html",
-    "domain": "theyeshivaworld.com",
-    "when": "Dec 10 · 15:00z"
-   },
-   {
-    "title": "Seven companies penalised for colluding to set bottled - water prices",
-    "url": "https://bdnews24.com/bangladesh/v8q37g8i7u",
-    "domain": "bdnews24.com",
-    "when": "Dec 10 · 15:00z"
-   },
-   {
-    "title": "Inflation cooled a little in November due to a decline in energy prices",
-    "url": "https://www.aol.com/articles/inflation-cooled-little-november-due-133948000.html",
+    "title": "How Much You Should Tip At A Buffet ( And If You Even Need To ) ",
+    "url": "https://www.aol.com/articles/much-tip-buffet-even-163500000.html",
     "domain": "aol.com",
-    "when": "Dec 10 · 15:00z"
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "November CPI : Inflation cooled slightly",
-    "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
-    "domain": "nbcnews.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Stage Tour Debuts in 5th on the united kingdom Retail Charts",
+    "url": "https://www.vgchartz.com/article/469942/stage-tour-debuts-in-5th-on-the-uk-retail-charts/",
+    "domain": "vgchartz.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Fyre Festival announces 2027 comeback in Fiji",
-    "url": "https://www.fox4news.com/news/fyre-festival-announces-2027-comeback-fiji",
-    "domain": "fox4news.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
+    "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+    "domain": "timesofoman.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "OnePlus Pad Go 2r Unboxing and First Impressions",
-    "url": "https://www.fonearena.com/blog/498428/oneplus-pad-go-2r-unboxing-first-impressions.html",
-    "domain": "fonearena.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Amazon stock forecast 2027 : Why one Wall Street bank sees big gains as AWS AI growth accelerates",
+    "url": "https://www.aol.com/articles/amazon-stock-forecast-2027-why-170225000.html",
+    "domain": "aol.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Cats at Home Cat Spa opens third feline - only spa in Diss",
-    "url": "https://www.eveningnews24.co.uk/news/26805388.cats-home-cat-spa-opens-third-feline-only-spa-diss/",
-    "domain": "eveningnews24.co.uk",
-    "when": "Dec 10 · 15:00z"
+    "title": "Rising retail credit and weak wages pose risks to India economic rebound",
+    "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Portugal to get a new shopping centre",
-    "url": "https://www.theportugalnews.com/news/2026-12-10/portugal-to-get-a-new-shopping-centre/1128911",
-    "domain": "theportugalnews.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Las Cruces minimum wage to rise to $13 . 47 an hour in 2027",
+    "url": "https://www.abqjournal.com/news/las-cruces-minimum-wage-to-increase-in-2027/3180854",
+    "domain": "abqjournal.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "RetailMeNot Debuts the 2026 Shoppie Awards , Recognizing This Year Smartest Buys and Standout Products",
-    "url": "https://www.prnewswire.com/news-releases/retailmenot-debuts-the-2026-shoppie-awards-recognizing-this-years-smartest-buys-and-standout-products-302963471.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Mehta Hitech Industries IPO listing today : Shares to hit D - Street after strong investor demand",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/mehta-hitech-industries-ipo-listing-today-shares-to-hit-d-street-after-strong-investor-demand/articleshow/136744640.cms",
+    "domain": "economictimes.indiatimes.com",
+    "when": "Dec 15 · 03:30z"
    },
    {
-    "title": "Hargreaves Lansdown : What gone wrong and what should I do with my money ? ",
-    "url": "https://www.theargus.co.uk/news/national/26806606.hargreaves-lansdown-gone-wrong-money/",
-    "domain": "theargus.co.uk",
-    "when": "Dec 10 · 15:00z"
+    "title": "We go inside Myer new multimillion - dollar Beauty Hall : Retailer opens new floor after weeks of construction delays - and it features spa - style rooms and Champagne while you shop",
+    "url": "https://www.dailymail.com/lifestyle/article-16369721/Myer-multimillion-dollar-Beauty-Hall.html",
+    "domain": "dailymail.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Quarterra Announces Start of Pre - Leasing at Emblem Bend",
-    "url": "https://www.prnewswire.com/news-releases/quarterra-announces-start-of-pre-leasing-at-emblem-bend-302962965.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Philippine tycoon Vista Land faces make - or - break debt deadline on Dec 15",
+    "url": "https://www.businesstimes.com.sg/international/asean/philippine-tycoons-vista-land-faces-make-or-break-debt-deadline",
+    "domain": "businesstimes.com.sg",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts",
-    "url": "https://abc7chicago.com/story/5-arrested-1m-retail-theft-ring-involving-hacked-amazon-accounts/20141471/",
-    "domain": "abc7chicago.com",
-    "when": "Dec 10 · 15:00z"
+    "title": "Cage Eggs in Vienna Shops ? What the Label Reveals",
+    "url": "https://www.vol.at/cage-eggs-in-viennas-shops-what-the-label-reveals/11669336",
+    "domain": "vol.at",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "26 - Year - Old Makes Annual Income Converting One Van , See $225 , 000 Build",
+    "url": "https://www.businessinsider.com/converting-van-luxury-tiny-home-earn-annual-income-photos-2026-12",
+    "domain": "businessinsider.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "PM Modi , Trump , Xi walk side by side as world leaders gather for G20 family photograph in Miami",
+    "url": "https://news.webindia123.com/news/Articles/World/20261214/4532743.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "3 Food Stocks for 2027 : One Raises Its Dividend , One Holds Steady and One Suspends It",
+    "url": "https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html",
+    "domain": "aol.com",
+    "when": "Dec 14 · 17:45z"
    }
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
@@ -731,88 +755,88 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "Tata Steel to launch over ₹16 , 000 crore open offer for APL Apollo in January",
-    "url": "https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece",
-    "domain": "thehindu.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "Perennial Value backs Nexis ahead of 2028 exit as robotics player raises capital for expansion",
+    "url": "https://www.afr.com/street-talk/perennial-value-backs-perth-based-robotics-biz-ahead-of-2028-exit-20261215-p61m1i",
+    "domain": "afr.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "RIA moves : Wealthspire , Waverly make $1B - plus additions in Ohio , NY",
-    "url": "https://www.investmentnews.com/ria-news/ria-moves-wealthspire-waverly-make-1b-plus-additions-in-ohio-ny/269365",
-    "domain": "investmentnews.com",
-    "when": "Dec 8 · 17:15z"
-   },
-   {
-    "title": "Those We Lost In 2026",
-    "url": "https://theonion.com/those-we-lost-in-2026/",
-    "domain": "theonion.com",
-    "when": "Dec 8 · 17:15z"
-   },
-   {
-    "title": "CIA Director John Ratcliffe Signals Belief that Jensen Huang Girlfriend Was Working with Chinese Intelligence",
-    "url": "https://www.breitbart.com/politics/2026/12/07/cia-director-john-ratcliffe-signals-belief-that-jensen-huangs-girlfriend-was-working-with-chinese-intelligence/",
-    "domain": "breitbart.com",
-    "when": "Dec 8 · 17:15z"
-   },
-   {
-    "title": "Man Utd takeover update as Glazers  ready to sell  after David Beckham approval",
-    "url": "https://www.aol.co.uk/articles/man-utd-takeover-glazers-ready-162300000.html",
-    "domain": "aol.co.uk",
-    "when": "Dec 8 · 17:15z"
-   },
-   {
-    "title": "Italy Intesa to pay more cash to MPS shareholders if it hits delisting threshold",
-    "url": "https://www.aol.com/articles/italys-intesa-pay-more-cash-163810000.html",
+    "title": "Boeing Is Now Archer Aviation Biggest Shareholder . Here What Boeing Got -- and What Archer Gave Up . ",
+    "url": "https://www.aol.com/articles/boeing-now-archer-aviations-biggest-170502000.html",
     "domain": "aol.com",
-    "when": "Dec 8 · 17:15z"
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "FIA president backs Zak Brown as Cadillac F1 ownership talks revealed",
-    "url": "https://www.crash.net/f1/news/1112269/1/fia-president-backs-zak-brown-cadillac-f1-ownership-talks-revealed",
-    "domain": "crash.net",
-    "when": "Dec 8 · 17:15z"
+    "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
+    "url": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
+    "domain": "timeslive.co.za",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Marvel Iron Man Steam page reportedly sees EA disclosure that  generative AI may have been used  fly in , out , and back again like Tony Stark with a broken sat - nav",
-    "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-    "domain": "rockpapershotgun.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "Pasta Berruto expands range with deal for Italian peer Giglio",
+    "url": "https://www.just-food.com/news/pasta-berruto-deal-italian-peer-giglio/",
+    "domain": "just-food.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Abington warehouse fight club explained",
-    "url": "https://attackofthefanboy.com/news/a-call-about-an-unconscious-man-led-firefighters-to-a-warehouse-fight-ring-with-hundreds-watching-and-the-ceo-says-it-was-to-raise-money-for-kids/",
-    "domain": "attackofthefanboy.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "Advocates seek state oversight of Indiana utility ownership changes after AES buyout – Inside INdiana Business",
+    "url": "https://www.insideindianabusiness.com/articles/advocates-seek-state-oversight-of-indiana-utility-ownership-changes-after-aes-buyout",
+    "domain": "insideindianabusiness.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "Press Release",
-    "url": "https://www.mining.com/press-release/?id=6b1812a00582c09af64ccdc0",
-    "domain": "mining.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "NSW DPP to prosecute all 44 charges against Nec - Angel Gorman | Bega District News",
+    "url": "https://www.begadistrictnews.com.au/story/9409202/nsw-dpp-to-prosecute-all-44-charges-against-nec-angel-gorman/",
+    "domain": "begadistrictnews.com.au",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Radio 1 names twenty presenters for Christmas takeover",
-    "url": "https://radiotoday.co.uk/2026/12/radio-1-names-twenty-presenters-christmas-takeover-2026/",
-    "domain": "radiotoday.co.uk",
-    "when": "Dec 8 · 17:15z"
+    "title": "Israel approves independent inquiry into October 7 failures",
+    "url": "http://www.israelherald.com/news/279503279/israel-approves-independent-inquiry-into-october-7-failures",
+    "domain": "israelherald.com",
+    "when": "Dec 14 · 17:45z"
    },
    {
-    "title": "AI Is Coming for Cybersecurity . Here the 1 Stock Id Buy Right Now Without Hesitation",
-    "url": "https://www.aol.com/articles/ai-coming-cybersecurity-heres-1-163802000.html",
-    "domain": "aol.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "Maine Turnpike turns to mobile barriers amid rise in work zone crashes",
+    "url": "https://fox23maine.com/newsletter-daily/maine-turnpike-turns-to-mobile-barriers-amid-rise-in-work-zone-crashes",
+    "domain": "fox23maine.com",
+    "when": "Dec 15 · 03:30z"
    },
    {
-    "title": "Sahuarita pecan groves could see housing in 5 years",
-    "url": "https://tucson.com/news/local/business/article_8c7518c8-d381-40fc-982a-d4daf2f4ae38.html",
-    "domain": "tucson.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "NYSE Warns Townsquare Media Of Market Cap Compliance | Radio & Television Business Report",
+    "url": "https://rbr.com/nyse-warns-townsquare-media-of-market-cap-compliance/",
+    "domain": "rbr.com",
+    "when": "Dec 15 · 04:30z"
    },
    {
-    "title": "Oracle Commodity Holding Corp . and Cleantech Vanadium Mining Corp . Announce TSX Venture Exchange Approval of Amended and Restated Net Smelter Return Royalty Agreement on Kentucky and Illinois Fluorspar Properties",
-    "url": "https://www.simcoereformer.ca/press-releases/newsfile/oracle-commodity-holding-corp-and-cleantech-vanadium-mining-corp-announce-tsx-venture-exchange-approval-of-amended-and-restated-net-smelter-return-royalty-agreement-on-kentucky-and-illinois-fluorspa/",
-    "domain": "simcoereformer.ca",
-    "when": "Dec 8 · 17:15z"
+    "title": "Trump claims Turkiye agreed to remove Russian S - 400s to secure F - 35 fighter jets",
+    "url": "http://www.cambodiantimes.com/news/279504418/trump-claims-turkiye-agreed-to-remove-russian-s-400s-to-secure-f-35-fighter-jets",
+    "domain": "cambodiantimes.com",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "CEP , IIT Delhi opens admissions to the fourth batch of Executive Programme in Robotics",
+    "url": "http://www.israelherald.com/news/279502883/cep-iit-delhi-opens-admissions-to-the-fourth-batch-of-executive-programme-in-robotics",
+    "domain": "israelherald.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "Brasília Bank Gets No Federal Takeover",
+    "url": "https://www.riotimesonline.com/brasilia-bank-brb-no-federal-takeover-caixa/",
+    "domain": "riotimesonline.com",
+    "when": "Dec 14 · 17:45z"
+   },
+   {
+    "title": "The former Condé Nast editor who swapped jet - setting for the united kingdom marvels",
+    "url": "https://www.thetimes.com/life-style/luxury/article/melinda-stevens-conde-nast-loupe-times-luxury-77wk6jl8w",
+    "domain": "thetimes.com",
+    "when": "Dec 15 · 04:30z"
+   },
+   {
+    "title": "NextGen Provides Corporate Update on Recent Business Operations and Centi Transaction",
+    "url": "https://www.northernnews.ca/press-releases/globe-newswire/nextgen-provides-corporate-update-on-recent-business-operations-and-centi-transaction/",
+    "domain": "northernnews.ca",
+    "when": "Dec 15 · 04:30z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
