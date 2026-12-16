@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 05:22z",
+ "generated": "2026-12-16 20:37z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -289,28 +289,82 @@
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
    {
-    "title": "Mitotech Ltd : Mitotech Completes IND / CTA - Enabling Toxicology Program for Oral Obesity Candidate MT - 1101",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393477-mitotech-ltd-mitotech-completes-ind-cta-enabling-toxicology-program-for-oral-obesity-candidate-mt-1101-004.htm",
+    "title": "Coave Therapeutics appoints Michel Dahan to strengthen its Board of Directors",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398483-coave-therapeutics-appoints-michel-dahan-to-strengthen-its-board-of-directors-399.htm",
     "domain": "finanznachrichten.de",
-    "when": "Dec 15 · 15:30z"
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Testing , Not Drug Access , Is Main Hurdle for Zidesamtinib Uptake",
-    "url": "https://www.ajmc.com/view/testing-not-drug-access-is-main-hurdle-for-zidesamtinib-uptake",
-    "domain": "ajmc.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "CARB - X supports BioVersys with US$1 . 06 million to evaluate a clinical - stage antibiotic combination against new bacterial targets",
+    "url": "https://financialpost.com/press-releases/pr-newswire/carb-x-supports-bioversys-with-us1-06-million-to-evaluate-a-clinical-stage-antibiotic-combination-against-new-bacterial-targets/",
+    "domain": "financialpost.com",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Genetics May Explain Why You Dislike Brussels Sprouts",
-    "url": "https://kdhlradio.com/ixp/66/p/brussels-sprouts-genetics-bitterness/",
-    "domain": "kdhlradio.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "Ivosidenib Added to Chemotherapy Cut IDH1 - Mutated AML Failure , Relapse or Death Risk 68 % ",
+    "url": "https://www.medicaldaily.com/ivosidenib-intensive-chemotherapy-idh1-aml-hovon150-ash-2026-482412",
+    "domain": "medicaldaily.com",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "PM Modi visit marks  new milestone  in Belgium - India relations , says Brussels",
-    "url": "https://ianslive.in/pm-modis-visit-marks-new-milestone-in-belgium-india-relations-says-brussels--20261215163954",
-    "domain": "ianslive.in",
-    "when": "Dec 15 · 11:45z"
+    "title": "IVF Patients Paying Hundreds per Box for Crinone Get an FDA - Approved First Generic , with Launch Timing Unknown",
+    "url": "https://www.medicaldaily.com/fda-approves-first-generic-crinone-ivf-gel-482413",
+    "domain": "medicaldaily.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "A new TB vaccine , persistent health threats",
+    "url": "https://www.thehindu.com/sci-tech/health/health-matters-a-new-tb-vaccine-persistent-health-threats/article71817068.ece",
+    "domain": "thehindu.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "A step forward | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
+    "domain": "theshillongtimes.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "GrowthCap Ventures targets ₹1 , 000 crore for second fund , focuses on deeptech and AI",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/growthcap-ventures-targets-1000-crore-for-second-fund-focuses-on-deeptech-and-ai/article71821056.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Editorial : Rosy wage figures dont tell region full economy story – Lowell Sun",
+    "url": "https://www.lowellsun.com/2026/12/16/editorial-rosy-wage-figures-dont-tell-regions-full-economy-story/",
+    "domain": "lowellsun.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Publisher Platform : Are they the same outbreak ? ",
+    "url": "https://cedarnews.net/newstasks/1289881/publishers-platform-they-same-outbreak/",
+    "domain": "cedarnews.net",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Diamonds To Drugs : What The US Deal Delivers - News Today",
+    "url": "https://newstodaynet.com/2026/12/16/diamonds-to-drugs-what-the-us-deal-delivers/",
+    "domain": "newstodaynet.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out  who they are  – Winnipeg Free Press",
+    "url": "https://www.winnipegfreepress.com/world/2026/12/16/outgoing-ohio-governor-dewine-says-after-midterms-both-major-parties-must-figure-out-who-they-are",
+    "domain": "winnipegfreepress.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Further geopolitical shocks could test global credit resilience in 2027 despite easing tensions : Fitch",
+    "url": "http://www.asiabulletin.com/news/279506734/further-geopolitical-shocks-could-test-global-credit-resilience-in-2027-despite-easing-tensions-fitch",
+    "domain": "asiabulletin.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Renewable energy news : AMPIN Energy Transition , Hawaiian Electric , Lima EnerZone , Ampotech",
+    "url": "https://greentechlead.com/energy-news/renewable-energy-news-ampin-energy-transition-hawaiian-electric-lima-enerzone-ampotech-57101",
+    "domain": "greentechlead.com",
+    "when": "Dec 16 · 07:30z"
    }
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
@@ -481,46 +535,94 @@
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
    {
-    "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
-    "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
+    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Woolworths suppliers go old school as outage drags on",
-    "url": "https://www.moreechampion.com.au/story/9409931/woolworths-suppliers-go-old-school-as-outage-drags-on/",
-    "domain": "moreechampion.com.au",
-    "when": "Dec 15 · 11:45z"
+    "title": "Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
+    "url": "https://financialpost.com/press-releases/business-wire/nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe/",
+    "domain": "financialpost.com",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Sari Nusseibeh Lonely but Vital Plea to Palestinians and Israelis",
-    "url": "https://newrepublic.com/article/218848/sari-nusseibeh-lonely-vital-plea-palestinians-israelis",
-    "domain": "newrepublic.com",
-    "when": "Dec 15 · 11:45z"
+    "title": "Nano One Materials Corp .: Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398409-nano-one-materials-corp-nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe-004.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Cybersecurity predictions 2027 : AI agents the new insider risk – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/15/cybersecurity-predictions-2027-ai-agents-the-new-insider-risk-10/",
-    "domain": "ghanamma.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
+    "url": "https://home.nzcity.co.nz/news/article.aspx?id=460052",
+    "domain": "home.nzcity.co.nz",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
-    "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
-    "domain": "ianslive.in",
-    "when": "Dec 15 · 11:45z"
+    "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+    "url": "https://allafrica.com/stories/202612160099.html",
+    "domain": "allafrica.com",
+    "when": "Dec 16 · 05:30z"
    },
    {
-    "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
-    "url": "http://www.southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
-    "domain": "southeastasiapost.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "Trump claims India agreed to reduce , eliminate tariffs on all US industrial goods",
+    "url": "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
+    "domain": "scroll.in",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
-    "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
-    "domain": "nvdaily.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "Premier Energies to invest in US solar module maker Heliene",
+    "url": "https://www.thehindubusinessline.com/companies/premier-energies-to-invest-in-us-solar-manufacturer-heliene-expand-manufacturing-partnership/article71821189.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "  Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
+    "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
+    "domain": "thehindu.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Garfield team to forfeit 5 games over enrollment decision protest",
+    "url": "https://komonews.com/news/local/garfield-team-to-forfeit-5-games-over-enrollment-decision-protest-odea-academy-of-arts-and-science-eastside-catholic-metro-league-tournament-advisory-committee",
+    "domain": "komonews.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "World leaders look past Trump at G20 that put him at center",
+    "url": "https://www.spokesman.com/stories/2026/dec/15/world-leaders-look-past-trump-at-g20-that-put-him-/",
+    "domain": "spokesman.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Google TPU v10 Could Be MediaTek First Test Case For Mixing Intel EMIB With TSMC CoWoS , Giving Google A Second Packaging Source",
+    "url": "https://wccftech.com/google-tpu-v10-hybrid-packaging-tech-mediatek-combines-intel-emib-tsmc-cowos/",
+    "domain": "wccftech.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Underlying U . S . producer prices rise as energy shock lingers",
+    "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+    "domain": "spokesman.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "A step forward | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
+    "domain": "theshillongtimes.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+    "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+    "domain": "nextbigfuture.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
+    "url": "https://city.udn.com/2976/7295372?raid=7301531",
+    "domain": "city.udn.com",
+    "when": "Dec 16 · 07:30z"
    }
   ],
   "(\"continuation vehicle\" OR \"secondaries market\" OR \"GP stakes\" OR \"private equity secondaries\" OR \"secondaries fund\")": [
@@ -533,10 +635,82 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
-    "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 15 · 15:30z"
+    "title": "AI the future for legal start - up Parachute as seed funding raises $4 . 65m",
+    "url": "https://www.afr.com/street-talk/former-eucalyptus-exec-raises-seed-funding-for-legal-ai-start-up-20261216-p61n0d",
+    "domain": "afr.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Pengana Rhett Kessler steps down as Blackwattle deal takes shape",
+    "url": "https://www.afr.com/street-talk/pengana-s-rhett-kessler-hangs-up-his-boots-after-blackwattle-deal-20261216-p61n2f",
+    "domain": "afr.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Goldman Sachs starts buyer hunt for The Ardonagh Group Envest",
+    "url": "https://www.afr.com/street-talk/goldman-bankers-starts-buyer-hunt-for-ardonagh-s-300m-a-year-envest-20261216-p61m5z",
+    "domain": "afr.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Alive Capital S . A .: Omnia Capital B . V . plans €180 million energy investments in Romania in 2027",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398484-alive-capital-s-a-omnia-capital-b-v-plans-euro-180-million-energy-investments-in-romania-in-2027-399.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "New Mexico and Nevada Tungsten Targets Line Up 27 Proposed Drill Holes for 2027",
+    "url": "https://financialpost.com/press-releases/globe-newswire/new-mexico-and-nevada-tungsten-targets-line-up-27-proposed-drill-holes-for-2027/",
+    "domain": "financialpost.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Councils to get new fast power to buy  dilapidated  houses",
+    "url": "https://www.cambridge-news.co.uk/news/uk-world-news/councils-new-fast-power-buy-35061319",
+    "domain": "cambridge-news.co.uk",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
+    "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
+    "domain": "forexcrunch.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "  Extortion  | Inside Trump plan to sell off Cuba oil , land",
+    "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+    "domain": "spokesman.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "EMMA Capital boosts Romania presence with Princess Casino deal",
+    "url": "https://igamingbusiness.com/strategy/emma-capital-expands-romania-presence-princess-casino-acquisition/",
+    "domain": "igamingbusiness.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "J - K : Baba Ghulam Shah Badshah University hosts three - day youth festival in Rajouri",
+    "url": "http://www.indiagazette.com/news/279506570/j-k-baba-ghulam-shah-badshah-university-hosts-three-day-youth-festival-in-rajouri",
+    "domain": "indiagazette.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/16/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-89/",
+    "domain": "ghanamma.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "BOC to consider eminent domain for courthouse parking deck",
+    "url": "https://www.rockdalecitizen.com/news/boc-to-consider-eminent-domain-for-courthouse-parking-deck/article_133d0ec4-20cb-40f6-8516-923cb5e243b6.html",
+    "domain": "rockdalecitizen.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "City council approves comprehensive plan for Newark future",
+    "url": "http://www.newarkpostonline.com/news/city-council-approves-comprehensive-plan-for-newarks-future/article_7135448c-3ebd-4840-af21-3b8406498e75.html",
+    "domain": "newarkpostonline.com",
+    "when": "Dec 16 · 07:30z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
@@ -563,28 +737,58 @@
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
    {
-    "title": "Departing Scranton Mayor Paige Cognetti had historic , eventful 7 - year tenure",
-    "url": "https://www.thetimes-tribune.com/2026/12/12/departing-scranton-mayor-paige-cognetti-had-historic-eventful-7-year-tenure/",
-    "domain": "thetimes-tribune.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Prasaditya ARC files papers with SEBI for ₹500 - cr IPO - The HinduBusinessLine",
+    "url": "https://www.thehindubusinessline.com/markets/prasaditya-arc-files-papers-with-sebi-for-500-cr-ipo/article71821094.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "Unsustainable Spending , Economic Collapse And How To Avoid It - OpEd",
-    "url": "https://www.eurasiareview.com/13122026-unsustainable-spending-economic-collapse-and-how-to-avoid-it-oped/",
-    "domain": "eurasiareview.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Minister agrees to meet MP over Brierley Homes losses",
+    "url": "https://www.yorkpress.co.uk/news/26820426.minister-agrees-meet-mp-brierley-homes-losses/",
+    "domain": "yorkpress.co.uk",
+    "when": "Dec 16 · 05:30z"
    },
    {
-    "title": "Pakistan - Germany Textile Partnership - OpEd",
-    "url": "https://www.eurasiareview.com/13122026-pakistan-germany-textile-partnership-oped/",
-    "domain": "eurasiareview.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Christmas flight disruption warning as airline staff to go on strike",
+    "url": "https://www.cambridge-news.co.uk/news/uk-world-news/christmas-flight-disruption-warning-airline-35061364",
+    "domain": "cambridge-news.co.uk",
+    "when": "Dec 16 · 07:30z"
    },
    {
-    "title": "MIGA : The Emergence of a Proto - Fascist Current within Iranian Monarchism – Socialist Project",
-    "url": "https://socialistproject.ca/2026/12/miga-emergence-of-proto-fascist-current-iran/",
-    "domain": "socialistproject.ca",
-    "when": "Dec 13 · 16:45z"
+    "title": "Gaming analyst :  Microsoft will kick off plans to spin off Xbox  in 2027",
+    "url": "https://www.windowscentral.com/gaming/xbox/gaming-analyst-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027",
+    "domain": "windowscentral.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "A new VP , old questions about political patronage - Academia",
+    "url": "http://www.thejakartapost.com/opinion/2026/12/16/a-new-vp-old-questions-about-political-patronage",
+    "domain": "thejakartapost.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Colorado Medicaid Commission Sends Lawmakers 60 Recommendations to Slow Spending",
+    "url": "https://www.medicaldaily.com/colorado-medicaid-commission-60-recommendations-agency-overhaul-482409",
+    "domain": "medicaldaily.com",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Ghana bond market trades GH¢1 . 24bn as DDEP bonds dominate – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/16/ghana-bond-market-trades-gh%C2%A21-24bn-as-ddep-bonds-dominate-11/",
+    "domain": "ghanamma.com",
+    "when": "Dec 16 · 05:30z"
+   },
+   {
+    "title": "Anglesey Mining Plc - Half Yearly Report for the Six Months to 30 September 2026",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398420-anglesey-mining-plc-half-yearly-report-for-the-six-months-to-30-september-2026-008.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 16 · 07:30z"
+   },
+   {
+    "title": "Prague Film School : Why Editing Is Where Student Filmmakers Learn to Let Go of Their Favourite Shot",
+    "url": "http://www.indiagazette.com/news/279506616/prague-film-school-why-editing-is-where-student-filmmakers-learn-to-let-go-of-their-favourite-shot",
+    "domain": "indiagazette.com",
+    "when": "Dec 16 · 07:30z"
    }
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
