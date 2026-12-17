@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 20:37z",
+ "generated": "2026-12-17 17:31z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -103,94 +103,64 @@
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Perennial Value backs Nexis ahead of 2028 exit as robotics player raises capital for expansion",
-    "url": "https://www.afr.com/street-talk/perennial-value-backs-perth-based-robotics-biz-ahead-of-2028-exit-20261215-p61m1i",
-    "domain": "afr.com",
-    "when": "Dec 15 · 04:30z"
+    "title": "Capitalworks welcomes E Squared as an investor in its fourth private equity fund",
+    "url": "https://www.timeslive.co.za/news/2026-12-17-capitalworks-welcomes-e-squared-as-an-investor-in-its-fourth-private-equity-fund/",
+    "domain": "timeslive.co.za",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Advocates seek state oversight of Indiana utility ownership changes after AES buyout – Inside INdiana Business",
-    "url": "https://www.insideindianabusiness.com/articles/advocates-seek-state-oversight-of-indiana-utility-ownership-changes-after-aes-buyout",
-    "domain": "insideindianabusiness.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Diego Straziota Named CD & R Partner",
+    "url": "https://www.prnewswire.com/news-releases/diego-straziota-named-cdr-partner-302969793.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "PR News | Definition 6 Returns to Independent Ownership",
-    "url": "https://www.odwyerpr.com/story/public/25762/2026-12-14/definition-6-returns-independent-ownership.html",
-    "domain": "odwyerpr.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Dealz and Poundland bought out of administration",
+    "url": "https://www.thejournal.ie/dealz-owner-poundland-bought-out-of-administration-7261793-Dec2026/",
+    "domain": "thejournal.ie",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Your Insurer Can See Your Credit . In a Few States , It Cant . ",
-    "url": "https://247wallst.com/personal-finance/2026/12/14/your-insurer-can-see-your-credit-in-a-few-states-it-cant/",
-    "domain": "247wallst.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Pirro Details Probe Into Possible Banking Bias | The Patriot KEIB AM 1150",
+    "url": "https://patriotla.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+    "domain": "patriotla.iheart.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "How to handle insurance in the shared economy",
-    "url": "https://www.news4jax.com/money/2026/12/14/how-to-handle-insurance-in-the-shared-economy/",
-    "domain": "news4jax.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Pirro Details Probe Into Possible Banking Bias",
+    "url": "https://talkradio1080.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+    "domain": "talkradio1080.iheart.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Kotak Mahindra Bank to double cybersecurity budget share to 20 % ",
-    "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 15 · 04:30z"
+    "title": "Cyber risk belongs in Ghana bank boardrooms – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/17/cyber-risk-belongs-in-ghanas-bank-boardrooms-24/",
+    "domain": "ghanamma.com",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "RBI AI guidance puts bank oversight and customer protection in focus",
-    "url": "https://www.business-standard.com/opinion/editorial/rbi-s-ai-guidance-puts-banks-oversight-and-customer-protection-in-focus-126121401420_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Türkiye short - term external debt stock falls 2 percent in October",
+    "url": "https://www.hurriyetdailynews.com/turkiyes-short-term-external-debt-stock-falls-2-percent-in-october-230674",
+    "domain": "hurriyetdailynews.com",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Senate body leans against fixed export dates for kinnow , mango - Business",
-    "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
-    "domain": "dawn.com",
-    "when": "Dec 15 · 04:30z"
+    "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
+    "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+    "domain": "jamaica-gleaner.com",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Cyber attack warnings : How much money should you keep in a second bank account ? ",
-    "url": "https://www.oneroof.co.nz/news/cyber-attack-warnings-how-much-money-should-you-keep-in-a-second-bank-account-50709",
-    "domain": "oneroof.co.nz",
-    "when": "Dec 14 · 17:45z"
+    "title": "Poundland rescue deal could save thousands of jobs",
+    "url": "https://www.theargus.co.uk/news/26825773.poundland-rescue-deal-save-thousands-jobs/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Rising retail credit and weak wages pose risks to India economic rebound",
-    "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "UMass study : New York single - payer plan could lower overall health care costs about 11 % ",
-    "url": "https://www.wcax.com/2026/12/14/umass-study-new-york-single-payer-plan-could-lower-overall-health-care-costs-about-11/",
-    "domain": "wcax.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Bonus : Insurers made record profits last year . Where is the risk hiding ? From  How We Survive  ",
-    "url": "https://www.marketplace.org/episode/2026/12/02/bonus-insurers-made-record-profits-last-year-where-is-the-risk-hiding-from-how-we-survive",
-    "domain": "marketplace.org",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "Zurich life insurance repricing raises in - force policy questions",
-    "url": "https://www.insurancebusinessmag.com/au/news/life-insurance/zurich-life-insurance-repricing-raises-inforce-policy-questions-601072.aspx",
-    "domain": "insurancebusinessmag.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "After Woolworths , cyber cover is no longer a technology issue",
-    "url": "https://www.insurancebusinessmag.com/au/news/cyber/after-woolworths-cyber-cover-is-no-longer-a-technology-issue-601081.aspx",
-    "domain": "insurancebusinessmag.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Today mortgage rates : 30 - year fixed 6 . 75 %– 7 . 5 % as posted lender rates hold across the board",
-    "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html",
-    "domain": "aol.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Poundland rescued from collapse in lifeline for 10 , 500 workers",
+    "url": "https://www.theargus.co.uk/news/national/26825579.poundland-rescued-collapse-lifeline-10-500-workers/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
@@ -443,94 +413,52 @@
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
    {
-    "title": "Chewy vs . Booking : Here the Stock Id Choose",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/14/chewy-vs-booking-here-s-the-stock-i-d-choose/",
-    "domain": "fool.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Lower gasoline prices curb US retail sales in November , but other spending strong",
+    "url": "https://www.oann.com/business/lower-gasoline-prices-curb-us-retail-sales-in-november-but-other-spending-strong/",
+    "domain": "oann.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Is Walmart Soaring Share Price Signaling a Recession Is Imminent ? Jim Paulsen Thinks It Might Be . ",
-    "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/",
-    "domain": "fool.com",
-    "when": "Dec 14 · 17:45z"
+    "title": "Holiday Shopping Starts Slow As Retail Sales Stall In November",
+    "url": "https://kfyi.iheart.com/content/2026-12-16-holiday-shopping-starts-slow-as-retail-sales-stall-in-november/",
+    "domain": "kfyi.iheart.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "How Much You Should Tip At A Buffet ( And If You Even Need To ) ",
-    "url": "https://www.aol.com/articles/much-tip-buffet-even-163500000.html",
+    "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
+    "url": "https://news3lv.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+    "domain": "news3lv.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "Abercrombie & Fitch brings back Ruehl",
+    "url": "https://www.retaildive.com/news/abercrombie-fitch-brings-back-ruehl-subbrand/886010/",
+    "domain": "retaildive.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+    "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970570.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "Swiss Watch Exports Surged in November , Highlighting Luxury Divide",
+    "url": "https://www.morningstar.com/news/dow-jones/202612171740/swiss-watch-exports-surged-in-november-highlighting-luxury-divide",
+    "domain": "morningstar.com",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "Retail News and Trends | Retail Dive",
+    "url": "https://www.retaildive.com/?page=2&_sp=ccbd0568-da01-49e8-8ad0-12c823330774",
+    "domain": "retaildive.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "The world oldest gunmaker marks 500 years under the same family",
+    "url": "https://www.aol.com/articles/italy-family-run-beretta-marks-194000000.html",
     "domain": "aol.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "Stage Tour Debuts in 5th on the united kingdom Retail Charts",
-    "url": "https://www.vgchartz.com/article/469942/stage-tour-debuts-in-5th-on-the-uk-retail-charts/",
-    "domain": "vgchartz.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
-    "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
-    "domain": "timesofoman.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Amazon stock forecast 2027 : Why one Wall Street bank sees big gains as AWS AI growth accelerates",
-    "url": "https://www.aol.com/articles/amazon-stock-forecast-2027-why-170225000.html",
-    "domain": "aol.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "Rising retail credit and weak wages pose risks to India economic rebound",
-    "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "Las Cruces minimum wage to rise to $13 . 47 an hour in 2027",
-    "url": "https://www.abqjournal.com/news/las-cruces-minimum-wage-to-increase-in-2027/3180854",
-    "domain": "abqjournal.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Mehta Hitech Industries IPO listing today : Shares to hit D - Street after strong investor demand",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/mehta-hitech-industries-ipo-listing-today-shares-to-hit-d-street-after-strong-investor-demand/articleshow/136744640.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 15 · 03:30z"
-   },
-   {
-    "title": "We go inside Myer new multimillion - dollar Beauty Hall : Retailer opens new floor after weeks of construction delays - and it features spa - style rooms and Champagne while you shop",
-    "url": "https://www.dailymail.com/lifestyle/article-16369721/Myer-multimillion-dollar-Beauty-Hall.html",
-    "domain": "dailymail.com",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Philippine tycoon Vista Land faces make - or - break debt deadline on Dec 15",
-    "url": "https://www.businesstimes.com.sg/international/asean/philippine-tycoons-vista-land-faces-make-or-break-debt-deadline",
-    "domain": "businesstimes.com.sg",
-    "when": "Dec 15 · 04:30z"
-   },
-   {
-    "title": "Cage Eggs in Vienna Shops ? What the Label Reveals",
-    "url": "https://www.vol.at/cage-eggs-in-viennas-shops-what-the-label-reveals/11669336",
-    "domain": "vol.at",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "26 - Year - Old Makes Annual Income Converting One Van , See $225 , 000 Build",
-    "url": "https://www.businessinsider.com/converting-van-luxury-tiny-home-earn-annual-income-photos-2026-12",
-    "domain": "businessinsider.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "PM Modi , Trump , Xi walk side by side as world leaders gather for G20 family photograph in Miami",
-    "url": "https://news.webindia123.com/news/Articles/World/20261214/4532743.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 14 · 17:45z"
-   },
-   {
-    "title": "3 Food Stocks for 2027 : One Raises Its Dividend , One Holds Steady and One Suspends It",
-    "url": "https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html",
-    "domain": "aol.com",
-    "when": "Dec 14 · 17:45z"
+    "when": "Dec 17 · 10:00z"
    }
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
@@ -635,160 +563,196 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "AI the future for legal start - up Parachute as seed funding raises $4 . 65m",
-    "url": "https://www.afr.com/street-talk/former-eucalyptus-exec-raises-seed-funding-for-legal-ai-start-up-20261216-p61n0d",
-    "domain": "afr.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Poundland saved from administration by Blackburn Salim Patel",
+    "url": "https://www.aol.co.uk/articles/poundland-saved-administration-blackburns-salim-090623000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Pengana Rhett Kessler steps down as Blackwattle deal takes shape",
-    "url": "https://www.afr.com/street-talk/pengana-s-rhett-kessler-hangs-up-his-boots-after-blackwattle-deal-20261216-p61n2f",
-    "domain": "afr.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Tobacco group Imperial Brands rejects £28 . 8bn offer from US and Japanese rivals",
+    "url": "https://www.aol.co.uk/articles/tobacco-group-imperial-brands-rejects-092113000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Goldman Sachs starts buyer hunt for The Ardonagh Group Envest",
-    "url": "https://www.afr.com/street-talk/goldman-bankers-starts-buyer-hunt-for-ardonagh-s-300m-a-year-envest-20261216-p61m5z",
-    "domain": "afr.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Kühne+Nagel acquires Danish haulage firm Freja",
+    "url": "https://www.swissinfo.ch/eng/swiss-industry/k%C3%BChnenagel-acquires-the-danish-haulage-firm-freja/92557868",
+    "domain": "swissinfo.ch",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Alive Capital S . A .: Omnia Capital B . V . plans €180 million energy investments in Romania in 2027",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398484-alive-capital-s-a-omnia-capital-b-v-plans-euro-180-million-energy-investments-in-romania-in-2027-399.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Dec 16 · 07:30z"
+    "title": "Poundland saved from administration in boost for 10 , 500 workers ahead of Christmas",
+    "url": "https://www.dailypost.co.uk/news/north-wales-news/poundland-saved-administration-boost-10500-35067444",
+    "domain": "dailypost.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "New Mexico and Nevada Tungsten Targets Line Up 27 Proposed Drill Holes for 2027",
-    "url": "https://financialpost.com/press-releases/globe-newswire/new-mexico-and-nevada-tungsten-targets-line-up-27-proposed-drill-holes-for-2027/",
-    "domain": "financialpost.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "$2 . 5b bus bill - Vaz defends investment despite maintenance woes and procurement questions",
+    "url": "https://jamaica-gleaner.com/article/news/20261217/25b-bus-bill-vaz-defends-investment-despite-maintenance-woes-and-procurement",
+    "domain": "jamaica-gleaner.com",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Councils to get new fast power to buy  dilapidated  houses",
-    "url": "https://www.cambridge-news.co.uk/news/uk-world-news/councils-new-fast-power-buy-35061319",
-    "domain": "cambridge-news.co.uk",
-    "when": "Dec 16 · 07:30z"
+    "title": "Major update on Poundland future after hundreds of stores at risk of | united kingdom | News",
+    "url": "https://www.express.co.uk/news/uk/2274918/major-update-poundland-store-closures-jobs",
+    "domain": "express.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
-    "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
-    "domain": "forexcrunch.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Imperial Brands rejects £28 . 8bn takeover by Marlboro - maker and Japan Tobacco",
+    "url": "https://www.aol.co.uk/articles/imperial-brands-rejects-28-8bn-091930000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "  Extortion  | Inside Trump plan to sell off Cuba oil , land",
-    "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
-    "domain": "spokesman.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Dealz and Poundland bought out of administration",
+    "url": "https://www.thejournal.ie/dealz-owner-poundland-bought-out-of-administration-7261793-Dec2026/",
+    "domain": "thejournal.ie",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "EMMA Capital boosts Romania presence with Princess Casino deal",
-    "url": "https://igamingbusiness.com/strategy/emma-capital-expands-romania-presence-princess-casino-acquisition/",
-    "domain": "igamingbusiness.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Trainer Robert Garcia picks a winner in Ryan Garcia vs Teofimo Lopez world title fight",
+    "url": "https://boxingnewsonline.net/news/robert-garcia-on-ryan-garcia-vs-lopez/",
+    "domain": "boxingnewsonline.net",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "J - K : Baba Ghulam Shah Badshah University hosts three - day youth festival in Rajouri",
-    "url": "http://www.indiagazette.com/news/279506570/j-k-baba-ghulam-shah-badshah-university-hosts-three-day-youth-festival-in-rajouri",
-    "domain": "indiagazette.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Magic : The Gathering Card Suddenly Spikes 682 % in Value",
+    "url": "https://gamerant.com/magic-the-gathering-mtg-griselbrand-value-price-spike-55-dollars/",
+    "domain": "gamerant.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/16/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-89/",
-    "domain": "ghanamma.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Poundland rescue deal could save thousands of jobs",
+    "url": "https://www.theargus.co.uk/news/26825773.poundland-rescue-deal-save-thousands-jobs/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "BOC to consider eminent domain for courthouse parking deck",
-    "url": "https://www.rockdalecitizen.com/news/boc-to-consider-eminent-domain-for-courthouse-parking-deck/article_133d0ec4-20cb-40f6-8516-923cb5e243b6.html",
-    "domain": "rockdalecitizen.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Poundland rescue deal offers hope for Suffolk stores | East Anglian Daily Times",
+    "url": "https://www.eadt.co.uk/news/26825589.poundland-rescue-deal-offers-hope-suffolk-stores/",
+    "domain": "eadt.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "City council approves comprehensive plan for Newark future",
-    "url": "http://www.newarkpostonline.com/news/city-council-approves-comprehensive-plan-for-newarks-future/article_7135448c-3ebd-4840-af21-3b8406498e75.html",
-    "domain": "newarkpostonline.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Trump Spills on Jaw - Dropping Bid to Steal Mini White House",
+    "url": "https://www.thedailybeast.com/trump-spills-on-jaw-dropping-bid-to-steal-mini-white-house",
+    "domain": "thedailybeast.com",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "Poundland rescued from collapse in lifeline for 10 , 500 workers",
+    "url": "https://www.theargus.co.uk/news/national/26825579.poundland-rescued-collapse-lifeline-10-500-workers/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
    {
-    "title": "Report : Anthropic Posted Job Listing for AI Robot Security Researcher",
-    "url": "https://www.breitbart.com/politics/2026/12/12/report-anthropic-posted-job-listing-for-ai-robot-security-researcher/",
-    "domain": "breitbart.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
+    "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+    "domain": "jamaica-gleaner.com",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "Did You Buy SpaceX Near Its $225 Peak ? Here How Long Past Mega - IPOs Took to Get Back to Even . ",
+    "url": "https://www.fool.com/investing/2026/12/17/did-you-buy-spacex-near-its-225-peak-heres-how-long-past-mega-ipos-took-to-get-back-to-even/",
+    "domain": "fool.com",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "QQQ Holders Start Owning Anthropic on Dec . 21 , After the Stock Already Ran 62 . 2 % Above Its $83 IPO Price",
+    "url": "https://www.aol.com/articles/qqq-holders-start-owning-anthropic-203335000.html",
+    "domain": "aol.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "OpenAI latest round remains unfilled as investors see Anthropic as a safer bet",
+    "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+    "domain": "fortune.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "New ChatGPT model reconstructs shredded documents -- including a Social Security card and an IRS form -- raising security alarms",
+    "url": "https://nypost.com/2026/12/16/business/new-chatgpt-model-reconstructs-shredded-documents-including-a-social-security-card-and-an-irs-form-raising-security-alarms/",
+    "domain": "nypost.com",
+    "when": "Dec 16 · 21:15z"
    }
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
    {
-    "title": "Why an 8 . 40 % Junk Bond Yield Doesnt Automatically Beat a 2 % Dividend Yield",
-    "url": "https://247wallst.com/investing/2026/12/08/why-an-8-40-junk-bond-yield-doesnt-automatically-beat-a-2-dividend-yield/",
-    "domain": "247wallst.com",
-    "when": "Dec 8 · 17:15z"
-   },
-   {
-    "title": "DOL finalizes 401 ( k ) rule easing path to private market investments",
-    "url": "https://www.investmentnews.com/retirement-planning/dol-finalizes-401k-rule-easing-path-to-private-market-investments/269363",
-    "domain": "investmentnews.com",
-    "when": "Dec 8 · 17:15z"
+    "title": "Electronic Arts to become part of Savvy Entertainment",
+    "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+    "domain": "gamesindustry.biz",
+    "when": "Dec 16 · 21:15z"
    }
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
    {
-    "title": "Prasaditya ARC files papers with SEBI for ₹500 - cr IPO - The HinduBusinessLine",
-    "url": "https://www.thehindubusinessline.com/markets/prasaditya-arc-files-papers-with-sebi-for-500-cr-ipo/article71821094.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "50 Cent Trolls Floyd Mayweather Amid Bankruptcy Battle",
+    "url": "https://www.hot97.com/news/50-cent-trolls-floyd-mayweather-amid-bankruptcy-battle/",
+    "domain": "hot97.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Minister agrees to meet MP over Brierley Homes losses",
-    "url": "https://www.yorkpress.co.uk/news/26820426.minister-agrees-meet-mp-brierley-homes-losses/",
-    "domain": "yorkpress.co.uk",
-    "when": "Dec 16 · 05:30z"
+    "title": "NCCIA picks Sumera Azam as New Operations Chief to lead Major Cybercrime Reforms",
+    "url": "https://pakobserver.net/nccia-picks-sumera-azam-as-new-operations-chief-to-lead-major-cybercrime-reforms/",
+    "domain": "pakobserver.net",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Christmas flight disruption warning as airline staff to go on strike",
-    "url": "https://www.cambridge-news.co.uk/news/uk-world-news/christmas-flight-disruption-warning-airline-35061364",
-    "domain": "cambridge-news.co.uk",
-    "when": "Dec 16 · 07:30z"
+    "title": "Dealz and Poundland bought out of administration",
+    "url": "https://www.thejournal.ie/dealz-owner-poundland-bought-out-of-administration-7261793-Dec2026/",
+    "domain": "thejournal.ie",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Gaming analyst :  Microsoft will kick off plans to spin off Xbox  in 2027",
-    "url": "https://www.windowscentral.com/gaming/xbox/gaming-analyst-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027",
-    "domain": "windowscentral.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Poundland rescue deal could save thousands of jobs",
+    "url": "https://www.theargus.co.uk/news/26825773.poundland-rescue-deal-save-thousands-jobs/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "A new VP , old questions about political patronage - Academia",
-    "url": "http://www.thejakartapost.com/opinion/2026/12/16/a-new-vp-old-questions-about-political-patronage",
-    "domain": "thejakartapost.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Retail News and Trends | Retail Dive",
+    "url": "https://www.retaildive.com/?page=2&_sp=ccbd0568-da01-49e8-8ad0-12c823330774",
+    "domain": "retaildive.com",
+    "when": "Dec 16 · 21:15z"
    },
    {
-    "title": "Colorado Medicaid Commission Sends Lawmakers 60 Recommendations to Slow Spending",
-    "url": "https://www.medicaldaily.com/colorado-medicaid-commission-60-recommendations-agency-overhaul-482409",
-    "domain": "medicaldaily.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Poundland rescue deal offers hope for Suffolk stores | East Anglian Daily Times",
+    "url": "https://www.eadt.co.uk/news/26825589.poundland-rescue-deal-offers-hope-suffolk-stores/",
+    "domain": "eadt.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Ghana bond market trades GH¢1 . 24bn as DDEP bonds dominate – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/16/ghana-bond-market-trades-gh%C2%A21-24bn-as-ddep-bonds-dominate-11/",
-    "domain": "ghanamma.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Taoiseach says  time for dialogue  between Aer Lingus and Fórsa union to avoid planned strikes",
+    "url": "https://www.thejournal.ie/micheal-martin-aer-lingus-forsa-dialogue-planned-strikes-7261747-Dec2026/",
+    "domain": "thejournal.ie",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Anglesey Mining Plc - Half Yearly Report for the Six Months to 30 September 2026",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398420-anglesey-mining-plc-half-yearly-report-for-the-six-months-to-30-september-2026-008.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Dec 16 · 07:30z"
+    "title": "Poundland rescued from collapse in lifeline for 10 , 500 workers",
+    "url": "https://www.theargus.co.uk/news/national/26825579.poundland-rescued-collapse-lifeline-10-500-workers/",
+    "domain": "theargus.co.uk",
+    "when": "Dec 17 · 10:00z"
    },
    {
-    "title": "Prague Film School : Why Editing Is Where Student Filmmakers Learn to Let Go of Their Favourite Shot",
-    "url": "http://www.indiagazette.com/news/279506616/prague-film-school-why-editing-is-where-student-filmmakers-learn-to-let-go-of-their-favourite-shot",
-    "domain": "indiagazette.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Passengers told to check flight as major airline announces second day of strikes",
+    "url": "https://www.dailypost.co.uk/news/uk-world-news/passengers-told-check-flight-major-35067115",
+    "domain": "dailypost.co.uk",
+    "when": "Dec 17 · 10:00z"
+   },
+   {
+    "title": "Leadership gaps amid VA health reorganization a concern , lawmakers say",
+    "url": "https://www.marinecorpstimes.com/news/pentagon-congress/2026/12/16/leadership-gaps-amid-vas-health-reorganization-a-concern-lawmakers-say/",
+    "domain": "marinecorpstimes.com",
+    "when": "Dec 16 · 21:15z"
+   },
+   {
+    "title": "JobsOhio made big commitments ; mass layoffs , closures and bankruptcies followed",
+    "url": "https://highlandcountypress.com/jobsohio-made-big-commitments-mass-layoffs-closures-and-bankruptcies-followed",
+    "domain": "highlandcountypress.com",
+    "when": "Dec 16 · 21:15z"
    }
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
