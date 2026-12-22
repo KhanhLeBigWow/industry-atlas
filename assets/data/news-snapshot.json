@@ -1,90 +1,96 @@
 {
- "generated": "2026-12-21 20:35z",
+ "generated": "2026-12-22 18:21z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
-    "title": "Gold rises on softer greenback ahead of key US inflation data",
-    "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+    "title": "Stock market news : U . S . stocks roll to another gain",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+    "domain": "bnnbloomberg.ca",
+    "when": "Dec 21 · 23:30z"
+   },
+   {
+    "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+    "url": "https://www.kvoa.com/news/national/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain/article_879b9bc9-4c09-58aa-8f11-9398fd9c9308.html",
+    "domain": "kvoa.com",
+    "when": "Dec 21 · 23:30z"
+   },
+   {
+    "title": "Mounting government debt keeps global bond yields elevated , raises risk of further repricing : IMF",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261222/4536046.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "Gold holds loss as crude rally revives inflation risks",
+    "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
     "domain": "businesstimes.com.sg",
-    "when": "Dec 21 · 06:15z"
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Chinese assets becoming a must - have for global investors , says HKEX CEO",
-    "url": "https://www.globaltimes.cn/page/202612/1376609.shtml",
-    "domain": "globaltimes.cn",
-    "when": "Dec 21 · 06:15z"
+    "title": "Apollo private credit fund redemption requests ease in fourth quarter",
+    "url": "https://www.dealstreetasia.com/stories/apollo-private-credit-fund-3-504676",
+    "domain": "dealstreetasia.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-    "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-    "domain": "cointelegraph.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Fairly Flat After Early Losses",
+    "url": "https://www.mortgagenewsdaily.com:443/markets/mbs-recap-12212026",
+    "domain": "mortgagenewsdaily.com",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
-    "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "What the Fed is watching in November PCE report",
+    "url": "https://www.marketplace.org/story/2026/12/21/what-the-fed-is-watching-in-novembers-pce-report",
+    "domain": "marketplace.org",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
-    "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "Fed Keeps Large Bank Capital Surcharges at 2026 Levels Through 2027",
+    "url": "https://econotimes.com/Fed-Keeps-Large-Banks-Capital-Surcharges-at-2026-Levels-Through-2027-1788585",
+    "domain": "econotimes.com",
+    "when": "Dec 21 · 23:15z"
    },
    {
-    "title": "22 , 080 : The Nasdaq Level Where a Correction Becomes a Bear Market",
-    "url": "https://www.aol.com/articles/22-080-nasdaq-level-where-040501000.html",
+    "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
+    "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
+    "domain": "wealthdaily.com",
+    "when": "Dec 21 · 23:30z"
+   },
+   {
+    "title": "Fed has room for two rate hikes in 2027 , Goldman Sachs Asset Management says",
+    "url": "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/",
+    "domain": "investinglive.com",
+    "when": "Dec 21 · 23:15z"
+   },
+   {
+    "title": "Bitcoin Is About to Break One of Its Oldest Market Patterns",
+    "url": "https://bravenewcoin.com/insights/bitcoin-is-about-to-break-one-of-its-oldest-market-patterns",
+    "domain": "bravenewcoin.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "Barclays sees  return  of the tracker mortgage in 2026",
+    "url": "https://www.aol.co.uk/articles/barclays-sees-return-tracker-mortgage-000100000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 22 · 01:15z"
+   },
+   {
+    "title": "Markets live updates : Santa rally hopes for ASX as Wall Street gains for fourth session - 22 - Dec - 2026",
+    "url": "https://home.nzcity.co.nz/news/article.aspx?id=460385&fm=psp,tst",
+    "domain": "home.nzcity.co.nz",
+    "when": "Dec 21 · 23:15z"
+   },
+   {
+    "title": "He Gen X and Has Survived Three Market Crashes , So at 58 He Keeps His $800 , 000 401 ( k ) in Cash . Playing It Safe Costs Him About $308 , 000 Before He Even Retires",
+    "url": "https://www.aol.com/articles/gen-x-survived-three-market-220140000.html",
     "domain": "aol.com",
-    "when": "Dec 21 · 06:15z"
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ? ",
-    "url": "https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1",
-    "domain": "jagranjosh.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "Home Depot Stock in 2030 : The Bull , Base , and Bear Cases",
-    "url": "https://www.aol.com/articles/home-depot-stock-2030-bull-045002000.html",
-    "domain": "aol.com",
-    "when": "Dec 21 · 06:15z"
-   },
-   {
-    "title": "Fortune Tech : What really holding the AI boom back",
-    "url": "https://fortune.com/2026/12/21/whats-really-holding-ai-boom-back/",
-    "domain": "fortune.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-    "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-    "domain": "cnbc.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "US futures climb following last week blistering pace",
-    "url": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
-    "domain": "2news.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "Mahama warns NDC : Good performance alone wont win elections ; learn to defeat  jandam  – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/21/mahama-warns-ndc-good-performance-alone-wont-win-elections-learn-to-defeat-jandam/",
-    "domain": "ghanamma.com",
-    "when": "Dec 21 · 06:15z"
-   },
-   {
-    "title": "5 Car - Buying Tips from the Experts",
-    "url": "https://www.dailyrepublic.com/online_features/travel/5-car-buying-tips-from-the-experts/article_14eeb7c0-2bf6-5f85-9c33-7a13862d411b.html",
-    "domain": "dailyrepublic.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "Ready for  The Great Lock In ? Viral money trend can improve focus",
-    "url": "https://www.standardspeaker.com/2026/12/21/ready-for-the-great-lock-in-viral-money-trend-can-improve-focus/",
-    "domain": "standardspeaker.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Homebuilder land strategy in 2027 ; why re - trading options is back",
+    "url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+    "domain": "housingwire.com",
+    "when": "Dec 21 · 23:30z"
    }
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
@@ -231,82 +237,94 @@
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
    {
-    "title": "  The Watch : America Nuclear Mission  Review : A Bracing Documentary",
-    "url": "https://variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339/",
-    "domain": "variety.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+    "domain": "oilprice.com",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "U . S . Nuclear Operators Plan 1 , 049 MW Capacity Boost by 2034",
-    "url": "https://smallbiztrends.com/u-s-nuclear-operators-plan-1049-mw-capacity-boost-by-2034/",
-    "domain": "smallbiztrends.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Lawmaker sees opportunity in Kingfisher for proposed Oklahoma nuclear campus",
+    "url": "https://www.news9.com/oklahoma-city-news/oklahoma-proposed-nuclear-campus-kingfisher-opportunity-lawmaker",
+    "domain": "news9.com",
+    "when": "Dec 22 · 04:00z"
    },
    {
-    "title": "Trump says hell meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-    "url": "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/",
-    "domain": "ksat.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "EAAIF Commits Additional $50m to Africa Clean Energy Growth – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/22/eaaif-commits-additional-50m-to-africas-clean-energy-growth/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Changes to Clean Energy Act could lead to increased BC Hydro Bills",
-    "url": "https://nanaimobulletin.com/2026/12/18/changes-to-clean-energy-act-could-lead-to-increased-bc-hydro-bills/",
-    "domain": "nanaimobulletin.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Stock market news : U . S . stocks roll to another gain",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+    "domain": "bnnbloomberg.ca",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Trump threatens to pull troops from South Korea unless they reach trade deal",
-    "url": "https://www.wmur.com/article/trump-threat-pull-troops-south-korea-unless-reach-deal-trade/74747390",
-    "domain": "wmur.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Victorian gas ban overturned : Coalition scraps Labor push for home electrification in new builds",
+    "url": "https://www.smh.com.au/politics/victoria/coalition-scraps-gas-bans-as-critics-warn-of-rising-energy-bills-20261222-p61o54.html",
+    "domain": "smh.com.au",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Radioactive Molecule Designed to Both Find and Treat Tumors Reaches First Patient , a Man With Advanced Prostate Cancer",
-    "url": "https://www.medicaldaily.com/ftx-426-theranostic-molecule-first-patient-prostate-cancer-482561",
-    "domain": "medicaldaily.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Smith : Not only fossil fuels",
+    "url": "https://www.rutlandherald.com/opinion/commentary/smith-not-only-fossil-fuels/article_2c395064-6039-5647-9f14-8a8ed9ecfaa0.html",
+    "domain": "rutlandherald.com",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Trump threatens to pull troops from South Korea unless trade deal agreed",
-    "url": "https://www.theargus.co.uk/news/national/26831907.trump-threatens-pull-troops-south-korea-unless-trade-deal-agreed/",
-    "domain": "theargus.co.uk",
-    "when": "Dec 19 · 01:00z"
+    "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
+    "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 22 · 04:00z"
    },
    {
-    "title": "Senate Passes Massive Farm Bill in Year - End Rush",
-    "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
-    "domain": "thefiscaltimes.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Iran gas shortage forces third nationwide shutdown of offices and schools",
+    "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+    "domain": "foxnews.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Minnesota official : Nuclear plant passed  hostile action  test | Local News",
-    "url": "https://www.republicaneagle.com/news/minnesota-official-nuclear-plant-passed-hostile-action-test/article_b7d7e4e4-e048-4602-bb71-f0998b586fef.html",
-    "domain": "republicaneagle.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
+    "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 22 · 04:00z"
    },
    {
-    "title": "Cheers and Jeers : Chestnuts Roasting FRIDAY ! ",
-    "url": "https://www.dailykos.com/stories/2026/12/18/800143265/community/cheers-and-jeers-chestnuts-roasting-friday/",
-    "domain": "dailykos.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+    "url": "https://www.kvoa.com/news/national/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain/article_879b9bc9-4c09-58aa-8f11-9398fd9c9308.html",
+    "domain": "kvoa.com",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Prescribed Pile Burning – South Yuba Rim Hazardous Fuels Reduction Project",
-    "url": "https://yubanet.com/regional/prescribed-pile-burning-south-yuba-rim-hazardous-fuels-reduction-project/",
-    "domain": "yubanet.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Nigeria , Japan Explore Partnership to Improve Grid Reliability – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/22/nigeria-japan-explore-partnership-to-improve-grid-reliability/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "  Preferential Access to Nearly Half the World  - The Economic Times",
-    "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "American Nuclear Society names Penn State faculty to 40 Under 40 list",
+    "url": "https://www.psu.edu/news/engineering/story/american-nuclear-society-names-penn-state-faculty-40-under-40-list",
+    "domain": "psu.edu",
+    "when": "Dec 22 · 04:00z"
    },
    {
-    "title": "Eight ways that geothermal energy can make your life better",
-    "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
-    "domain": "wmdt.com",
-    "when": "Dec 19 · 08:30z"
+    "title": "North Korea adopts new measures to bolster nuclear forces , Kim says",
+    "url": "https://www.aol.com/articles/north-korea-adopts-measures-bolster-223007000.html",
+    "domain": "aol.com",
+    "when": "Dec 21 · 23:15z"
+   },
+   {
+    "title": "  Almost reached our ultimate goal : Kim Jong Un announces additional decisive measures to intensify North Koreas nuclear posture",
+    "url": "https://news.webindia123.com/news/Articles/World/20261222/4536018.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "NNPC Targets 150 Gas Stations , 32 More CNG Facilities in Q1 2027 – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/22/nnpc-targets-150-gas-stations-32-more-cng-facilities-in-q1-2027/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 22 · 01:15z"
    }
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
@@ -397,82 +415,70 @@
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
    {
-    "title": "Coave Therapeutics appoints Michel Dahan to strengthen its Board of Directors",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398483-coave-therapeutics-appoints-michel-dahan-to-strengthen-its-board-of-directors-399.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Dec 16 · 07:30z"
+    "title": "FDA Approves Trial Injecting Cancer Patients With Bleach",
+    "url": "https://globemagazine.com/fda-approves-trial-that-will-inject-cancer-patients-with-bleach-by-inventor-with-no-medical-training/",
+    "domain": "globemagazine.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "CARB - X supports BioVersys with US$1 . 06 million to evaluate a clinical - stage antibiotic combination against new bacterial targets",
-    "url": "https://financialpost.com/press-releases/pr-newswire/carb-x-supports-bioversys-with-us1-06-million-to-evaluate-a-clinical-stage-antibiotic-combination-against-new-bacterial-targets/",
-    "domain": "financialpost.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Pennsylvania pharmacy closures leave patients traveling farther – NBC10 Philadelphia",
+    "url": "https://www.nbcphiladelphia.com/news/local/is-a-state-law-doing-enough-to-stop-pa-pharmacy-closures/4515711/",
+    "domain": "nbcphiladelphia.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Ivosidenib Added to Chemotherapy Cut IDH1 - Mutated AML Failure , Relapse or Death Risk 68 % ",
-    "url": "https://www.medicaldaily.com/ivosidenib-intensive-chemotherapy-idh1-aml-hovon150-ash-2026-482412",
-    "domain": "medicaldaily.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulation - The Zimbabwe Mail Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulat...",
+    "url": "https://thezimbabwemail.com/health/zimbabwe-becomes-first-african-nation-to-attain-top-who-maturity-level-4-status-for-medicines-and-vaccine-regulation/",
+    "domain": "thezimbabwemail.com",
+    "when": "Dec 21 · 23:15z"
    },
    {
-    "title": "IVF Patients Paying Hundreds per Box for Crinone Get an FDA - Approved First Generic , with Launch Timing Unknown",
-    "url": "https://www.medicaldaily.com/fda-approves-first-generic-crinone-ivf-gel-482413",
-    "domain": "medicaldaily.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
+    "url": "https://edmontonsun.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
+    "domain": "edmontonsun.com",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "A new TB vaccine , persistent health threats",
-    "url": "https://www.thehindu.com/sci-tech/health/health-matters-a-new-tb-vaccine-persistent-health-threats/article71817068.ece",
-    "domain": "thehindu.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Aino Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA ( R ) Using Decades of Clinical Data",
+    "url": "https://www.rutlandherald.com/ap/state/ainos-licensing-partner-to-deploy-ai-to-explore-new-therapeutic-opportunities-for-veldona-r-using/article_3a3433f6-2542-5022-a2f9-35e60bd91b6c.html",
+    "domain": "rutlandherald.com",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "A step forward | The Shillong Times",
-    "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
-    "domain": "theshillongtimes.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Praxis Precision Medicines , Inc . Investigation Notice : Levi & Korsinsky ... ",
+    "url": "https://www.pr-inside.com/praxis-precision-medicines-inc-investigation-notice-levi-korsinsky-r5255924.htm",
+    "domain": "pr-inside.com",
+    "when": "Dec 21 · 23:15z"
    },
    {
-    "title": "GrowthCap Ventures targets ₹1 , 000 crore for second fund , focuses on deeptech and AI",
-    "url": "https://www.thehindubusinessline.com/money-and-banking/growthcap-ventures-targets-1000-crore-for-second-fund-focuses-on-deeptech-and-ai/article71821056.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Praxis Precision Medicines , Inc . ( PRAX ) Securities Investigation Notice ... ",
+    "url": "https://www.pr-inside.com/praxis-precision-medicines-inc-prax-securities-investigation-notice-r5255984.htm",
+    "domain": "pr-inside.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Editorial : Rosy wage figures dont tell region full economy story – Lowell Sun",
-    "url": "https://www.lowellsun.com/2026/12/16/editorial-rosy-wage-figures-dont-tell-regions-full-economy-story/",
-    "domain": "lowellsun.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Opinion : Why Im rooting for Chinese scientists - Anchorage Daily News",
+    "url": "https://www.adn.com/opinions/2026/12/21/opinion-why-im-rooting-for-chinese-scientists/",
+    "domain": "adn.com",
+    "when": "Dec 22 · 04:00z"
    },
    {
-    "title": "Publisher Platform : Are they the same outbreak ? ",
-    "url": "https://cedarnews.net/newstasks/1289881/publishers-platform-they-same-outbreak/",
-    "domain": "cedarnews.net",
-    "when": "Dec 16 · 05:30z"
+    "title": "Arab News | Palestinian public debt hits $17 billion as Israel withholds tax revenues",
+    "url": "https://www.arabnews.com/middle-east/palestinian-public-debt-hits-17-billion-as-israel-withholds-tax-revenues-3017358",
+    "domain": "arabnews.com",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Diamonds To Drugs : What The US Deal Delivers - News Today",
-    "url": "https://newstodaynet.com/2026/12/16/diamonds-to-drugs-what-the-us-deal-delivers/",
-    "domain": "newstodaynet.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "FDA Approves Lohypto for High Blood Pressure",
+    "url": "https://www.medscape.com/viewarticle/fda-approves-lohypto-high-blood-pressure-2026a1001dla",
+    "domain": "medscape.com",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out  who they are  – Winnipeg Free Press",
-    "url": "https://www.winnipegfreepress.com/world/2026/12/16/outgoing-ohio-governor-dewine-says-after-midterms-both-major-parties-must-figure-out-who-they-are",
-    "domain": "winnipegfreepress.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "Further geopolitical shocks could test global credit resilience in 2027 despite easing tensions : Fitch",
-    "url": "http://www.asiabulletin.com/news/279506734/further-geopolitical-shocks-could-test-global-credit-resilience-in-2027-despite-easing-tensions-fitch",
-    "domain": "asiabulletin.com",
-    "when": "Dec 16 · 07:30z"
-   },
-   {
-    "title": "Renewable energy news : AMPIN Energy Transition , Hawaiian Electric , Lima EnerZone , Ampotech",
-    "url": "https://greentechlead.com/energy-news/renewable-energy-news-ampin-energy-transition-hawaiian-electric-lima-enerzone-ampotech-57101",
-    "domain": "greentechlead.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Laurus Labs rallies 5 % in weak market ; Jefferies upgrades stock to  BUY  ",
+    "url": "https://www.business-standard.com/markets/news/laurus-labs-rallies-5-in-weak-market-jefferies-upgrades-stock-to-buy-126122200182_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 22 · 06:30z"
    }
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
@@ -563,94 +569,82 @@
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
    {
-    "title": "Jaipur centuries - old jewellery legacy shines globally as hopes of US tariff relief lift India gemstone export sector",
-    "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
-    "domain": "livemint.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "Young Canadians expect to spend more on impulse buys : Survey",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/21/urge-to-splurge-survey-finds-young-canadians-expect-to-spend-more-on-impulse-buys-compared-to-parents-generation/",
+    "domain": "bnnbloomberg.ca",
+    "when": "Dec 21 · 23:30z"
    },
    {
-    "title": "Measuring LeBron James economic impact in Philly",
-    "url": "https://whyy.org/articles/lebron-james-philadelphia-economic-impact/",
-    "domain": "whyy.org",
-    "when": "Dec 21 · 13:15z"
+    "title": "Fashion chain Cue to shut down next month ; 350 jobs to go",
+    "url": "https://www.smh.com.au/business/companies/fashion-label-cue-to-shut-down-next-month-350-jobs-to-go-20261222-p61obi.html",
+    "domain": "smh.com.au",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Billy Joel $29M house leads Nassau most expensive home sales of 2026",
-    "url": "https://www.newsday.com/real-estate/nassau-gold-coast-billy-joel-ku7g6pp2",
-    "domain": "newsday.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "No buyer , no Christmas cheer for fashion house staff",
+    "url": "https://www.examiner.com.au/story/9413270/no-buyer-no-christmas-cheer-for-fashion-house-staff/",
+    "domain": "examiner.com.au",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Fortune Tech : What really holding the AI boom back",
-    "url": "https://fortune.com/2026/12/21/whats-really-holding-ai-boom-back/",
-    "domain": "fortune.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Crumlin Road : Police attend security alert in north Belfast",
+    "url": "https://www.bbc.co.uk/news/articles/ckpqqjqexvl4o",
+    "domain": "bbc.co.uk",
+    "when": "Dec 21 · 23:15z"
    },
    {
-    "title": "How OKX Shield stopped a live stablecoin account hijack",
-    "url": "https://cointelegraph.com/commissioned/inside-an-endpoint-hijack-how-okx-shield-kept-stolen-fundsfrom-leaving-the-exchange",
-    "domain": "cointelegraph.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "NNPC Targets 150 Gas Stations , 32 More CNG Facilities in Q1 2027 – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/22/nnpc-targets-150-gas-stations-32-more-cng-facilities-in-q1-2027/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
-    "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "BH Group , Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca – Commercial Observer",
+    "url": "https://commercialobserver.com/2026/12/bh-group-pebb-enterprises-office-depot-hq-boca-raton/",
+    "domain": "commercialobserver.com",
+    "when": "Dec 21 · 23:15z"
    },
    {
-    "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
-    "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
-    "domain": "livemint.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "HSBC to absorb Hang Seng investment arm in first major post - buyout integration",
+    "url": "https://www.dealstreetasia.com/stories/hsbc-hang-seng-investment-arm-504673",
+    "domain": "dealstreetasia.com",
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "AI growth could power the top - end of the private housing market",
-    "url": "https://www.businesstimes.com.sg/opinion-features/will-ais-growth-drive-wedge-between-mass-market-and-luxury-housing",
+    "title": "IKEA set to open 200 smaller stores in the coming years - here is where",
+    "url": "https://www.aol.com/articles/ikea-set-open-200-smaller-215016000.html",
+    "domain": "aol.com",
+    "when": "Dec 21 · 23:15z"
+   },
+   {
+    "title": "Century Nominees Unveils Sugarland Estate Enugu – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/22/century-nominees-unveils-sugarland-estate-enugu/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 22 · 01:15z"
+   },
+   {
+    "title": "Supreet Chemicals IPO subscribed 15 % so far on opening day ; QIBs lead demand",
+    "url": "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-subscription-status-today-december-22-should-you-apply-or-avoid-14109154.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "Nike 80 % decline since 2021 traces to brand equity , not a passing demand cycle",
+    "url": "https://247wallst.com/cards/brown-puts-nike-in-the-same-bucket-as-struggling-luxury-hous-nke-podcast-episode-01madgyk76e8t3dq5rj5gyyj1c",
+    "domain": "247wallst.com",
+    "when": "Dec 22 · 01:15z"
+   },
+   {
+    "title": "Asian tech stocks may decline as AI rally wavers",
+    "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
     "domain": "businesstimes.com.sg",
-    "when": "Dec 21 · 06:15z"
+    "when": "Dec 22 · 01:15z"
    },
    {
-    "title": "The Absolute Best Plumber in Surrey , BC",
-    "url": "https://www.zimbio.com/best-plumbers-in-surrey-bc/",
-    "domain": "zimbio.com",
-    "when": "Dec 21 · 06:15z"
-   },
-   {
-    "title": "Hessle care home enjoys a wild time with special animal visitors",
-    "url": "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/hessle-care-home-enjoys-wild-11288202",
-    "domain": "hulldailymail.co.uk",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "INEW Sri Lanka builds global business links for women",
-    "url": "https://www.ft.lk/business/INEW-Sri-Lanka-builds-global-business-links-for-women/34-801816",
-    "domain": "ft.lk",
-    "when": "Dec 21 · 06:15z"
-   },
-   {
-    "title": "LA port nears all - time record after busiest November ever",
-    "url": "http://www.oklahomastar.com/news/279513770/la-port-nears-all-time-record-after-busiest-november-ever",
-    "domain": "oklahomastar.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "Powering Every Mile : Amaron Partnered with the Tata Steel World 25K Kolkata",
-    "url": "https://www.business-standard.com/content/press-releases-ani/powering-every-mile-amaron-partnered-with-the-tata-steel-world-25k-kolkata-126122100596_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 21 · 13:15z"
-   },
-   {
-    "title": "£70 hot chocolate maker that helps with  café - style finish  is £15 with deal",
-    "url": "https://www.birminghammail.co.uk/whats-on/shopping/70-hot-chocolate-maker-helps-35080970",
-    "domain": "birminghammail.co.uk",
-    "when": "Dec 21 · 06:15z"
-   },
-   {
-    "title": "  I tried Iceland budget - friendly Christmas starters and only have 1 piece of feedback  ",
-    "url": "https://www.liverpoolecho.co.uk/whats-on/food-drink-news/i-tried-icelands-budget-friendly-35062676",
-    "domain": "liverpoolecho.co.uk",
-    "when": "Dec 21 · 13:15z"
+    "title": "Actor Sreenath Bhasi taken into custody after car crashes into road divider in Kochi",
+    "url": "https://news.webindia123.com/news/Articles/Entertainment/20261222/4536038.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 22 · 06:30z"
    }
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
@@ -763,16 +757,64 @@
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
    {
-    "title": "Atlantic . Net CEO : 10 Tech Predictions That Will Shape AI , Cybersecurity and Infrastructure in 2027",
-    "url": "https://www.prnewswire.com/news-releases/atlanticnet-ceo-10-tech-predictions-that-will-shape-ai-cybersecurity-and-infrastructure-in-2027-302972104.html",
-    "domain": "prnewswire.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Supreet Chemicals IPO subscribed 15 % so far on opening day ; QIBs lead demand",
+    "url": "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-subscription-status-today-december-22-should-you-apply-or-avoid-14109154.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 22 · 06:30z"
    },
    {
-    "title": "Press Release",
-    "url": "https://www.mining.com/press-release/?id=6b25bffab92d1e01e4eed032",
-    "domain": "mining.com",
-    "when": "Dec 19 · 01:00z"
+    "title": "Akasa Air eyes new jet order within 2 years , India IPO by 2030",
+    "url": "https://www.moneycontrol.com/news/business/akasa-air-eyes-new-jet-order-within-2-years-india-ipo-by-2030-14108834.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 22 · 04:00z"
+   },
+   {
+    "title": "OpenAI CEO Sam Altman Napa Valley Compound May Be Doomsday Prep",
+    "url": "https://nationalenquirer.com/openai-ceo-sam-altmans-30m-napa-valley-compound-renovations-could-be-ai-doomsday-prep-expert-claims/",
+    "domain": "nationalenquirer.com",
+    "when": "Dec 22 · 01:15z"
+   },
+   {
+    "title": "Fidelity Bank Ghana PLC Lists on the GSE Following Ghana Largest - Ever Banking IPO , Raising GH¢1 . 65 Billion – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/21/fidelity-bank-ghana-plc-lists-on-the-gse-following-ghanas-largest-ever-banking-ipo-raising-gh%C2%A21-65-billion-24/",
+    "domain": "ghanamma.com",
+    "when": "Dec 21 · 23:30z"
+   },
+   {
+    "title": "Investors sue Australian data centre developer NextDC over 42 % share price crash",
+    "url": "https://www.dealstreetasia.com/stories/investors-sue-nextdc-504691",
+    "domain": "dealstreetasia.com",
+    "when": "Dec 22 · 01:15z"
+   },
+   {
+    "title": "Framingham healthcare data firm to go private in Advent buyout",
+    "url": "https://wbjournal.com/article/framingham-healthcare-data-firm-to-go-private-in-advent-buyout/",
+    "domain": "wbjournal.com",
+    "when": "Dec 21 · 23:15z"
+   },
+   {
+    "title": "Acko IPO : Acko posts Rs 114 crore net loss on income of Rs 1 , 866 crore in H1FY27",
+    "url": "https://economictimes.indiatimes.com/tech/technology/acko-posts-rs-114-crore-net-loss-on-income-of-rs-1866-crore-in-h1fy27/articleshow/136940503.cms",
+    "domain": "economictimes.indiatimes.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "SEBI board to consider major market reforms at board meeting",
+    "url": "https://www.prokerala.com/news/articles/a1852010.html",
+    "domain": "prokerala.com",
+    "when": "Dec 22 · 06:30z"
+   },
+   {
+    "title": "Anthropic Addition to the NASDAQ - 100 Marred by a Stunning Fall From Grace . What Gives ? ",
+    "url": "https://www.aol.com/articles/anthropics-addition-nasdaq-100-marred-222822000.html",
+    "domain": "aol.com",
+    "when": "Dec 21 · 23:30z"
+   },
+   {
+    "title": "BT BIG STORY | From a $7 . 3 bn valuation to default days : What ailing Ola Consumer ? ",
+    "url": "https://www.businesstoday.in/auto/story/bt-big-story-from-a-7-3-bn-valuation-to-default-days-whats-ailing-ola-consumer-574857-2026-12-21",
+    "domain": "businesstoday.in",
+    "when": "Dec 22 · 01:15z"
    }
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
