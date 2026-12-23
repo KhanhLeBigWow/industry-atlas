@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 18:21z",
+ "generated": "2026-12-23 18:19z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -175,64 +175,88 @@
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Capitalworks welcomes E Squared as an investor in its fourth private equity fund",
-    "url": "https://www.timeslive.co.za/news/2026-12-17-capitalworks-welcomes-e-squared-as-an-investor-in-its-fourth-private-equity-fund/",
-    "domain": "timeslive.co.za",
-    "when": "Dec 17 · 10:00z"
+    "title": "10 Next Generation Stocks to Buy According to Hedge Funds",
+    "url": "https://www.insidermonkey.com/news/10-next-generation-stocks-to-buy-according-to-hedge-funds-1880270/",
+    "domain": "insidermonkey.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Diego Straziota Named CD & R Partner",
-    "url": "https://www.prnewswire.com/news-releases/diego-straziota-named-cdr-partner-302969793.html",
+    "title": "Policybazaar Parent PB Fintech Acquires 430 - Bed ManglamPlus Medicity Hospital In Jaipur , Marks Entry Into Rajasthan Healthcare Sector",
+    "url": "https://www.freepressjournal.in/business/policybazaar-parent-pb-fintech-acquires-430-bed-manglamplus-medicity-hospital-in-jaipur-marks-entry-into-rajasthans-healthcare-sector",
+    "domain": "freepressjournal.in",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "Nadra to Introduce QR Code - Based Identity Cards Across Pakistan",
+    "url": "https://dailyk2.com/nadra-to-introduce-qr-code-based-identity-cards-across-pakistan-from-december-25/",
+    "domain": "dailyk2.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "Growing , protecting , and passing on wealth : A more complete approach",
+    "url": "https://bworldonline.com/spotlight/2026/12/23/802792/growing-protecting-and-passing-on-wealth-a-more-complete-approach/",
+    "domain": "bworldonline.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "Why Paychex Stock Jumped After Earnings Today",
+    "url": "https://www.fool.com/investing/2026/12/22/why-paychex-stock-jumped-after-earnings-today/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "If Your Dog Bites , You Pay . Why Should AI Billionaires Unleash Their Monsters for Free ? ",
+    "url": "https://www.dailykos.com/stories/2026/12/22/800145416/community/if-your-dog-bites-you-pay-why-should-ai-billionaires-unleash-their-monsters-for-free/",
+    "domain": "dailykos.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "For the Third Time : Bank Hapoalim Distributes Its Own Shares to Hundreds of Thousands of Customers",
+    "url": "https://www.prnewswire.com/news-releases/for-the-third-time-bank-hapoalim-distributes-its-own-shares-to-hundreds-of-thousands-of-customers-302974326.html",
     "domain": "prnewswire.com",
-    "when": "Dec 17 · 10:00z"
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Dealz and Poundland bought out of administration",
-    "url": "https://www.thejournal.ie/dealz-owner-poundland-bought-out-of-administration-7261793-Dec2026/",
-    "domain": "thejournal.ie",
-    "when": "Dec 17 · 10:00z"
+    "title": "HURIWA Wants States To Follow Uba Sani Lead In Agriculture",
+    "url": "https://leadership.ng/huriwa-wants-states-to-follow-uba-sanis-lead-in-agriculture/",
+    "domain": "leadership.ng",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Pirro Details Probe Into Possible Banking Bias | The Patriot KEIB AM 1150",
-    "url": "https://patriotla.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
-    "domain": "patriotla.iheart.com",
-    "when": "Dec 16 · 21:15z"
+    "title": "MERGER VOTE ALERT : The M & A Class Action Firm Is Investigating the Merger Vote -- CCC , TRMK , BWIN and RXO",
+    "url": "https://www.prnewswire.com/news-releases/merger-vote-alert-the-ma-class-action-firm-is-investigating-the-merger-vote--ccc-trmk-bwin-and-rxo-302973726.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Pirro Details Probe Into Possible Banking Bias",
-    "url": "https://talkradio1080.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
-    "domain": "talkradio1080.iheart.com",
-    "when": "Dec 16 · 21:15z"
+    "title": "Ex - F1 driver could face possible prison sentence as trial begins",
+    "url": "https://www.planetf1.com/news/adrian-sutil-trial-alleged-embezzlement",
+    "domain": "planetf1.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Cyber risk belongs in Ghana bank boardrooms – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/17/cyber-risk-belongs-in-ghanas-bank-boardrooms-24/",
-    "domain": "ghanamma.com",
-    "when": "Dec 17 · 10:00z"
+    "title": "What open on Christmas Eve and Christmas Day ? Store , restaurant and service hours",
+    "url": "https://www.walb.com/2026/12/22/heres-whats-open-christmas-eve-christmas-day/",
+    "domain": "walb.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Türkiye short - term external debt stock falls 2 percent in October",
-    "url": "https://www.hurriyetdailynews.com/turkiyes-short-term-external-debt-stock-falls-2-percent-in-october-230674",
-    "domain": "hurriyetdailynews.com",
-    "when": "Dec 17 · 10:00z"
+    "title": "India RBI consults banks on rebuilding Forex reserves without hurting rupee , sources say",
+    "url": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece",
+    "domain": "thehindu.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
-    "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
-    "domain": "jamaica-gleaner.com",
-    "when": "Dec 17 · 10:00z"
+    "title": "Curtis Edward Smith , distant cousin of Alex Murdaugh , died",
+    "url": "https://www.postandcourier.com/murdaugh-updates/curtis-eddie-smith-died-alex-murdaugh/article_55e97ab6-fa2b-4601-a4c1-c1c94267b12e.html",
+    "domain": "postandcourier.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Poundland rescue deal could save thousands of jobs",
-    "url": "https://www.theargus.co.uk/news/26825773.poundland-rescue-deal-save-thousands-jobs/",
-    "domain": "theargus.co.uk",
-    "when": "Dec 17 · 10:00z"
-   },
-   {
-    "title": "Poundland rescued from collapse in lifeline for 10 , 500 workers",
-    "url": "https://www.theargus.co.uk/news/national/26825579.poundland-rescued-collapse-lifeline-10-500-workers/",
-    "domain": "theargus.co.uk",
-    "when": "Dec 17 · 10:00z"
+    "title": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
+    "url": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
+    "domain": "zawya.com",
+    "when": "Dec 23 · 14:30z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
@@ -329,88 +353,94 @@
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
    {
-    "title": "Pakistan Presents Intelligence Dossier on India Role in the Reko Diq Attack Before the World",
-    "url": "https://en.dailypakistan.com.pk/21-Dec-2026/pakistan-presents-intelligence-dossier-on-indias-role-in-the-reko-diq-attack-before-the-world",
-    "domain": "en.dailypakistan.com.pk",
-    "when": "Dec 21 · 13:15z"
+    "title": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
+    "url": "https://digg.com/world-business/vw8koc3f",
+    "domain": "digg.com",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "DG ISPR says India Made No Secret of its Designs against Pakistan during Reko Diq Briefing",
-    "url": "https://en.dailypakistan.com.pk/21-Dec-2026/dg-ispr-says-india-made-no-secret-of-its-designs-against-pakistan-during-reko-diq-briefing",
-    "domain": "en.dailypakistan.com.pk",
-    "when": "Dec 21 · 13:15z"
+    "title": "Rana Afaq , MD | Authors | Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/authors/rana-afaq-md",
+    "domain": "psychiatrictimes.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
-    "url": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "5 Thoughtful Smart Entry Upgrades to Welcome Loved Ones Home This Holiday Season with EZVIZ",
+    "url": "https://www.digitaltrends.com/brc/5-thoughtful-smart-entry-upgrades-to-welcome-loved-ones-home-this-holiday-season-with-ezviz/",
+    "domain": "digitaltrends.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Denarius Metals Announces Updated Mineral Resource Estimate for Its Lomero Project in Spain ; Gold Has Become the Dominant Metal at This Underground Polymetallic Deposit",
-    "url": "https://www.owensoundsuntimes.com/press-releases/newsfile/denarius-metals-announces-updated-mineral-resource-estimate-for-its-lomero-project-in-spain-gold-has-become-the-dominant-metal-at-this-underground-polymetallic-deposit/",
-    "domain": "owensoundsuntimes.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+    "url": "https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
-    "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "$200M Nvidia chip heist exposes growing weak link in AI supply chain",
+    "url": "https://www.bostonherald.com/2026/12/22/nvidia-chip-heist-ai-supply-chain/",
+    "domain": "bostonherald.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "South Africa : Three Held After Teen Initiate Dies in Free State - South African News Briefs - December 21 , 2026",
-    "url": "https://allafrica.com/stories/202612210161.html",
-    "domain": "allafrica.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "Pupils in East Lothian warned not to use HP Fortis G1m Chromebooks until further notice",
+    "url": "https://theedinburghreporter.co.uk/2026/12/pupils-in-east-lothian-warned-not-to-use-hp-fortis-g1m-chromebooks-until-further-notice/",
+    "domain": "theedinburghreporter.co.uk",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "German Village cafe intruder arrested for copper theft - WHIO TV 7 and WHIO Radio",
-    "url": "https://www.whio.com/news/local/35-year-old-man-accused-breaking-entering-is-charged/RJKV6NB3RVA65O35T3UI3MDGYI/",
-    "domain": "whio.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Indians 101 : The Salish - Speaking Indian Nations of the Colville Reservation",
+    "url": "https://www.dailykos.com/stories/2026/12/22/800142667/community/indians-101-the-salish-speaking-indian-nations-of-the-colville-reservation/",
+    "domain": "dailykos.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Asansol mine blast : TMC seeks answers from minister , says  courtesy note  isnt enough",
-    "url": "https://www.hindustantimes.com/india-news/asansol-mine-blast-tmc-seeks-answers-from-minister-says-courtesy-note-isn-t-enough-101797831075207.html",
-    "domain": "hindustantimes.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "Northern Ashanti Mines wins first round as court rejects AG objection – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/northern-ashanti-mines-wins-first-round-as-court-rejects-ag-objection/",
+    "domain": "ghanamma.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Plea for CBI probe into assault of ED officials : Kerala HC seeks Centre , state response",
-    "url": "https://www.hindustantimes.com/india-news/plea-for-cbi-probe-into-assault-of-ed-officials-kerala-hc-seeks-centre-state-response-101797832455981.html",
-    "domain": "hindustantimes.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "DS Jindal Group Launches New Steel Brand DSJ in Collaboration with Z9 Steel , Plans Pan - India Expansion",
+    "url": "http://www.bignewsnetwork.com/news/279520757/ds-jindal-group-launches-new-steel-brand-dsj-in-collaboration-with-z9-steel-plans-pan-india-expansion",
+    "domain": "bignewsnetwork.com",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Powering Every Mile : Amaron Partnered with the Tata Steel World 25K Kolkata",
-    "url": "https://www.business-standard.com/content/press-releases-ani/powering-every-mile-amaron-partnered-with-the-tata-steel-world-25k-kolkata-126122100596_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians",
+    "url": "http://www.pakistantelegraph.com/news/279520513/taliban-says-fresh-pakistani-air-strikes-kill-afghan-civilians",
+    "domain": "pakistantelegraph.com",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Current price of silver as of Monday , Dec . 21 , 2026",
-    "url": "https://fortune.com/article/current-price-of-silver-12-21-2026/",
-    "domain": "fortune.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-29/",
+    "domain": "ghanamma.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Nigeria : NNPC / Seplat Energy Joint Venture Donates $6 . 16 Million Eket Airstrip , Three Aircraft to NAF",
-    "url": "https://allafrica.com/stories/202612210151.html",
-    "domain": "allafrica.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "Asomaning tells new chartered bankers AI wont replace judgement – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/asomaning-tells-new-chartered-bankers-ai-wont-replace-judgement/",
+    "domain": "ghanamma.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Canadian Investment Regulatory Organization Trade Resumption - LTH",
-    "url": "https://www.owensoundsuntimes.com/press-releases/pr-newswire/canadian-investment-regulatory-organization-trade-resumption-lth/",
-    "domain": "owensoundsuntimes.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "Financial Services led FPI inflows in November 2026 with Rs 83 , 318 crore : SEBI Bulletin",
+    "url": "http://www.pakistantelegraph.com/news/279520593/financial-services-led-fpi-inflows-in-november-2026-with-rs-83318-crore-sebi-bulletin",
+    "domain": "pakistantelegraph.com",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Oreterra Closes $830 , 000 Critical Minerals Flow - Through Financing at 160 % Premium to Share Price",
-    "url": "https://www.owensoundsuntimes.com/press-releases/newsfile/oreterra-closes-830000-critical-minerals-flow-through-financing-at-160-premium-to-share-price/",
-    "domain": "owensoundsuntimes.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "African Energy Chamber / Press release | UTM $2 . 5B Floating Liquefied Natural Gas ( FLNG ) Final Investment Decision Signals a New Era for African - Led Gas Development",
+    "url": "https://africanenergychamber.africa-newsroom.com/press/utm-offshore-limiteds-25b-floating-liquefied-natural-gas-flng-final-investment-decision-signals-a-new-era-for-africanled-gas-development",
+    "domain": "africanenergychamber.africa-newsroom.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "As famine looms , the people of the world youngest nation are losing hope",
+    "url": "https://www.krcu.org/2026-12-22/as-famine-looms-the-people-of-the-worlds-youngest-nation-are-losing-hope",
+    "domain": "krcu.org",
+    "when": "Dec 22 · 18:15z"
    }
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
@@ -649,94 +679,76 @@
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
    {
-    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
-    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+    "url": "https://panow.com/2026/12/22/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/",
+    "domain": "panow.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
-    "url": "https://financialpost.com/press-releases/business-wire/nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe/",
-    "domain": "financialpost.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Why editors picked U . S . tariffs as the top news story of 2026",
+    "url": "https://www.pentictonherald.ca/news/national_news/article_e4ad39a2-973b-5e6e-87da-f6794d111e02.html",
+    "domain": "pentictonherald.ca",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Nano One Materials Corp .: Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398409-nano-one-materials-corp-nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe-004.htm",
-    "domain": "finanznachrichten.de",
-    "when": "Dec 16 · 07:30z"
+    "title": "$200M Nvidia chip heist exposes growing weak link in AI supply chain",
+    "url": "https://www.bostonherald.com/2026/12/22/nvidia-chip-heist-ai-supply-chain/",
+    "domain": "bostonherald.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
-    "url": "https://home.nzcity.co.nz/news/article.aspx?id=460052",
-    "domain": "home.nzcity.co.nz",
-    "when": "Dec 16 · 07:30z"
+    "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+    "url": "https://www.clickorlando.com/news/politics/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/",
+    "domain": "clickorlando.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
-    "url": "https://allafrica.com/stories/202612160099.html",
-    "domain": "allafrica.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
+    "url": "https://digg.com/world-business/vw8koc3f",
+    "domain": "digg.com",
+    "when": "Dec 23 · 14:30z"
    },
    {
-    "title": "Trump claims India agreed to reduce , eliminate tariffs on all US industrial goods",
-    "url": "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
-    "domain": "scroll.in",
-    "when": "Dec 16 · 07:30z"
+    "title": "3 Things to Know About AmpliTech Q3 | The Motley Fool",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/22/amplitech-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Premier Energies to invest in US solar module maker Heliene",
-    "url": "https://www.thehindubusinessline.com/companies/premier-energies-to-invest-in-us-solar-manufacturer-heliene-expand-manufacturing-partnership/article71821189.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "Uyghur Group Urges Trump to Sign Anti - Organ Harvesting Bill , Enforce Sanctions",
+    "url": "https://www.theepochtimes.com/us/uyghur-group-urges-trump-to-sign-anti-organ-harvesting-bill-enforce-sanctions-6139970",
+    "domain": "theepochtimes.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "  Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
-    "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
+    "title": "How news editors across the country picked U . S . tariffs as CP top 2026 story",
+    "url": "https://panow.com/2026/12/22/how-news-editors-across-the-country-picked-u-s-tariffs-as-cps-top-2026-story/",
+    "domain": "panow.com",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "US - Iran 2027 : Another round of war or a Trump deal ? ",
+    "url": "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal",
+    "domain": "middleeasteye.net",
+    "when": "Dec 22 · 18:15z"
+   },
+   {
+    "title": "Engineering MSMEs in Coimbatore seek distribution of raw materials through special system",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/engineering-msmes-in-coimbatore-seek-distribution-of-raw-materials-through-special-system/article71846271.ece",
     "domain": "thehindu.com",
-    "when": "Dec 16 · 05:30z"
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "Garfield team to forfeit 5 games over enrollment decision protest",
-    "url": "https://komonews.com/news/local/garfield-team-to-forfeit-5-games-over-enrollment-decision-protest-odea-academy-of-arts-and-science-eastside-catholic-metro-league-tournament-advisory-committee",
-    "domain": "komonews.com",
-    "when": "Dec 16 · 05:30z"
+    "title": "Fugitive Pilot Now Hiding Out in Russia",
+    "url": "https://www.newser.com/story/402112/fugitive-pilot-now-hiding-out-in-russia.html",
+    "domain": "newser.com",
+    "when": "Dec 22 · 18:15z"
    },
    {
-    "title": "World leaders look past Trump at G20 that put him at center",
-    "url": "https://www.spokesman.com/stories/2026/dec/15/world-leaders-look-past-trump-at-g20-that-put-him-/",
-    "domain": "spokesman.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "Google TPU v10 Could Be MediaTek First Test Case For Mixing Intel EMIB With TSMC CoWoS , Giving Google A Second Packaging Source",
-    "url": "https://wccftech.com/google-tpu-v10-hybrid-packaging-tech-mediatek-combines-intel-emib-tsmc-cowos/",
-    "domain": "wccftech.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "Underlying U . S . producer prices rise as energy shock lingers",
-    "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
-    "domain": "spokesman.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "A step forward | The Shillong Times",
-    "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
-    "domain": "theshillongtimes.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
-    "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
-    "domain": "nextbigfuture.com",
-    "when": "Dec 16 · 05:30z"
-   },
-   {
-    "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-    "url": "https://city.udn.com/2976/7295372?raid=7301531",
-    "domain": "city.udn.com",
-    "when": "Dec 16 · 07:30z"
+    "title": "US Navy Virginia - class submarines are 3 years behind schedule",
+    "url": "https://www.navytimes.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
+    "domain": "navytimes.com",
+    "when": "Dec 22 · 18:15z"
    }
   ],
   "(\"continuation vehicle\" OR \"secondaries market\" OR \"GP stakes\" OR \"private equity secondaries\" OR \"secondaries fund\")": [
@@ -749,10 +761,28 @@
   ],
   "(\"mergers and acquisitions\" OR takeover OR \"definitive agreement\" OR \"all-cash deal\" OR \"to acquire\")": [
    {
-    "title": "TalkTalk customers bill update following BT takeover",
-    "url": "https://www.chelmsfordcitynews.co.uk/news/national/uk-today/26828499.talktalk-customers-bill-update-following-bt-takeover/",
-    "domain": "chelmsfordcitynews.co.uk",
-    "when": "Dec 20 · 12:15z"
+    "title": "MasTec Board Member Robert Dwyer To Retire After 22 Years Of Service",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/mastec-board-member-robert-dwyer-to-retire-after-22-years-of-service-1036851637",
+    "domain": "finanzen.ch",
+    "when": "Dec 23 · 14:30z"
+   },
+   {
+    "title": "What Executives Should Know About Online Content Removal",
+    "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/23/what-executives-should-know-about-online-content-removal/",
+    "domain": "forbes.com",
+    "when": "Dec 23 · 14:30z"
+   },
+   {
+    "title": "Altria , Japan Tobacco Make Final $38 . 6 Billion Proposal to Buy Imperial Brands",
+    "url": "https://www.morningstar.com/news/dow-jones/202612232918/altria-japan-tobacco-make-final-386-billion-proposal-to-buy-imperial-brands",
+    "domain": "morningstar.com",
+    "when": "Dec 23 · 14:30z"
+   },
+   {
+    "title": "Willy Steakhouse , Amici Trattoria to be sold to Shrewsbury family | Business",
+    "url": "https://www.communityadvocate.com/business/willy-s-steakhouse-grill-sushi-bar-amici-trattoria-to-be-sold-to-shrewsbury-family/article_76cc21ee-7825-4c78-aaca-890ae3d0f26b.html",
+    "domain": "communityadvocate.com",
+    "when": "Dec 23 · 14:30z"
    }
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
