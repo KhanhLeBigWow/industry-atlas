@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 18:19z",
+ "generated": "2026-12-24 18:06z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -261,186 +261,150 @@
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
    {
-    "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+    "title": "Oil Prices Drop 3 % After Trump Confirms No Military",
+    "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
+    "domain": "marinelink.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "OMCs incur ₹88 , 153 cr loss on petrol , diesel sales in April - November",
+    "url": "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 24 · 16:00z"
+   },
+   {
+    "title": "Masdar , SOCAR Green inaugurate Azerbaijan largest solar plant  Bilasuvar  ",
+    "url": "http://www.azerbaijannews.net/news/279522982/masdar-socar-green-inaugurate-azerbaijan-largest-solar-plant-bilasuvar",
+    "domain": "azerbaijannews.net",
+    "when": "Dec 24 · 16:00z"
+   },
+   {
+    "title": "AI giants rush to recruit energy experts to meet historic power needs",
+    "url": "https://www.staffingindustry.com/editorial/cws-30-contingent-workforce-strategies/ai-giants-rush-to-recruit-energy-experts-to-meet-historic-power-needs",
+    "domain": "staffingindustry.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "Wisconsin water withdrawals fall 9 % below 10 - year average",
+    "url": "https://wrjn.com/news/2026/12/23/wisconsin-water-withdrawals-fall-9-below-10-year-average4",
+    "domain": "wrjn.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
+    "url": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
+    "domain": "marinelink.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "Toyota to make Ghana regional hub , Meiji to open factory - Ablakwa reveals Japan deals",
+    "url": "https://www.myjoyonline.com/toyota-to-make-ghana-regional-hub-meiji-to-open-factory-ablakwa-reveals-japan-deals/",
+    "domain": "myjoyonline.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "BOI grants green lane status to P568 billion investments",
+    "url": "https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments",
+    "domain": "philstar.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "India economy still resilient , external sector gaining strength : RBI bulletin",
+    "url": "https://www.prokerala.com/news/articles/a1853253.html",
+    "domain": "prokerala.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+    "url": "https://edmontonsun.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+    "domain": "edmontonsun.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "Former Solicitor General Mohan Parasaran Passes Away",
+    "url": "https://www.deccanchronicle.com/nation/current-affairs/former-solicitor-general-mohan-parasaran-passes-away-2017103",
+    "domain": "deccanchronicle.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "S & T professor startup earns national recognition – News & Events",
+    "url": "https://news.mst.edu/university-news/st-professors-startup-earns-national-recognition/",
+    "domain": "news.mst.edu",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+    "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
     "domain": "oilprice.com",
-    "when": "Dec 22 · 06:30z"
+    "when": "Dec 24 · 16:00z"
    },
    {
-    "title": "Lawmaker sees opportunity in Kingfisher for proposed Oklahoma nuclear campus",
-    "url": "https://www.news9.com/oklahoma-city-news/oklahoma-proposed-nuclear-campus-kingfisher-opportunity-lawmaker",
-    "domain": "news9.com",
-    "when": "Dec 22 · 04:00z"
+    "title": "Can economic growth bounce back in 2027 ? ",
+    "url": "https://www.philstar.com/business/2026/12/25/2578975/can-economic-growth-bounce-back-2027",
+    "domain": "philstar.com",
+    "when": "Dec 24 · 16:45z"
    },
    {
-    "title": "EAAIF Commits Additional $50m to Africa Clean Energy Growth – THISDAYLIVE",
-    "url": "https://www.thisdaylive.com/2026/12/22/eaaif-commits-additional-50m-to-africas-clean-energy-growth/",
-    "domain": "thisdaylive.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "Stock market news : U . S . stocks roll to another gain",
-    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-    "domain": "bnnbloomberg.ca",
-    "when": "Dec 21 · 23:30z"
-   },
-   {
-    "title": "Victorian gas ban overturned : Coalition scraps Labor push for home electrification in new builds",
-    "url": "https://www.smh.com.au/politics/victoria/coalition-scraps-gas-bans-as-critics-warn-of-rising-energy-bills-20261222-p61o54.html",
-    "domain": "smh.com.au",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "Smith : Not only fossil fuels",
-    "url": "https://www.rutlandherald.com/opinion/commentary/smith-not-only-fossil-fuels/article_2c395064-6039-5647-9f14-8a8ed9ecfaa0.html",
-    "domain": "rutlandherald.com",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
-    "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 22 · 04:00z"
-   },
-   {
-    "title": "Iran gas shortage forces third nationwide shutdown of offices and schools",
-    "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
-    "domain": "foxnews.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
-    "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 22 · 04:00z"
-   },
-   {
-    "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-    "url": "https://www.kvoa.com/news/national/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain/article_879b9bc9-4c09-58aa-8f11-9398fd9c9308.html",
-    "domain": "kvoa.com",
-    "when": "Dec 21 · 23:30z"
-   },
-   {
-    "title": "Nigeria , Japan Explore Partnership to Improve Grid Reliability – THISDAYLIVE",
-    "url": "https://www.thisdaylive.com/2026/12/22/nigeria-japan-explore-partnership-to-improve-grid-reliability/",
-    "domain": "thisdaylive.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "American Nuclear Society names Penn State faculty to 40 Under 40 list",
-    "url": "https://www.psu.edu/news/engineering/story/american-nuclear-society-names-penn-state-faculty-40-under-40-list",
-    "domain": "psu.edu",
-    "when": "Dec 22 · 04:00z"
-   },
-   {
-    "title": "North Korea adopts new measures to bolster nuclear forces , Kim says",
-    "url": "https://www.aol.com/articles/north-korea-adopts-measures-bolster-223007000.html",
-    "domain": "aol.com",
-    "when": "Dec 21 · 23:15z"
-   },
-   {
-    "title": "  Almost reached our ultimate goal : Kim Jong Un announces additional decisive measures to intensify North Koreas nuclear posture",
-    "url": "https://news.webindia123.com/news/Articles/World/20261222/4536018.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "NNPC Targets 150 Gas Stations , 32 More CNG Facilities in Q1 2027 – THISDAYLIVE",
-    "url": "https://www.thisdaylive.com/2026/12/22/nnpc-targets-150-gas-stations-32-more-cng-facilities-in-q1-2027/",
-    "domain": "thisdaylive.com",
-    "when": "Dec 22 · 01:15z"
+    "title": "India net FDI inflows recover to $42 mn in October on lower outflows",
+    "url": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
+    "domain": "business-standard.com",
+    "when": "Dec 24 · 16:00z"
    }
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
    {
-    "title": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
-    "url": "https://digg.com/world-business/vw8koc3f",
-    "domain": "digg.com",
-    "when": "Dec 23 · 14:30z"
+    "title": "Fortescue reaches China price deal , averting job cuts and production curbs following months - long impasse",
+    "url": "https://www.afr.com/companies/mining/fortescue-warns-of-sales-cut-after-agreeing-china-price-deal-20261224-p61omf",
+    "domain": "afr.com",
+    "when": "Dec 24 · 01:15z"
    },
    {
-    "title": "Rana Afaq , MD | Authors | Psychiatric Times",
-    "url": "https://www.psychiatrictimes.com/authors/rana-afaq-md",
-    "domain": "psychiatrictimes.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "US rare earth miners rally after Reuters report on China export curbs",
+    "url": "https://www.933thedrive.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
+    "domain": "933thedrive.com",
+    "when": "Dec 23 · 21:15z"
    },
    {
-    "title": "5 Thoughtful Smart Entry Upgrades to Welcome Loved Ones Home This Holiday Season with EZVIZ",
-    "url": "https://www.digitaltrends.com/brc/5-thoughtful-smart-entry-upgrades-to-welcome-loved-ones-home-this-holiday-season-with-ezviz/",
-    "domain": "digitaltrends.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "Dow jumps 400 points , Wall Street on track for winning week as investors bet on Santa rally",
+    "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
+    "domain": "aol.com",
+    "when": "Dec 24 · 16:45z"
    },
    {
-    "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
-    "url": "https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "Domestic Metals Provides Year - End Update and Season Greetings",
+    "url": "https://edmontonsun.com/press-releases/globe-newswire/domestic-metals-provides-year-end-update-and-seasons-greetings/",
+    "domain": "edmontonsun.com",
+    "when": "Dec 24 · 16:45z"
    },
    {
-    "title": "$200M Nvidia chip heist exposes growing weak link in AI supply chain",
-    "url": "https://www.bostonherald.com/2026/12/22/nvidia-chip-heist-ai-supply-chain/",
-    "domain": "bostonherald.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "U . S . And China Extend Trade Truce Through July 2027",
+    "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "veropatriot.iheart.com",
+    "when": "Dec 24 · 16:00z"
    },
    {
-    "title": "Pupils in East Lothian warned not to use HP Fortis G1m Chromebooks until further notice",
-    "url": "https://theedinburghreporter.co.uk/2026/12/pupils-in-east-lothian-warned-not-to-use-hp-fortis-g1m-chromebooks-until-further-notice/",
-    "domain": "theedinburghreporter.co.uk",
-    "when": "Dec 22 · 18:15z"
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+    "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "twincitiesnewstalk.iheart.com",
+    "when": "Dec 24 · 16:00z"
    },
    {
-    "title": "Indians 101 : The Salish - Speaking Indian Nations of the Colville Reservation",
-    "url": "https://www.dailykos.com/stories/2026/12/22/800142667/community/indians-101-the-salish-speaking-indian-nations-of-the-colville-reservation/",
-    "domain": "dailykos.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+    "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "wspd.iheart.com",
+    "when": "Dec 24 · 16:00z"
    },
    {
-    "title": "Northern Ashanti Mines wins first round as court rejects AG objection – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/22/northern-ashanti-mines-wins-first-round-as-court-rejects-ag-objection/",
-    "domain": "ghanamma.com",
-    "when": "Dec 22 · 18:15z"
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+    "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "kxic.iheart.com",
+    "when": "Dec 24 · 16:45z"
    },
    {
-    "title": "DS Jindal Group Launches New Steel Brand DSJ in Collaboration with Z9 Steel , Plans Pan - India Expansion",
-    "url": "http://www.bignewsnetwork.com/news/279520757/ds-jindal-group-launches-new-steel-brand-dsj-in-collaboration-with-z9-steel-plans-pan-india-expansion",
-    "domain": "bignewsnetwork.com",
-    "when": "Dec 23 · 14:30z"
-   },
-   {
-    "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians",
-    "url": "http://www.pakistantelegraph.com/news/279520513/taliban-says-fresh-pakistani-air-strikes-kill-afghan-civilians",
-    "domain": "pakistantelegraph.com",
-    "when": "Dec 23 · 14:30z"
-   },
-   {
-    "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/22/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-29/",
-    "domain": "ghanamma.com",
-    "when": "Dec 22 · 18:15z"
-   },
-   {
-    "title": "Asomaning tells new chartered bankers AI wont replace judgement – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/22/asomaning-tells-new-chartered-bankers-ai-wont-replace-judgement/",
-    "domain": "ghanamma.com",
-    "when": "Dec 22 · 18:15z"
-   },
-   {
-    "title": "Financial Services led FPI inflows in November 2026 with Rs 83 , 318 crore : SEBI Bulletin",
-    "url": "http://www.pakistantelegraph.com/news/279520593/financial-services-led-fpi-inflows-in-november-2026-with-rs-83318-crore-sebi-bulletin",
-    "domain": "pakistantelegraph.com",
-    "when": "Dec 23 · 14:30z"
-   },
-   {
-    "title": "African Energy Chamber / Press release | UTM $2 . 5B Floating Liquefied Natural Gas ( FLNG ) Final Investment Decision Signals a New Era for African - Led Gas Development",
-    "url": "https://africanenergychamber.africa-newsroom.com/press/utm-offshore-limiteds-25b-floating-liquefied-natural-gas-flng-final-investment-decision-signals-a-new-era-for-africanled-gas-development",
-    "domain": "africanenergychamber.africa-newsroom.com",
-    "when": "Dec 22 · 18:15z"
-   },
-   {
-    "title": "As famine looms , the people of the world youngest nation are losing hope",
-    "url": "https://www.krcu.org/2026-12-22/as-famine-looms-the-people-of-the-worlds-youngest-nation-are-losing-hope",
-    "domain": "krcu.org",
-    "when": "Dec 22 · 18:15z"
+    "title": "Trump extends China trade truce , holding down tariffs",
+    "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+    "domain": "inquisitr.com",
+    "when": "Dec 24 · 01:15z"
    }
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
@@ -857,42 +821,156 @@
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
    {
-    "title": "Gujarat Congress forms 30 - member panel to assess delimitation electoral impact",
-    "url": "https://www.newindianexpress.com/states/gujarat/2026/Dec/21/gujarat-congress-forms-30-member-panel-to-assess-delimitations-electoral-impact",
-    "domain": "newindianexpress.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "IMF Approves $1 . 6 Billion for Ukraine , Despite Saying Its Debt Is Unsustainable",
+    "url": "https://www.theepochtimes.com/world/imf-approves-1-6-billion-for-ukraine-despite-saying-its-debt-is-unsustainable-6140788",
+    "domain": "theepochtimes.com",
+    "when": "Dec 23 · 21:15z"
    },
    {
-    "title": "Nigeria : Accord Backing Echoes 1959 NCNC - NPC Pact , Tinubu Path to Victory - Shettima",
-    "url": "https://allafrica.com/stories/202612210064.html",
-    "domain": "allafrica.com",
-    "when": "Dec 21 · 06:15z"
+    "title": "UK kitchen company collapses into administration after 5 years",
+    "url": "https://www.aol.co.uk/articles/uk-kitchen-company-collapses-administration-152400000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 24 · 16:00z"
    },
    {
-    "title": "Beyond Meat CEO Ethan Brown steps down , COO appointed in interim as company seeks permanent successor",
-    "url": "https://www.foodbev.com/news/beyond-meat-ceo-ethan-brown-steps-down-coo-appointed-in-interim-as-company-seeks-permanent-successo",
-    "domain": "foodbev.com",
-    "when": "Dec 21 · 13:15z"
+    "title": "INVESTOR ALERT : Pomerantz Law Firm Investigates Claims On Behalf of Investors of Albemarle Corporation",
+    "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-albemarle-corporation---alb-302974850.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "New York launches criminal probe into Queens hospital treatment of pregnant patients",
+    "url": "https://www.sandiegouniontribune.com/2026/12/23/hospital-pregnant-patients/",
+    "domain": "sandiegouniontribune.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "MaliyoCON 2 : The Visibility Battle Facing Africa Emerging Game Developers – THISDAYLIVE",
+    "url": "https://www.thisdaylive.com/2026/12/24/maliyocon-2-the-visibility-battle-facing-africas-emerging-game-developers/",
+    "domain": "thisdaylive.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "Senate passes bill to create powerful regulator for defence",
+    "url": "https://www.pakistantoday.com.pk/2026/12/24/senate-passes-bill-to-create-powerful-regulator-for-defence-industry",
+    "domain": "pakistantoday.com.pk",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "Democrats demand answers on Trump overhaul of US public lands agencies",
+    "url": "https://www.933thedrive.com/2026/12/23/democrats-demand-answers-on-trump-overhaul-of-us-public-lands-agencies/",
+    "domain": "933thedrive.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "KGL Insists NLA Deal Is Not Yet Signed , Says Negotiations Ongoing – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/24/kgl-insists-nla-deal-is-not-yet-signed-says-negotiations-ongoing/",
+    "domain": "ghanamma.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/23/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-407/",
+    "domain": "ghanamma.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "AIbom varsity arrests 4 over cult activities on campus",
+    "url": "https://thesun.ng/aibom-varsity-arrests-4-over-cult-activities-on-campus/",
+    "domain": "thesun.ng",
+    "when": "Dec 24 · 01:15z"
    }
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
    {
-    "title": "Corenswet : Gunn  Relieved  To Be Out At DC",
-    "url": "https://www.darkhorizons.com/corenswet-gunn-relieved-to-be-out-at-dc/",
-    "domain": "darkhorizons.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "UAE investors are pulling stake in Trump family - linked crypto firm",
+    "url": "https://www.whec.com/ap-top-news/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm/",
+    "domain": "whec.com",
+    "when": "Dec 24 · 01:15z"
    },
    {
-    "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ? ",
-    "url": "https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "NYSE : PAG : Kessler Topaz Meltzer & Check , LLP is Investigating Take Private Transaction and Encourages Penske Automotive Group , Inc . ( NYSE : PAG ) Investors to Contact the Firm",
+    "url": "https://www.prnewswire.com/news-releases/nyse-pag-kessler-topaz-meltzer--check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm-302974547.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 24 · 01:15z"
    },
    {
-    "title": "Turning Point plans massive expansion near Ahwatukee",
-    "url": "https://www.ahwatukee.com/news/turning-point-plans-massive-expansion-near-ahwatukee/article_3f593267-25e8-4985-b7b5-680c659dcaab.html",
-    "domain": "ahwatukee.com",
-    "when": "Dec 13 · 03:00z"
+    "title": "Arcline - Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd . ",
+    "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 24 · 16:00z"
+   },
+   {
+    "title": "XKIG Strengthens Its South - Central Presence with Right of Way Services , Inc . ( R . O . W .) ",
+    "url": "https://www.prnewswire.com/news-releases/xkig-strengthens-its-south-central-presence-with-right-of-way-services-inc-row-302974617.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "Here How Many People Tesla Employs in Texas",
+    "url": "https://townhall.com/news/amy-curtis/2026/12/23/tesla-employees-in-texas-n2688540",
+    "domain": "townhall.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "SRX Global Inc . f / k / a SRx Health Solutions , Inc . ( SRXH ) Class Action ... ",
+    "url": "https://www.pr-inside.com/srx-global-inc-fka-srx-health-solutions-inc-srxh-class-action-r5256830.htm",
+    "domain": "pr-inside.com",
+    "when": "Dec 24 · 16:00z"
+   },
+   {
+    "title": "EQS - PVR : PUMA SE : Release according to Article 40 , Section 1 of the WpHG [ the German Securities Trading Act ] with the objective of Europe - wide distribution",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70466990-eqs-pvr-puma-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distrib-023.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "PYMNTS | What SAP $3B Pigment Pursuit Says About ERP Year",
+    "url": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/",
+    "domain": "pymnts.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "Big - time Christmas gift in Seattle with Seahawks hosting Rams",
+    "url": "https://www.columbian.com/news/2026/dec/24/big-time-christmas-gift-in-seattle-with-seahawks-hosting-rams/",
+    "domain": "columbian.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "European Commission Okays Baking Industry Ingredient Companie Merger",
+    "url": "https://perishablenews.com/bakery/european-commission-okays-baking-industry-ingredient-companies-merger/",
+    "domain": "perishablenews.com",
+    "when": "Dec 24 · 16:00z"
+   },
+   {
+    "title": "J & R Collision acquires Andy Auto Body",
+    "url": "https://www.vandaliaradio.com/2026/12/23/j-r-collision-acquires-andys-auto-body/",
+    "domain": "vandaliaradio.com",
+    "when": "Dec 24 · 01:15z"
+   },
+   {
+    "title": "Chache women acquire skills to process local resources into marketable products – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/24/chache-women-acquire-skills-to-process-local-resources-into-marketable-products/",
+    "domain": "ghanamma.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "Rubics Realty builds championship ambitions for UP Dominators with record 67 lakh signing of Sujeet Kalkal",
+    "url": "http://www.parisguardian.com/news/279522564/rubics-realty-builds-championship-ambitions-for-up-dominators-with-record-67-lakh-signing-of-sujeet-kalkal",
+    "domain": "parisguardian.com",
+    "when": "Dec 24 · 16:45z"
+   },
+   {
+    "title": "JPL Ventures Announces $91 . 85 Million Acquisition Agreement with TPT Global Tech Subsidiary Asberry 22 Holdings",
+    "url": "http://www.newjerseytelegraph.com/news/279521279/jpl-ventures-announces-9185-million-acquisition-agreement-with-tpt-global-tech-subsidiary-asberry-22-holdings",
+    "domain": "newjerseytelegraph.com",
+    "when": "Dec 23 · 21:15z"
+   },
+   {
+    "title": "Sranan Gold Closes Oversubscribed Private Placement for Approximately C$2 . 96 Million",
+    "url": "https://www.intelligencer.ca/press-releases/newsfile/sranan-gold-closes-oversubscribed-private-placement-for-approximately-c2-96-million/",
+    "domain": "intelligencer.ca",
+    "when": "Dec 24 · 01:15z"
    }
   ]
  }
