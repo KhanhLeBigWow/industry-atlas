@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 19:15z",
+ "generated": "2026-12-30 23:34z",
  "queries": {
   "(\"federal reserve\" OR \"stock market\" OR \"interest rates\" OR \"bond market\")": [
    {
@@ -95,378 +95,366 @@
   ],
   "(semiconductor OR \"artificial intelligence\" OR \"cloud computing\" OR cybersecurity)": [
    {
-    "title": "Bangkok Post - Thailand manufacturing output forecast to grow 2 % in 2027",
-    "url": "https://www.bangkokpost.com/business/general/3379366/thailands-manufacturing-output-forecast-to-grow-2-in-2027",
-    "domain": "bangkokpost.com",
-    "when": "Dec 28 · 10:15z"
-   },
-   {
-    "title": "Not Nvidia . Not Broadcom . This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-    "url": "https://www.aol.com/articles/not-nvidia-not-broadcom-ai-142002000.html",
-    "domain": "aol.com",
-    "when": "Dec 28 · 15:00z"
-   },
-   {
-    "title": "Trump Refused To Sign AI Chip Export Bill . But Nvidia Blackwell Chip Sales To China Still Face a Ban From Jan . 1 . ",
-    "url": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334",
-    "domain": "ibtimes.com",
-    "when": "Dec 28 · 17:45z"
-   },
-   {
-    "title": "Industrial Permit - to - Work Orchestration Software Market",
-    "url": "https://www.openpr.com/news/4725071/industrial-permit-to-work-orchestration-software-market",
-    "domain": "openpr.com",
-    "when": "Dec 28 · 20:00z"
-   },
-   {
-    "title": "Thai November factory output rises 7 . 66 % on year , beating forecast",
-    "url": "https://www.businesstimes.com.sg/international/asean/thai-november-factory-output-rises-7-66-year-beating-forecast",
-    "domain": "businesstimes.com.sg",
-    "when": "Dec 28 · 06:30z"
-   },
-   {
-    "title": "Samsung data breach : How hackers exploited vendor to access 1 , 600 employee phone numbers and 145 names",
-    "url": "https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html",
-    "domain": "livemint.com",
-    "when": "Dec 28 · 05:45z"
-   },
-   {
-    "title": "Path in AI Technologies Wins Best Technology Proposal Award at DRDO IRDE for Intelligent EO / IR Imaging Sensors",
-    "url": "https://www.business-standard.com/content/press-releases-ani/path-in-ai-technologies-wins-best-technology-proposal-award-at-drdo-s-irde-for-intelligent-eo-ir-imaging-sensors-126122800989_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 28 · 15:15z"
-   },
-   {
-    "title": "Prediction : Vistra Amazon Deal Could Start Changing the Story in 2027 . ",
-    "url": "https://www.aol.com/articles/prediction-vistras-amazon-deal-could-122002000.html",
-    "domain": "aol.com",
-    "when": "Dec 28 · 13:00z"
-   },
-   {
-    "title": "Maybank Singapore says cybersecurity breach affects 1 , 160 customers",
-    "url": "https://aa.com.tr/en/economy/maybank-singapore-says-cybersecurity-breach-affects-1-160-customers/4172961",
+    "title": "US chip export bills squeeze Southeast Asian data centers , Taiwan AI server industry",
+    "url": "https://aa.com.tr/en/americas/us-chip-export-bills-squeeze-southeast-asian-data-centers-taiwan-s-ai-server-industry/4175507",
     "domain": "aa.com.tr",
-    "when": "Dec 28 · 08:30z"
+    "when": "Dec 30 · 10:00z"
    },
    {
-    "title": "Digital safety a shared responsibility amid rising cyber threats",
-    "url": "https://www.omanobserver.om/article/1201761/oman/digital-safety-a-shared-responsibility-amid-rising-cyber-threats",
-    "domain": "omanobserver.om",
-    "when": "Dec 28 · 20:00z"
+    "title": "Think Amazon Is an AI Company ? Not So Fast . ",
+    "url": "https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 30 · 14:30z"
    },
    {
-    "title": "Hackers breached Samsung Electronic systems by infiltrating vendor , MP says",
-    "url": "https://www.thedailystar.net/news/technology/news/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-4371576",
-    "domain": "thedailystar.net",
-    "when": "Dec 28 · 05:00z"
+    "title": "Digital economy : SBTS , DBI train Nigerians for 50 , 000 global job opportunities",
+    "url": "https://thesun.ng/digital-economy-sbts-dbi-train-nigerians-for-50000-global-job-opportunities/",
+    "domain": "thesun.ng",
+    "when": "Dec 30 · 12:45z"
    },
    {
-    "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption",
-    "url": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+    "title": "What does Google Christmas cyberattack reveal about the growing security risks of AI ? ",
+    "url": "https://news.az/news/what-does-googles-christmas-cyberattack-reveal-about-the-growing-security-risks-of-ai",
+    "domain": "news.az",
+    "when": "Dec 30 · 04:00z"
+   },
+   {
+    "title": "AI in 2026 : Reshaping Jobs , Investment and Global Policy",
+    "url": "https://indiawest.com/2026-ai-reshapes-and-is-reshaping-america-and-the-world/",
+    "domain": "indiawest.com",
+    "when": "Dec 30 · 20:30z"
+   },
+   {
+    "title": "TSMC shares slightly up as holidays draw in",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
+    "domain": "taipeitimes.com",
+    "when": "Dec 30 · 19:00z"
+   },
+   {
+    "title": "From Maybank to Singapore Pools :  What you need to know about the cyberattacks hitting Spore",
+    "url": "https://www.businesstimes.com.sg/startups-tech/technology/maybank-singapore-pools-what-you-need-know-about-cyberattacks-hitting-spore",
+    "domain": "businesstimes.com.sg",
+    "when": "Dec 30 · 03:45z"
+   },
+   {
+    "title": "Should You Buy Microsoft Stock Before Jan . 27 ? ",
+    "url": "https://www.aol.com/articles/buy-microsoft-stock-jan-27-120601000.html",
+    "domain": "aol.com",
+    "when": "Dec 30 · 12:45z"
+   },
+   {
+    "title": "3 of My Favorite AI Stocks for 2027 | The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/",
+    "domain": "fool.com",
+    "when": "Dec 29 · 23:30z"
+   },
+   {
+    "title": "Tata Power Targets 3 . 8 GW Data Centre Growth to Fuel India AI Revolution",
+    "url": "https://dailypioneer.com/technology/tata-power-eyes-38-gw-data-centre-opportunities-amid-indias-ai-boom",
+    "domain": "dailypioneer.com",
+    "when": "Dec 30 · 09:15z"
+   },
+   {
+    "title": "Over 2 lakh tech jobs vanish globally amid AI disruption , but India IT industry has a surprising story to tell",
+    "url": "https://www.livemint.com/ai/over-2-lakh-tech-jobs-vanish-globally-amid-ai-disruption-but-indias-it-industry-has-a-surprising-story-to-tell-11798622720252.html",
     "domain": "livemint.com",
-    "when": "Dec 28 · 05:45z"
+    "when": "Dec 30 · 11:15z"
+   },
+   {
+    "title": "Intelligent Semantic Data Service Market Poised for Rapid",
+    "url": "https://www.openpr.com/news/4726158/intelligent-semantic-data-service-market-poised-for-rapid",
+    "domain": "openpr.com",
+    "when": "Dec 30 · 13:45z"
    }
   ],
   "(\"investment banking\" OR \"private equity\" OR \"hedge fund\" OR insurance OR banks)": [
    {
-    "title": "Japanese Megabanks Invests $7 Billion Into India Booming Credit Market - Trak . in - Indian Business of Tech , Mobile & Startups",
-    "url": "https://trak.in/stories/japanese-megabanks-pour-billions-into-india-credit-market/",
-    "domain": "trak.in",
-    "when": "Dec 26 · 06:30z"
+    "title": "Everyone in finance is overrated . Except hedge funds , apparently",
+    "url": "https://www.efinancialcareers.com/news/finance-firms-reputation",
+    "domain": "efinancialcareers.com",
+    "when": "Dec 30 · 22:45z"
    },
    {
-    "title": "IT minister Ashwini Vaishnaw on growing cybersecurity threats :  It time to regulate AI to ... ",
-    "url": "https://www.moneycontrol.com/news/india/it-minister-ashwini-vaishnaw-on-growing-cybersecurity-threats-it-s-time-to-regulate-ai-to-14111543.html",
+    "title": "BGL Announces the Sale of Total Military Management to Third Harbor Partners",
+    "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-total-military-management-to-third-harbor-partners-302976623.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 30 · 22:00z"
+   },
+   {
+    "title": "Lumentum ( LITE ) Gained 11 Hedge Fund Holders in Q3 Before Marvell Buyout Offer",
+    "url": "https://www.insidermonkey.com/news/lumentum-lite-gained-11-hedge-fund-holders-in-q3-before-marvells-buyout-offer-1882478/",
+    "domain": "insidermonkey.com",
+    "when": "Dec 30 · 20:15z"
+   },
+   {
+    "title": "10 warning signs the U . S . economy could be heading for a nasty 2027 credit crisis",
+    "url": "https://www.investmentwatchblog.com/10-warning-signs-the-u-s-economy-could-be-heading-for-a-nasty-2027-credit-crisis/",
+    "domain": "investmentwatchblog.com",
+    "when": "Dec 30 · 04:00z"
+   },
+   {
+    "title": "Megadeals to drive global M & A surge into 2027",
+    "url": "https://www.vccircle.com/megadealsto-drive-global-m-a-surge-into-2027",
+    "domain": "vccircle.com",
+    "when": "Dec 30 · 11:15z"
+   },
+   {
+    "title": "Once worth $6b , battery tech hopeful Novonix on brink of collapse",
+    "url": "https://www.afr.com/companies/energy/once-worth-6b-battery-tech-hopeful-novonix-on-brink-of-collapse-20261230-p61pdq",
+    "domain": "afr.com",
+    "when": "Dec 30 · 09:45z"
+   },
+   {
+    "title": "Johnson , Pope , Bokor , Ruppel & Burns , LLP : Johnson Pope Promotes Healthcare and M & A Attorney Adam D . Kravatz to Partner",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491737-johnson-pope-bokor-ruppel-burns-llp-johnson-pope-promotes-healthcare-and-m-a-attorney-adam-d-kravatz-to-partner-296.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 30 · 15:30z"
+   },
+   {
+    "title": "Hedge fund Citadel pays its data scientists more than OpenAI",
+    "url": "https://www.efinancialcareers.com/news/hedge-fund-citadel-pays-its-data-scientists-more-than-open-ai",
+    "domain": "efinancialcareers.com",
+    "when": "Dec 30 · 22:45z"
+   },
+   {
+    "title": "Around 70 % of surveyed banks , NBFCs detect AI - enabled cyberattack attempts : RBI report",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538600.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 30 · 12:45z"
+   },
+   {
+    "title": "Türkiye to Disclose Executive Shareholdings Regardless of Size Under New Stock Market Transparency Rules",
+    "url": "https://www.ibtimes.co.uk/turkiye-shareholding-disclosure-transparency-rules-1841930",
+    "domain": "ibtimes.co.uk",
+    "when": "Dec 30 · 14:30z"
+   },
+   {
+    "title": "STATE OF WEDNESDAY : Wall Street Is Betting Billions On Mergers And Courting The Officials Who Could Sink Them",
+    "url": "https://dailycaller.com/2026/12/30/state-of-wednesday-wall-street-mergers-ftc-doj/",
+    "domain": "dailycaller.com",
+    "when": "Dec 30 · 17:00z"
+   },
+   {
+    "title": "Bank Stocks Fell Into a Bear Market . 4 Financial Stocks to Buy That Are Within 5 % of Their Highs . ",
+    "url": "https://www.fool.com/investing/2026/12/30/bank-stocks-fell-into-a-bear-market-4-financial-stocks-to-buy-that-are-within-5-of-their-highs/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 30 · 22:30z"
+   },
+   {
+    "title": "Clal Insurance to buy 20 % stake in Value Base",
+    "url": "https://en.globes.co.il/en/article-clal-insurance-to-buy-20-stake-in-value-base-1001569653",
+    "domain": "en.globes.co.il",
+    "when": "Dec 30 · 18:00z"
+   },
+   {
+    "title": "Rising life insurance surrenders , general insurance claims and grievances flag pressure across insurance sector",
+    "url": "https://www.moneycontrol.com/news/business/banks/rising-life-insurance-surrenders-general-insurance-claims-and-grievances-flag-pressure-across-insurance-sector-14114005.html",
     "domain": "moneycontrol.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "From monsoon shocks to shrinking farm share : How 2026 tested Indian agriculture and what must change in 2027",
-    "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Ola Electric Ordered to Pay Rs 60 , 000 Over Undelivered S1 Air Scooter - Trak . in - Indian Business of Tech , Mobile & Startups",
-    "url": "https://trak.in/stories/ola-electric-ordered-to-pay-rs-60000-undelivered-s1-air-scooter/",
-    "domain": "trak.in",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "All the Croydon shops that closed for good in 2026",
-    "url": "https://www.london-now.co.uk/news/26830926.croydon-shops-closed-good-2026/",
-    "domain": "london-now.co.uk",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "SEBI Grants Category II AIF Registration to Monarch Inflection Opportunities Trust",
-    "url": "https://www.equitybulls.com/news/381260/sebi-grants-category-ii-aif-registration-monarch-inflection",
-    "domain": "equitybulls.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Indian animal agriculture in 2026 : Key trends , challenges , and the road ahead for 2027",
-    "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Nearly £1m paid out by Welsh councils over school assaults and injuries",
-    "url": "https://www.dailypost.co.uk/news/north-wales-news/nearly-1m-paid-out-welsh-35084370",
-    "domain": "dailypost.co.uk",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "RBI consolidates 10 digital payment circulars into single regulatory framework , covers FASTag , UPI and QR codes",
-    "url": "http://www.brazilsun.com/news/279523067/rbi-consolidates-10-digital-payment-circulars-into-single-regulatory-framework-covers-fastag-upi-and-qr-codes",
-    "domain": "brazilsun.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "China introduces broader insurance for  intelligent  vehicles",
-    "url": "https://carnewschina.com/2026/12/26/china-introduces-broader-insurance-for-intelligent-vehicles/",
-    "domain": "carnewschina.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "From Jumanji to The Traitors : your complete entertainment guide to the week ahead",
-    "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
-    "domain": "theguardian.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "New programs aim to improve truancy , reduce youth gun violence , officials say",
-    "url": "https://www.journalgazette.net/local/new-programs-aim-to-improve-truancy-reduce-youth-gun-violence-officials-say/article_20a81c0b-e00b-41a2-85da-90c9eacc3e75.html",
-    "domain": "journalgazette.net",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Scam alert : 9 global online scams to watch for , according to the UAE Central Bank",
-    "url": "https://www.emirates247.com/uae-guide/scam-alert-9-global-online-scams-to-watch-for-according-to-the-uae-central-bank/9259",
-    "domain": "emirates247.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Escape the Everyday and Discover Treasure Camp Restaurant on the Historic Suwannee River",
-    "url": "https://www.wcjb.com/sponsored/treasure-camp-restaurant-lodging/escape-everyday-discover-treasure-camp-restaurant-historic-suwannee-river/",
-    "domain": "wcjb.com",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "Bolton man drove disqualified and over the limit in Bury",
-    "url": "https://www.burytimes.co.uk/news/26840856.bolton-man-drove-disqualified-limit-bury/",
-    "domain": "burytimes.co.uk",
-    "when": "Dec 26 · 06:30z"
+    "when": "Dec 30 · 15:30z"
    }
   ],
   "(\"oil prices\" OR OPEC OR \"natural gas\" OR \"renewable energy\" OR nuclear)": [
    {
-    "title": "Oman balances energy exports with rising demand",
-    "url": "https://www.omanobserver.om/article/1201704/business/energy/oman-balances-energy-exports-with-rising-demand",
-    "domain": "omanobserver.om",
-    "when": "Dec 27 · 15:45z"
+    "title": "Oman : Oman inaugurates three renewable energy projects with combined capacity of 327MW",
+    "url": "https://www.gdnonline.com:443/Details/1417242/Oman-inaugurates-three-renewable-energy-projects-with-combined-capacity-of-327MW",
+    "domain": "gdnonline.com",
+    "when": "Dec 30 · 11:00z"
    },
    {
-    "title": "What will happen to global oil prices in 2028 ? Forecasts from leading banks and energy agencies",
-    "url": "https://news.az/news/what-will-happen-to-global-oil-prices-in-2028-forecasts-from-leading-banks-and-energy-agencies",
-    "domain": "news.az",
-    "when": "Dec 27 · 10:45z"
+    "title": "EIA Raises united states Demand Forecast for 2026 , 2027",
+    "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/",
+    "domain": "rigzone.com",
+    "when": "Dec 30 · 19:15z"
    },
    {
-    "title": "GUEST COLUMN : Constitution Pipeline , BAAJA , LiUNA | Opinion",
-    "url": "https://www.dailygazette.com/leader_herald/opinion/guest-column-liuna-green-energy-gov-kathy-hochul-constitution-pipeline/article_531ef3f1-9801-43a6-bb0a-d62d306a173f.html",
-    "domain": "dailygazette.com",
-    "when": "Dec 27 · 01:45z"
+    "title": "Oman launches 327 MW renewable energy projects worth $286m",
+    "url": "https://tradearabia.com:443/News/491968/Oman-launches-327-MW-renewable-energy-projects-worth-$286m/OGN",
+    "domain": "tradearabia.com",
+    "when": "Dec 30 · 08:15z"
    },
    {
-    "title": "Oman plans nearly 8 GW of round - the - clock renewable energy projects",
-    "url": "https://www.omanobserver.om/article/1201708/business/energy/oman-plans-nearly-8-gw-of-round-the-clock-renewable-energy-projects",
-    "domain": "omanobserver.om",
-    "when": "Dec 27 · 15:45z"
+    "title": "ASSOCHAM Chief Economist projects 7 . 7 pc GDP growth for India in FY27 on FTA and export push despite global headwinds",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538621.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 30 · 13:15z"
    },
    {
-    "title": "Pakistan 2026 energy crisis : Oil shock sends petrol to Rs458 per litre",
-    "url": "https://www.samaa.tv/2087362955-pakistan-s-2026-energy-crisis-oil-shock-sends-petrol-to-rs458-per-litre",
-    "domain": "samaa.tv",
-    "when": "Dec 27 · 06:45z"
-   },
-   {
-    "title": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
-    "url": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
+    "title": "Bulgarian electroshock to Greek speculators : How battery storage and record imports cut electricity costs by 15 % ",
+    "url": "https://www.bankingnews.gr/oikonomia/articles/919970/bulgarian-electroshock-to-greek-speculators-how-battery-storage-and-record-imports-cut-electricity-costs-by-15%20title=",
     "domain": "bankingnews.gr",
-    "when": "Dec 27 · 09:45z"
+    "when": "Dec 30 · 12:30z"
    },
    {
-    "title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
-    "url": "http://www.arabherald.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
-    "domain": "arabherald.com",
-    "when": "Dec 27 · 15:30z"
+    "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+    "url": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/",
+    "domain": "rigzone.com",
+    "when": "Dec 30 · 00:30z"
    },
    {
-    "title": "Energy sector reforms : Jigawa , ASAD sign ₦1bn CNG deal as Namadi inaugurates State Electricity Commission",
-    "url": "https://thesun.ng/energy-sector-reforms-jigawa-asad-sign-%E2%82%A61bn-cng-deal-as-namadi-inaugurates-state-electricity-commission/",
-    "domain": "thesun.ng",
-    "when": "Dec 27 · 12:15z"
+    "title": "2026 : Another Historic Year of Unleashing American Energy Dominance",
+    "url": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+    "domain": "energy.gov",
+    "when": "Dec 30 · 22:00z"
    },
    {
-    "title": "Letters for Sunday , Dec . 27",
-    "url": "https://www.spokesman.com/stories/2026/dec/27/letters-for-sunday-dec-27/",
-    "domain": "spokesman.com",
-    "when": "Dec 27 · 12:00z"
+    "title": "IEA chief says Azerbaijan to benefit from rising global energy risks",
+    "url": "https://www.trend.az/azerbaijan/4262913.html",
+    "domain": "trend.az",
+    "when": "Dec 30 · 09:45z"
    },
    {
-    "title": "A promise is a comfort for a fool",
-    "url": "https://trinidadexpress.com/opinion/letters/a-promise-is-a-comfort-for-a-fool/article_8af82499-580f-49f0-a571-f7b369d1ff01.html",
-    "domain": "trinidadexpress.com",
-    "when": "Dec 27 · 04:00z"
+    "title": "India Solar Additions Rise From a Year Earlier as Adani Adds Battery Capacity",
+    "url": "https://econotimes.com/India-s-Solar-Additions-Rise-From-a-Year-Earlier-as-Adani-Adds-Battery-Capacity-1790774",
+    "domain": "econotimes.com",
+    "when": "Dec 30 · 14:30z"
    },
    {
-    "title": "Govt begins phased assessment of 25 GW legacy wind energy projects",
-    "url": "https://www.business-standard.com/industry/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-energy-projects-126122700197_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 27 · 10:15z"
+    "title": "Harvest the Sun – Localflavormagazine",
+    "url": "https://localflavormagazine.com/harvest-the-sun/",
+    "domain": "localflavormagazine.com",
+    "when": "Dec 30 · 08:30z"
    },
    {
-    "title": "Govt begins phased assessment of 25 GW legacy wind projects",
-    "url": "https://www.thehindubusinessline.com/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/article71861425.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 27 · 08:45z"
+    "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal - Powered Bitcoin Miners",
+    "url": "https://www.aol.com/articles/kazakhstan-stockpiling-crypto-coal-powered-010413000.html",
+    "domain": "aol.com",
+    "when": "Dec 30 · 02:15z"
    },
    {
-    "title": "Govt begins phased assessment of  25 GW legacy wind projects",
-    "url": "https://www.dailyexcelsior.com/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/",
-    "domain": "dailyexcelsior.com",
-    "when": "Dec 27 · 08:00z"
+    "title": "TotalEnergies seeks bigger renewables tie - up",
+    "url": "https://www.omanobserver.om/article/1201838/business/energy/totalenergies-seeks-bigger-renewables-tie-up",
+    "domain": "omanobserver.om",
+    "when": "Dec 30 · 17:00z"
    },
    {
-    "title": "President assents to Act introducing new electricity surcharge",
-    "url": "https://www.cnc3.co.tt/president-assents-to-act-introducing-new-electricity-surcharge/",
-    "domain": "cnc3.co.tt",
-    "when": "Dec 27 · 16:00z"
+    "title": "U . S . Inventory Rise Causes 2 % Drop In Oil , As Cuban Chokeholds Still A Potential Source Of Headwinds Ship & Bunker",
+    "url": "https://shipandbunker.com/news/world/860372-us-inventory-rise-causes-2-drop-in-oil-as-cuban-chokeholds-still-a-potential-source-of-headwinds",
+    "domain": "shipandbunker.com",
+    "when": "Dec 30 · 22:15z"
    }
   ],
   "(copper OR lithium OR \"iron ore\" OR mining OR \"rare earth\")": [
    {
-    "title": "Fortescue reaches China price deal , averting job cuts and production curbs following months - long impasse",
-    "url": "https://www.afr.com/companies/mining/fortescue-warns-of-sales-cut-after-agreeing-china-price-deal-20261224-p61omf",
-    "domain": "afr.com",
-    "when": "Dec 24 · 01:15z"
+    "title": "Most popular rare earth and critical minerals stories of 2026",
+    "url": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
+    "domain": "mining.com",
+    "when": "Dec 30 · 17:00z"
    },
    {
-    "title": "US rare earth miners rally after Reuters report on China export curbs",
-    "url": "https://www.933thedrive.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
-    "domain": "933thedrive.com",
-    "when": "Dec 23 · 21:15z"
+    "title": "Brazil Mining State Lists Critical Minerals",
+    "url": "https://www.riotimesonline.com/minas-gerais-lists-critical-minerals-90-day-plan/",
+    "domain": "riotimesonline.com",
+    "when": "Dec 30 · 20:00z"
    },
    {
-    "title": "Dow jumps 400 points , Wall Street on track for winning week as investors bet on Santa rally",
-    "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
-    "domain": "aol.com",
-    "when": "Dec 24 · 16:45z"
+    "title": "Energy , China , and the G20 Meeting in Doral , Florida",
+    "url": "https://wattsupwiththat.com/2026/12/29/energy-china-and-the-g20-meeting-in-doral-florida/",
+    "domain": "wattsupwiththat.com",
+    "when": "Dec 30 · 05:00z"
    },
    {
-    "title": "Domestic Metals Provides Year - End Update and Season Greetings",
-    "url": "https://edmontonsun.com/press-releases/globe-newswire/domestic-metals-provides-year-end-update-and-seasons-greetings/",
-    "domain": "edmontonsun.com",
-    "when": "Dec 24 · 16:45z"
+    "title": "USA Rare Earth Stock Is Falling Today . What Comes Next ? ",
+    "url": "https://www.fool.com/investing/2026/12/30/usa-rare-earth-stock-is-falling-today-what-comes-next/",
+    "domain": "fool.com",
+    "when": "Dec 30 · 18:00z"
    },
    {
-    "title": "U . S . And China Extend Trade Truce Through July 2027",
-    "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-    "domain": "veropatriot.iheart.com",
-    "when": "Dec 24 · 16:00z"
+    "title": "North - West and Western Tasmania in 2027 : housing , mining , Burnie | The Advocate",
+    "url": "https://www.theadvocate.com.au/story/9400986/north-west-and-western-tasmania-in-2027-housing-mining-burnie/",
+    "domain": "theadvocate.com.au",
+    "when": "Dec 30 · 21:45z"
    },
    {
-    "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
-    "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-    "domain": "twincitiesnewstalk.iheart.com",
-    "when": "Dec 24 · 16:00z"
+    "title": "India steps up critical mineral hunt overseas , begins lithium drilling in Argentina",
+    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-steps-up-critical-mineral-hunt-overseas-begins-lithium-drilling-in-argentina/articleshow/137167287.cms",
+    "domain": "economictimes.indiatimes.com",
+    "when": "Dec 30 · 11:45z"
    },
    {
-    "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
-    "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-    "domain": "wspd.iheart.com",
-    "when": "Dec 24 · 16:00z"
+    "title": "Explainer : Two days before the lithium ban , Zimbabwe still has one working sulphate plant",
+    "url": "https://newsday.co.zw/article/explainer-two-days-before-the-lithium-ban-zimbabwe-still-has-one-working-sulphate-plant",
+    "domain": "newsday.co.zw",
+    "when": "Dec 30 · 18:15z"
    },
    {
-    "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
-    "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
-    "domain": "kxic.iheart.com",
-    "when": "Dec 24 · 16:45z"
+    "title": "India begins lithium drilling in Argentina to secure critical mineral supplies : Govt",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538539.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 30 · 10:15z"
    },
    {
-    "title": "Trump extends China trade truce , holding down tariffs",
-    "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
-    "domain": "inquisitr.com",
-    "when": "Dec 24 · 01:15z"
+    "title": "Andhra Pradesh Expands Gold and Rare - Earth Mineral Plans",
+    "url": "https://www.telugupeople.com/news/news.asp?newsID=110230",
+    "domain": "telugupeople.com",
+    "when": "Dec 30 · 12:45z"
+   },
+   {
+    "title": "Op - Ed : Reko Diq exposes the limits of mineral wealth",
+    "url": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/",
+    "domain": "mining.com",
+    "when": "Dec 30 · 17:00z"
+   },
+   {
+    "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+    "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+    "domain": "globalvoices.org",
+    "when": "Dec 30 · 20:30z"
+   },
+   {
+    "title": "  Zelensky gave Ukraine away : How US and EU corporations are fighting for Ukraine resources and enterprises",
+    "url": "http://www.europesun.com/news/279534008/zelensky-gave-ukraine-away-how-us-and-eu-corporations-are-fighting-for-ukraine-resources-and-enterprises",
+    "domain": "europesun.com",
+    "when": "Dec 30 · 17:30z"
+   },
+   {
+    "title": "3 Key Takeaways Investors Should Know About united states Rare Earth Stock",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/29/3-key-takeaways-investors-should-know-about-usa-rare-earth-stock/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 30 · 06:45z"
+   },
+   {
+    "title": "Iron Ore Giant Fortescue Drops 1 % in Morning ASX Trade as Valuation Sits 41 % Below Its 52 - Week Peak Level",
+    "url": "https://www.ibtimes.com.au/fortescue-shares-fall-asx-early-trade-1882330",
+    "domain": "ibtimes.com.au",
+    "when": "Dec 30 · 07:00z"
    }
   ],
   "(pharmaceutical OR biotech OR FDA OR \"drug prices\" OR \"clinical trial\")": [
    {
-    "title": "FDA Approves Trial Injecting Cancer Patients With Bleach",
-    "url": "https://globemagazine.com/fda-approves-trial-that-will-inject-cancer-patients-with-bleach-by-inventor-with-no-medical-training/",
-    "domain": "globemagazine.com",
-    "when": "Dec 22 · 01:15z"
+    "title": "Peptide Development Labs Comments on U . S . Peptide Compounding Policy",
+    "url": "https://theprovince.com/press-releases/globe-newswire/peptide-development-labs-comments-on-u-s-peptide-compounding-policy/",
+    "domain": "theprovince.com",
+    "when": "Dec 30 · 13:30z"
    },
    {
-    "title": "Pennsylvania pharmacy closures leave patients traveling farther – NBC10 Philadelphia",
-    "url": "https://www.nbcphiladelphia.com/news/local/is-a-state-law-doing-enough-to-stop-pa-pharmacy-closures/4515711/",
-    "domain": "nbcphiladelphia.com",
-    "when": "Dec 22 · 01:15z"
+    "title": "Some rare disease patients got first approved treatments this year . ",
+    "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+    "domain": "cnbc.com",
+    "when": "Dec 30 · 12:00z"
    },
    {
-    "title": "Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulation - The Zimbabwe Mail Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulat...",
-    "url": "https://thezimbabwemail.com/health/zimbabwe-becomes-first-african-nation-to-attain-top-who-maturity-level-4-status-for-medicines-and-vaccine-regulation/",
-    "domain": "thezimbabwemail.com",
-    "when": "Dec 21 · 23:15z"
+    "title": "Duopharma , Biocon seal 10 - year insulin supply deal",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/31/duopharma-biocon-seal-10-year-insulin-supply-deal",
+    "domain": "thestar.com.my",
+    "when": "Dec 30 · 23:00z"
    },
    {
-    "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-    "url": "https://edmontonsun.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-    "domain": "edmontonsun.com",
-    "when": "Dec 21 · 23:30z"
+    "title": "Centers for Medicare & Medicaid Services ( CMS ) Stop The Insanity : America Seniors Are Not Marijuana Guinea Pigs",
+    "url": "http://www.newjerseytelegraph.com/news/279533910/centers-for-medicare-medicaid-services-cms-stop-the-insanity-america-seniors-are-not-marijuana-guinea-pigs",
+    "domain": "newjerseytelegraph.com",
+    "when": "Dec 30 · 20:00z"
    },
    {
-    "title": "Aino Licensing Partner to Deploy AI to Explore New Therapeutic Opportunities for VELDONA ( R ) Using Decades of Clinical Data",
-    "url": "https://www.rutlandherald.com/ap/state/ainos-licensing-partner-to-deploy-ai-to-explore-new-therapeutic-opportunities-for-veldona-r-using/article_3a3433f6-2542-5022-a2f9-35e60bd91b6c.html",
-    "domain": "rutlandherald.com",
-    "when": "Dec 22 · 06:30z"
+    "title": "Pharma groups plan to expand AI use in clinical trials , says report",
+    "url": "https://tradearabia.com:443/News/492114/Pharma-groups-plan-to-expand-AI-use-in-clinical-trials-says-report",
+    "domain": "tradearabia.com",
+    "when": "Dec 30 · 18:00z"
    },
    {
-    "title": "Praxis Precision Medicines , Inc . Investigation Notice : Levi & Korsinsky ... ",
-    "url": "https://www.pr-inside.com/praxis-precision-medicines-inc-investigation-notice-levi-korsinsky-r5255924.htm",
-    "domain": "pr-inside.com",
-    "when": "Dec 21 · 23:15z"
-   },
-   {
-    "title": "Praxis Precision Medicines , Inc . ( PRAX ) Securities Investigation Notice ... ",
-    "url": "https://www.pr-inside.com/praxis-precision-medicines-inc-prax-securities-investigation-notice-r5255984.htm",
-    "domain": "pr-inside.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "Opinion : Why Im rooting for Chinese scientists - Anchorage Daily News",
-    "url": "https://www.adn.com/opinions/2026/12/21/opinion-why-im-rooting-for-chinese-scientists/",
-    "domain": "adn.com",
-    "when": "Dec 22 · 04:00z"
-   },
-   {
-    "title": "Arab News | Palestinian public debt hits $17 billion as Israel withholds tax revenues",
-    "url": "https://www.arabnews.com/middle-east/palestinian-public-debt-hits-17-billion-as-israel-withholds-tax-revenues-3017358",
-    "domain": "arabnews.com",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "FDA Approves Lohypto for High Blood Pressure",
-    "url": "https://www.medscape.com/viewarticle/fda-approves-lohypto-high-blood-pressure-2026a1001dla",
-    "domain": "medscape.com",
-    "when": "Dec 21 · 23:30z"
-   },
-   {
-    "title": "Laurus Labs rallies 5 % in weak market ; Jefferies upgrades stock to  BUY  ",
-    "url": "https://www.business-standard.com/markets/news/laurus-labs-rallies-5-in-weak-market-jefferies-upgrades-stock-to-buy-126122200182_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 22 · 06:30z"
+    "title": "Kane Announces $500 , 000 Insider Loan",
+    "url": "https://ottawasun.com/press-releases/globe-newswire/kane-announces-500000-insider-loan/",
+    "domain": "ottawasun.com",
+    "when": "Dec 30 · 00:30z"
    }
   ],
   "(aerospace OR defense OR shipping OR manufacturing OR logistics)": [
@@ -539,126 +527,150 @@
   ],
   "(retail OR \"consumer spending\" OR ecommerce OR luxury)": [
    {
-    "title": "Pani Puri Startup Raises Rs 1 . 85 Crore Seed Funding For Expansion - Trak . in - Indian Business of Tech , Mobile & Startups",
-    "url": "https://trak.in/stories/puchkaman-raises-rs-1-85-crore-seed-funding-street-food-qsr/",
-    "domain": "trak.in",
-    "when": "Dec 26 · 06:30z"
+    "title": "Making an Ecommerce Website : A Practical Step - by - Step Guide",
+    "url": "https://smallbiztrends.com/making-an-ecommerce-website/",
+    "domain": "smallbiztrends.com",
+    "when": "Dec 30 · 11:00z"
    },
    {
-    "title": "Indian animal agriculture in 2026 : Key trends , challenges , and the road ahead for 2027",
-    "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "Which household brands went bust in 2026 ? ",
+    "url": "https://www.kentonline.co.uk/news/national/which-household-brands-went-bust-in-2026-176018/",
+    "domain": "kentonline.co.uk",
+    "when": "Dec 30 · 04:00z"
    },
    {
-    "title": "Mangalam Global Enterprise Ltd inaugurates new retail kiosk",
-    "url": "https://www.equitybulls.com/news/381263/mangalam-global-enterprise-ltd-inaugurates-new-retail-kiosk",
-    "domain": "equitybulls.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "Full list of high street brands that went bust in 2026",
+    "url": "https://www.independent.co.uk/news/uk/home-news/poundstretcher-company-investment-bust-administration-b3109928.html",
+    "domain": "independent.co.uk",
+    "when": "Dec 30 · 12:00z"
    },
    {
-    "title": "New Bristol openings to be excited about in 2027",
-    "url": "https://www.bristolpost.co.uk/whats-on/whats-on-news/new-bristol-openings-excited-2027-11283575",
-    "domain": "bristolpost.co.uk",
-    "when": "Dec 26 · 06:30z"
+    "title": "Gucci owner shares fall after its boss said they  milk  big spenders  like cows  ",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+    "domain": "bbc.co.uk",
+    "when": "Dec 30 · 13:45z"
    },
    {
-    "title": "2027 Wellness Trends , According to the Experts",
-    "url": "https://elitetraveler.com/travel/inspiration/wellness/wellness-trends-2027",
-    "domain": "elitetraveler.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "Full list of the household brands that went bust in 2026",
+    "url": "https://www.chroniclelive.co.uk/news/uk-news/full-list-household-brands-went-35117532",
+    "domain": "chroniclelive.co.uk",
+    "when": "Dec 30 · 11:45z"
    },
    {
-    "title": "Japanese Megabanks Invests $7 Billion Into India Booming Credit Market - Trak . in - Indian Business of Tech , Mobile & Startups",
-    "url": "https://trak.in/stories/japanese-megabanks-pour-billions-into-india-credit-market/",
-    "domain": "trak.in",
-    "when": "Dec 26 · 06:30z"
+    "title": "Major brands that went bust in 2026 and which ones have been taken over",
+    "url": "https://www.gazettelive.co.uk/news/cost-of-living/major-brands-went-bust-2026-35116744",
+    "domain": "gazettelive.co.uk",
+    "when": "Dec 30 · 07:45z"
    },
    {
-    "title": "SEBI Grants Category II AIF Registration to Monarch Inflection Opportunities Trust",
-    "url": "https://www.equitybulls.com/news/381260/sebi-grants-category-ii-aif-registration-monarch-inflection",
-    "domain": "equitybulls.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "All the London high street brands that went bust in 2026",
+    "url": "https://www.aol.co.uk/articles/london-high-street-brands-went-134209000.html",
+    "domain": "aol.co.uk",
+    "when": "Dec 30 · 14:30z"
    },
    {
-    "title": "Scholarship campaign concluded with GHS360 , 000 investment in educational and family rewards – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/26/scholarship-campaign-concluded-with-ghs360000-investment-in-educational-and-family-rewards-81/",
-    "domain": "ghanamma.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "Gucci Faces Backlash After Leaked Videos Reveal Bosses Said Customers Were  Ripped Off  and Milked  Like Cows  ",
+    "url": "https://www.ibtimes.co.uk/gucci-executives-apologise-over-leaked-customer-pricing-remarks-1842026",
+    "domain": "ibtimes.co.uk",
+    "when": "Dec 30 · 21:00z"
    },
    {
-    "title": "Major south east London developments approved in 2026",
-    "url": "https://www.newsshopper.co.uk/news/26845379.major-south-east-london-developments-approved-2026/",
-    "domain": "newsshopper.co.uk",
-    "when": "Dec 26 · 06:30z"
-   },
-   {
-    "title": "India Ratings Affirms Jana Small Finance Bank at  IND A / Stable , Resolves Negative Watch",
-    "url": "https://www.equitybulls.com/news/381257/india-ratings-affirms-jana-small-finance-bank-ind",
-    "domain": "equitybulls.com",
-    "when": "Dec 26 · 06:30z"
+    "title": "FLOORWIDE Connects Shoppers With In - Store Sales Associates – AlleyWatch",
+    "url": "https://alleywatch.com/2026/12/floorwide-luxury-shopping-app-in-store-sales-associates-shopping-social-network-dejan-despotovic/",
+    "domain": "alleywatch.com",
+    "when": "Dec 30 · 15:15z"
    }
   ],
   "(tariffs OR sanctions OR \"trade war\" OR \"supply chain\" OR geopolitics)": [
    {
-    "title": "SpaceX Files for Lunarlink : A 605 - Satellite Moon Communications Network",
-    "url": "https://247wallst.com/cards/xpost-01mb16vpjm8pyj3nkrbs7mk9w1",
-    "domain": "247wallst.com",
-    "when": "Dec 29 · 17:00z"
+    "title": "Trade War : Fedeli heads to U . S . to lobby lawmakers on trade",
+    "url": "https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/",
+    "domain": "cp24.com",
+    "when": "Dec 30 · 04:45z"
    },
    {
-    "title": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
-    "url": "https://www.smh.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
-    "domain": "smh.com.au",
-    "when": "Dec 29 · 02:00z"
+    "title": "Electricity tariff for Singapore households to increase by 7 . 3 % in first quarter of 2027",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/electricity-tariff-for-singapore-households-to-increase-by-73-in-first-quarter-of-2027",
+    "domain": "thestar.com.my",
+    "when": "Dec 30 · 10:45z"
    },
    {
-    "title": "China to adjust import tariff rates and tariff lines from 2027",
-    "url": "http://www.china.org.cn/2026-12/29/content_118831551.shtml",
-    "domain": "china.org.cn",
-    "when": "Dec 29 · 06:45z"
+    "title": "Fedeli plans U . S . tariff blitz as Trump auto deadline looms",
+    "url": "https://ottawasun.com/news/canada/fedeli-u-s-tariff-blitz-auto-deadline-looms/",
+    "domain": "ottawasun.com",
+    "when": "Dec 30 · 18:00z"
    },
    {
-    "title": "India electronics exports to cross $60 bn in FY27 as manufacturing shifts",
-    "url": "https://www.business-standard.com/industry/news/india-electronics-exports-to-cross-60-bn-in-fy27-as-manufacturing-shifts-126122900302_1.html",
-    "domain": "business-standard.com",
-    "when": "Dec 29 · 07:15z"
+    "title": "Will the amended anti - doping law change India fight against doping ? | Explained",
+    "url": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece",
+    "domain": "thehindu.com",
+    "when": "Dec 30 · 04:00z"
    },
    {
-    "title": "Policies put electronics sector in top gear in 2026 , exports to cross $60 billion by FY27 - end",
-    "url": "https://www.thehindubusinessline.com/economy/policy/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-billion-by-fy27-end/article71867729.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 29 · 10:45z"
+    "title": "Russia Hikes Tariffs on Coffee , Seafood and Sweets From  Unfriendly  Countries The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643",
+    "domain": "themoscowtimes.com",
+    "when": "Dec 30 · 14:45z"
    },
    {
-    "title": "BoC Macklem  more comfortable  with current rates as inflation cools - National",
-    "url": "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/",
-    "domain": "globalnews.ca",
-    "when": "Dec 29 · 00:00z"
+    "title": "Gap is shuttering stores and laying off staff in the new year",
+    "url": "https://www.independent.co.uk/us/money/gap-store-closures-layoff-b3109616.html",
+    "domain": "independent.co.uk",
+    "when": "Dec 30 · 00:30z"
    },
    {
-    "title": "Malaysia has the rare earth deals , now it needs the chain",
-    "url": "https://www.businesstimes.com.sg/international/asean/can-malaysia-build-bankable-rare-earth-industry-beyond-lynas",
-    "domain": "businesstimes.com.sg",
-    "when": "Dec 29 · 05:45z"
+    "title": "Canada delusional if it thinks waiting out Donald Trump will work",
+    "url": "https://edmontonsun.com/opinion/columnists/lilley-canadians-delusional-waiting-out-trump/",
+    "domain": "edmontonsun.com",
+    "when": "Dec 30 · 00:15z"
    },
    {
-    "title": "How Bad Was This Cuba  Sales Pitch ? SO Bad an Actual Cuban Had to Step in and WOW , She Went OFF . ",
-    "url": "https://twitchy.com/samj/2026/12/29/jael-born-in-cuba-piece-n2435814",
-    "domain": "twitchy.com",
-    "when": "Dec 29 · 17:15z"
+    "title": "Editorial : It time for lawmakers to reclaim their power over tariffs",
+    "url": "https://www.citizensvoice.com/2026/12/30/editorial-its-time-for-lawmakers-to-reclaim-their-power-over-tariffs/",
+    "domain": "citizensvoice.com",
+    "when": "Dec 30 · 20:15z"
    },
    {
-    "title": "Advatix APAC Wins CII SCALE Awards for Innovation and 3PL Excellence",
-    "url": "https://www.thehindubusinessline.com/brandhub/pr-release/advatix-apac-wins-cii-scale-awards-for-innovation-and-3pl-excellence/article71867490.ece",
-    "domain": "thehindubusinessline.com",
-    "when": "Dec 29 · 06:00z"
+    "title": "The hard line on softwood lumber : How NH and Canada arrived at a timber divide",
+    "url": "https://www.bangordailynews.com/2026/12/29/new-england/new-hampshire/how-nh-and-canada-arrived-at-a-timber-divide/",
+    "domain": "bangordailynews.com",
+    "when": "Dec 30 · 00:30z"
    },
    {
-    "title": "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
-    "url": "https://www.rigzone.com/news/dryad_warns_vessels_carrying_energy_cargoes_to_cuba-29-dec-2026-185418-article/",
-    "domain": "rigzone.com",
-    "when": "Dec 29 · 11:45z"
+    "title": "Who had the best , and the worst , 2026 in Asia ? - Academia",
+    "url": "http://www.thejakartapost.com/opinion/2026/12/30/who-had-the-best-and-the-worst-2026-in-asia",
+    "domain": "thejakartapost.com",
+    "when": "Dec 30 · 07:00z"
+   },
+   {
+    "title": "American Cement Association lobbies for increased cement import tariffs - Cement Sector News",
+    "url": "https://www.globalcement.com/news/21645-american-cement-association-lobbies-for-increased-cement-import-tariffs",
+    "domain": "globalcement.com",
+    "when": "Dec 30 · 11:00z"
+   },
+   {
+    "title": "Artificial intelligence reshapes transaction credit and unleashes the potential of supply chain finance",
+    "url": "https://www.eurekalert.org:443/news-releases/1157455",
+    "domain": "eurekalert.org",
+    "when": "Dec 30 · 22:00z"
+   },
+   {
+    "title": "Canada is still paying for Trump failed trade war",
+    "url": "https://www.stcatharinesstandard.ca/opinion/contributors/canada-is-still-paying-the-price-for-a-trump-trade-war-that-has-failed-to-deliver/article_e066553e-f48a-5011-91be-0dc23ce78266.html",
+    "domain": "stcatharinesstandard.ca",
+    "when": "Dec 30 · 13:15z"
+   },
+   {
+    "title": "Can Politicians Lower Gas and Grocery Prices ? Here What Lawmakers Can Actually Control",
+    "url": "https://www.aol.com/articles/politicians-lower-gas-grocery-prices-203015000.html",
+    "domain": "aol.com",
+    "when": "Dec 30 · 21:45z"
+   },
+   {
+    "title": "Uday Kotak AI warning as machines get smarter : Why humans must retain the final control",
+    "url": "https://www.livemint.com/ai/artificial-intelligence/uday-kotaks-ai-warning-as-machines-get-smarter-why-humans-must-retain-the-final-control-11798620050630.html",
+    "domain": "livemint.com",
+    "when": "Dec 30 · 11:15z"
    }
   ],
   "(\"continuation vehicle\" OR \"secondaries market\" OR \"GP stakes\" OR \"private equity secondaries\" OR \"secondaries fund\")": [
@@ -751,108 +763,180 @@
   ],
   "(IPO OR \"initial public offering\" OR \"follow-on offering\" OR \"block trade\" OR \"convertible notes\")": [
    {
-    "title": "Supreet Chemicals IPO subscribed 15 % so far on opening day ; QIBs lead demand",
-    "url": "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-subscription-status-today-december-22-should-you-apply-or-avoid-14109154.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "Akasa Air eyes new jet order within 2 years , India IPO by 2030",
-    "url": "https://www.moneycontrol.com/news/business/akasa-air-eyes-new-jet-order-within-2-years-india-ipo-by-2030-14108834.html",
-    "domain": "moneycontrol.com",
-    "when": "Dec 22 · 04:00z"
-   },
-   {
-    "title": "OpenAI CEO Sam Altman Napa Valley Compound May Be Doomsday Prep",
-    "url": "https://nationalenquirer.com/openai-ceo-sam-altmans-30m-napa-valley-compound-renovations-could-be-ai-doomsday-prep-expert-claims/",
-    "domain": "nationalenquirer.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "Fidelity Bank Ghana PLC Lists on the GSE Following Ghana Largest - Ever Banking IPO , Raising GH¢1 . 65 Billion – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/21/fidelity-bank-ghana-plc-lists-on-the-gse-following-ghanas-largest-ever-banking-ipo-raising-gh%C2%A21-65-billion-24/",
-    "domain": "ghanamma.com",
-    "when": "Dec 21 · 23:30z"
-   },
-   {
-    "title": "Investors sue Australian data centre developer NextDC over 42 % share price crash",
-    "url": "https://www.dealstreetasia.com/stories/investors-sue-nextdc-504691",
-    "domain": "dealstreetasia.com",
-    "when": "Dec 22 · 01:15z"
-   },
-   {
-    "title": "Framingham healthcare data firm to go private in Advent buyout",
-    "url": "https://wbjournal.com/article/framingham-healthcare-data-firm-to-go-private-in-advent-buyout/",
-    "domain": "wbjournal.com",
-    "when": "Dec 21 · 23:15z"
-   },
-   {
-    "title": "Acko IPO : Acko posts Rs 114 crore net loss on income of Rs 1 , 866 crore in H1FY27",
-    "url": "https://economictimes.indiatimes.com/tech/technology/acko-posts-rs-114-crore-net-loss-on-income-of-rs-1866-crore-in-h1fy27/articleshow/136940503.cms",
-    "domain": "economictimes.indiatimes.com",
-    "when": "Dec 22 · 06:30z"
-   },
-   {
-    "title": "SEBI board to consider major market reforms at board meeting",
-    "url": "https://www.prokerala.com/news/articles/a1852010.html",
+    "title": "Krishna Buildspace shares hit 5 pc lower circuit after muted stock market debut",
+    "url": "https://www.prokerala.com/news/articles/a1855276.html",
     "domain": "prokerala.com",
-    "when": "Dec 22 · 06:30z"
+    "when": "Dec 30 · 09:15z"
    },
    {
-    "title": "Anthropic Addition to the NASDAQ - 100 Marred by a Stunning Fall From Grace . What Gives ? ",
-    "url": "https://www.aol.com/articles/anthropics-addition-nasdaq-100-marred-222822000.html",
-    "domain": "aol.com",
-    "when": "Dec 21 · 23:30z"
+    "title": "Fervo Energy Company ( NASDAQ : FRVO ) Securities Class Action : Hagens Berman Alerts FRVO IPO Investors of Jan . 19 , 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
+    "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302976557.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 30 · 23:00z"
    },
    {
-    "title": "BT BIG STORY | From a $7 . 3 bn valuation to default days : What ailing Ola Consumer ? ",
-    "url": "https://www.businesstoday.in/auto/story/bt-big-story-from-a-7-3-bn-valuation-to-default-days-whats-ailing-ola-consumer-574857-2026-12-21",
-    "domain": "businesstoday.in",
-    "when": "Dec 22 · 01:15z"
+    "title": "Krishna Buildspace Shares Crash 5 % After IPO Debut , Hit Lower Circuit On BSE And NSE",
+    "url": "https://www.freepressjournal.in/business/krishna-buildspace-shares-crash-5-after-ipo-debut-hit-lower-circuit-on-bse-and-nse",
+    "domain": "freepressjournal.in",
+    "when": "Dec 30 · 10:00z"
+   },
+   {
+    "title": "What Next for Fervo Energy Company Shareholders After 71 % Stock Drop ? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
+    "url": "https://www.prnewswire.com/news-releases/whats-next-for-fervo-energy-company-shareholders-after-71-stock-drop-glancy-prongay-wolke--rotter-llp-explains-securities-fraud-class-action-lead-plaintiff-deadline-302976512.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 30 · 19:15z"
+   },
+   {
+    "title": "Euro Safety Footwear files IPO papers with SEBI ; plans to raise funds for expansion , working capital",
+    "url": "https://www.moneycontrol.com/news/business/ipo/euro-safety-footwear-files-ipo-papers-with-sebi-plans-to-raise-funds-for-expansion-working-capital-14113679.html",
+    "domain": "moneycontrol.com",
+    "when": "Dec 30 · 17:00z"
+   },
+   {
+    "title": "Krishna Buildspace IPO listing : Share price , BSE and NSE debut details",
+    "url": "https://www.thehindubusinessline.com/markets/stock-markets/krishna-buildspace-shares-list-at-nearly-3-premium-over-ipo-price-on-bse/article71871647.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 30 · 10:45z"
+   },
+   {
+    "title": "Supreet Chemicals IPO listing : BSE , NSE debut price and listing gains",
+    "url": "https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-shares-list-at-915-premium-on-bse-after-strong-ipo-subscription/article71871680.ece",
+    "domain": "thehindubusinessline.com",
+    "when": "Dec 30 · 10:45z"
+   },
+   {
+    "title": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13 . 5 billion",
+    "url": "https://www.digitimes.com/news/a20261229VL224/openai-chips-sales-revenue-broadcom.html",
+    "domain": "digitimes.com",
+    "when": "Dec 30 · 02:45z"
+   },
+   {
+    "title": "India IPO market raises record Rs 1 . 97 lakh crore in 2026 as investor participation broadens",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538696.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 30 · 16:15z"
+   },
+   {
+    "title": "NC Agrotech Industries to open IPO from Jan 12 , prioritising locals and Nepalis working abroad - myRepublica - The New York Times Partner , Latest news of Nepal in English , Latest News Articles",
+    "url": "https://myrepublica.com/news/nc-agrotech-industries-to-open-ipo-from-jan-12-prioritising-locals-and-nepa-60-58.html",
+    "domain": "myrepublica.com",
+    "when": "Dec 30 · 18:00z"
+   },
+   {
+    "title": "$10 , 000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
+    "url": "https://www.fool.com/investing/2026/12/30/10000-invested-in-tesla-the-day-spacex-went-public-is-worth-this-much-today/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "when": "Dec 30 · 14:30z"
+   },
+   {
+    "title": "Noida - based enterprise software company FarEye files DRHP for IPO",
+    "url": "https://dailypioneer.com/india/noida-based-enterprise-software-company-fareye-files-drhp-for-ipo",
+    "domain": "dailypioneer.com",
+    "when": "Dec 29 · 23:45z"
+   },
+   {
+    "title": "Securities Lawsuit Alert : Magnitude International Limited ( MAGH ) Investors ... ",
+    "url": "https://www.pr-inside.com/securities-lawsuit-alert-magnitude-international-limited-magh-investors-r5258672.htm",
+    "domain": "pr-inside.com",
+    "when": "Dec 30 · 21:30z"
+   },
+   {
+    "title": "SB Energy IPO delay could affect $500B Ohio AI data center",
+    "url": "http://www.athensmessenger.com/news/softbank-ipo-delay-could-affect-ohio-ai-data-center/article_94481b7a-b686-52dd-8720-91c8ea7c9c05.html",
+    "domain": "athensmessenger.com",
+    "when": "Dec 30 · 12:45z"
    }
   ],
   "(\"high yield\" OR \"leveraged loan\" OR \"bond issuance\" OR \"private credit\" OR \"debt financing\")": [
    {
-    "title": "Here the Average Savings Account Balance by Age vs . What You Actually Need",
-    "url": "https://www.fool.com/money/banks/articles/heres-the-average-savings-account-balance-by-age-vs-what-you-actually-need/",
-    "domain": "fool.com",
-    "when": "Dec 27 · 14:30z"
+    "title": "Top 10 risks and top five investment opportunities for 2027",
+    "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-top-ten-risks-and-top-five-investment-opportunities-for-2027/",
+    "domain": "theglobeandmail.com",
+    "when": "Dec 30 · 13:15z"
    },
    {
-    "title": "Why 2026 was a good year for the climate , despite many setbacks",
-    "url": "https://www.news24.com/business/climate-future/news/why-2026-was-a-good-year-for-climate-change-despite-many-setbacks-20261227/",
-    "domain": "news24.com",
-    "when": "Dec 27 · 15:30z"
+    "title": "Why rising AI debt costs make energy the panel top 2027 pick",
+    "url": "https://247wallst.com/cards/the-cost-of-capital-sets-2027-ai-buildouts-get-refinanced-a-cvx-podcast-episode-01mb242y3qz7cksbkhdnrb3npj",
+    "domain": "247wallst.com",
+    "when": "Dec 30 · 00:45z"
    },
    {
-    "title": "The Ultimate Dividend Growth Stock for Investors in Their 30s",
-    "url": "https://www.fool.com/investing/2026/12/27/the-ultimate-dividend-growth-stock-for-investors-in-their-30s/",
-    "domain": "fool.com",
-    "when": "Dec 27 · 09:45z"
+    "title": "AI Infrastructure Investment : Investors Bet on Space Infrastructure as AI Data Center Demand Surges , ETTelecom",
+    "url": "https://telecom.economictimes.indiatimes.com/news/industry/investors-eye-space-as-extension-of-ai-infrastructure-bets/137168252",
+    "domain": "telecom.economictimes.indiatimes.com",
+    "when": "Dec 30 · 16:00z"
    },
    {
-    "title": "These 4 Dividend Stocks Pay Over 7 % And Your Roth IRA Lets You Keep Every Penny",
-    "url": "https://www.aol.com/articles/4-dividend-stocks-pay-over-144504000.html",
+    "title": "ACG Metals agrees zinc offtake deal with Mercuria",
+    "url": "https://www.mining-technology.com/news/acg-metals-zinc-offtake-mercuria/",
+    "domain": "mining-technology.com",
+    "when": "Dec 30 · 09:00z"
+   },
+   {
+    "title": "Amundi USD High Yield Corporate Bond ESG UCITS ETF Acc : Net Asset Value ( s ) ",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70488481-amundi-usd-high-yield-corporate-bond-esg-ucits-etf-acc-net-asset-value-s-015.htm",
+    "domain": "finanznachrichten.de",
+    "when": "Dec 30 · 09:00z"
+   },
+   {
+    "title": "How To Average 8 % Yield Without Sacrificing Dividend Growth",
+    "url": "https://seekingalpha.com/article/4980887-how-to-average-8-percent-yield-without-sacrificing-dividend-growth",
+    "domain": "seekingalpha.com",
+    "when": "Dec 30 · 13:30z"
+   },
+   {
+    "title": "Wednesday big stock stories : What likely to move the market",
+    "url": "https://www.cnbc.com/2026/12/29/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+    "domain": "cnbc.com",
+    "when": "Dec 30 · 00:30z"
+   },
+   {
+    "title": "Selfie Mobile Places GEL 85 Million in Bonds with TBC Capital Support",
+    "url": "https://georgiatoday.ge/selfie-mobile-places-gel-85-million-in-bonds-with-tbc-capitals-support/",
+    "domain": "georgiatoday.ge",
+    "when": "Dec 30 · 16:30z"
+   },
+   {
+    "title": "Why Pimco Investment Grade Credit Bond Fund Remains a Sound Choice",
+    "url": "https://www.morningstar.com/bonds/why-pimco-investment-grade-credit-bond-fund-remains-sound-choice",
+    "domain": "morningstar.com",
+    "when": "Dec 30 · 16:45z"
+   },
+   {
+    "title": "5 High - Yield Income Stocks to Avoid in 2027",
+    "url": "https://www.investingdaily.com/148282/5-high-yield-income-stocks-to-avoid-in-2027/",
+    "domain": "investingdaily.com",
+    "when": "Dec 30 · 19:30z"
+   },
+   {
+    "title": "Creative Africa Nexus Weekend ( CANEX WKND ) 2026 deals reach US$1 . 02 billion , affirming the trade &.. ",
+    "url": "http://www.businessghana.com/site/news/general/362144/Creative-Africa-Nexus-Weekend-(CANEX-WKND)-2026-deals-reach-US$1.02-billion,-affirming-the-trade-&amp",
+    "domain": "businessghana.com",
+    "when": "Dec 30 · 11:15z"
+   },
+   {
+    "title": "Here What Happens When You Move $100 , 000 Into a CD",
+    "url": "https://www.aol.com/articles/heres-happens-move-100-000-115045000.html",
     "domain": "aol.com",
-    "when": "Dec 27 · 15:45z"
+    "when": "Dec 30 · 12:45z"
    },
    {
-    "title": "Hormel Just Raised Its Dividend for the 61st Straight Year . Is the Stock a Buy ? ",
-    "url": "https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/",
-    "domain": "fool.com",
-    "when": "Dec 27 · 16:00z"
+    "title": "Want Over $6 , 000 In Passive Income ? Invest $17 , 500 In Each of These 4 Dividend Stocks",
+    "url": "https://247wallst.com/investing/2026/12/30/want-over-6000-in-passive-income-invest-17500-in-each-of-these-4-dividend-stocks/",
+    "domain": "247wallst.com",
+    "when": "Dec 30 · 14:15z"
    },
    {
-    "title": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
-    "url": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
-    "domain": "bankingnews.gr",
-    "when": "Dec 27 · 09:45z"
+    "title": "Why 3 to 6 Months of Expenses Isnt Enough for an Emergency Fund in 2027",
+    "url": "https://www.cnbc.com/select/how-much-money-emergency-fund/",
+    "domain": "cnbc.com",
+    "when": "Dec 30 · 20:45z"
    },
    {
-    "title": "Why retiring at 62 could be a risky gamble for Americans here are the moves to make before walking away",
-    "url": "https://www.aol.com/articles/why-retiring-62-could-risky-111500000.html",
-    "domain": "aol.com",
-    "when": "Dec 27 · 12:15z"
+    "title": "Investors eye space as extension of AI infrastructure bets",
+    "url": "https://bdnews24.com/technology/ctnzkyeud4",
+    "domain": "bdnews24.com",
+    "when": "Dec 30 · 15:15z"
    }
   ],
   "(bankruptcy OR \"chapter 11\" OR restructuring OR \"distressed debt\" OR \"debt exchange\")": [
@@ -949,88 +1033,94 @@
   ],
   "(\"acquisition of\" OR \"agreed to acquire\" OR \"strategic review\" OR divestiture OR \"take-private\")": [
    {
-    "title": "3 Earnings Takeaways for Long - Term Andersons Investors",
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/28/3-earnings-takeaways-for-long-term-andersons-investors/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 28 · 23:30z"
+    "title": "Türkiye confirms S - 400s have left the country",
+    "url": "https://www.hurriyetdailynews.com/turkiye-confirms-s-400s-have-left-the-country-231187",
+    "domain": "hurriyetdailynews.com",
+    "when": "Dec 30 · 10:00z"
    },
    {
-    "title": "Vodafone demands Ksh . 244 . 5B refund before returning Safaricom shares",
-    "url": "https://hapakenya.com/2026/12/29/vodafone-demands-ksh-244-5b-refund-before-returning-safaricom-shares/",
-    "domain": "hapakenya.com",
-    "when": "Dec 29 · 13:45z"
+    "title": "What Dario Amodei and Fei - Fei Li Got in 2026 Deals",
+    "url": "https://observer.com/2026/12/dario-amodei-fei-fei-li-founder-payouts-2026/",
+    "domain": "observer.com",
+    "when": "Dec 30 · 19:15z"
    },
    {
-    "title": "Charles River Laboratories International : 3 Key Takeaways From Its Recent Earnings Call",
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/29/charles-river-laboratories-international-3-key-takeaways-from-its-recent-earnings-call/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 29 · 18:00z"
+    "title": "Anthony Davis to Warriors : Draymond Green to Lakers ? ",
+    "url": "https://eurweb.com/draymond-green-lakers/",
+    "domain": "eurweb.com",
+    "when": "Dec 30 · 06:45z"
    },
    {
-    "title": "CIE Automotive agrees €230m takeover of Zanini Auto",
-    "url": "https://www.just-auto.com/news/cie-automotive-e230m-takeover-zanini-auto/",
-    "domain": "just-auto.com",
-    "when": "Dec 29 · 14:00z"
+    "title": "Tech M & A deals : Fortra , Shinobi Security , BV Tech , Prysmian",
+    "url": "https://infotechlead.com/analytics/tech-ma-deals-fortra-shinobi-security-bv-tech-prysmian-100479",
+    "domain": "infotechlead.com",
+    "when": "Dec 30 · 07:45z"
    },
    {
-    "title": "Buhera leaders push for accelerated district development",
-    "url": "https://newsday.co.zw/article/buhera-leaders-push-for-accelerated-district-development",
-    "domain": "newsday.co.zw",
-    "when": "Dec 29 · 11:15z"
+    "title": "SAMSUNG SDI Acquires Full Ownership Of StarPlus Energy",
+    "url": "https://www.rttnews.com/3726024/samsung-sdi-acquires-full-ownership-of-starplus-energy.aspx",
+    "domain": "rttnews.com",
+    "when": "Dec 30 · 12:45z"
    },
    {
-    "title": "Is Greece Europe Last Great Gas Exploration Frontier ? ",
-    "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
-    "domain": "oilprice.com",
-    "when": "Dec 29 · 01:00z"
-   },
-   {
-    "title": "Lao Huo Tang founder wins $100k claim against former friends over soup chain takeover",
-    "url": "https://www.asiaone.com:443/singapore/lao-huo-tang-founder-wins-100k-lawsuit-former-friends-soup-business-sham-hong-hei",
-    "domain": "asiaone.com",
-    "when": "Dec 29 · 05:15z"
-   },
-   {
-    "title": "What JELD - WEN Expects Next : 3 Things to Know",
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/28/what-jeld-wen-expects-next-3-things-to-know/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "when": "Dec 28 · 23:30z"
-   },
-   {
-    "title": "Editorial Staff - | American Banker",
-    "url": "https://www.americanbanker.com/author/editorial-staff",
-    "domain": "americanbanker.com",
-    "when": "Dec 29 · 06:15z"
-   },
-   {
-    "title": "  510 individuals give consent for 150 acres in Singur , 201 acres to be handed over to JSW for industrial project : CM Suvendu Adhikari",
-    "url": "https://news.webindia123.com/news/Articles/India/20261229/4538193.html",
-    "domain": "news.webindia123.com",
-    "when": "Dec 29 · 14:45z"
-   },
-   {
-    "title": "Prediction : This Will Be the Top - Performing Quantum Computing Stock in 2027 ( Hint : It Not IonQ ) ",
-    "url": "https://www.fool.com/investing/2026/12/29/prediction-this-will-be-the-top-performing-quantum-computing-stock-in-2027-hint-its-not-ionq/",
-    "domain": "fool.com",
-    "when": "Dec 29 · 15:30z"
-   },
-   {
-    "title": "Boom on paper , squeeze in pockets : How Kenya economy performed in 2026",
-    "url": "https://www.the-star.co.ke/news/2026-12-29-from-first-oil-to-debt-how-kenyas-economy-fared-in-2026",
-    "domain": "the-star.co.ke",
-    "when": "Dec 29 · 09:30z"
-   },
-   {
-    "title": "Wolters Kluwer N . V .: Wolters Kluwer completes acquisition of clinical decision support platform AgileMD",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70485710-wolters-kluwer-n-v-wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd-399.htm",
+    "title": "Nuvera Communications , Inc .: Nuvera Announces Strategy Updates and CEO Succession",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491600-nuvera-communications-inc-nuvera-announces-strategy-updates-and-ceo-succession-200.htm",
     "domain": "finanznachrichten.de",
-    "when": "Dec 29 · 18:45z"
+    "when": "Dec 30 · 15:00z"
    },
    {
-    "title": "EQS - PVR : Deutz AG : Release according to Article 40 , Section 1 of the WpHG [ the German Securities Trading Act ] with the objective of Europe - wide distribution | Company Announcement",
-    "url": "https://www.investegate.co.uk/announcement/eqs/deutz-ag--0e4k/eqs-pvr-deutz-ag-release-according-to-artic-/9944464",
+    "title": "Vodafone , Co - op Holdings ranked biggest institutional wealth holders in new index",
+    "url": "https://www.the-star.co.ke/business/markets/2026-12-30-vodafone-co-op-holdings-ranked-biggest-institutional-wealth-holders-in-new-index",
+    "domain": "the-star.co.ke",
+    "when": "Dec 30 · 09:00z"
+   },
+   {
+    "title": "Shockya Investigates HSBC : Its Bahamas Closure , Cayman and Bermuda Sales to Butterfield , and the Caribbean Separate Loss of Correspondent Banking",
+    "url": "https://www.shockya.com/news/2026/12/29/shockya-investigates-hsbc-its-bahamas-closure-cayman-and-bermuda-sales-to-butterfield-and-the-caribbeans-separate-loss-of-correspondent-banking/",
+    "domain": "shockya.com",
+    "when": "Dec 29 · 23:45z"
+   },
+   {
+    "title": "Lombard Bank in talks over option to buy back state fund 49 % stake",
+    "url": "https://timesofmalta.com/article/lombard-bank-talks-option-buy-back-state-fund-49-stake.1139251",
+    "domain": "timesofmalta.com",
+    "when": "Dec 30 · 19:00z"
+   },
+   {
+    "title": "What Should MNTN , Inc . Investors Know After 54 . 68 % Stock Drop ? The Law Offices of Frank R . Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+    "url": "https://www.prnewswire.com/news-releases/what-should-mntn-inc-investors-know-after-54-68-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302976516.html",
+    "domain": "prnewswire.com",
+    "when": "Dec 30 · 21:30z"
+   },
+   {
+    "title": "As Draymond Green traded to Washington Wizards following Klay Thompson departure , it end of a Golden State Warriors era",
+    "url": "https://www.tsn.ca/nba/article/as-green-traded-to-wizards-following-thompsons-departure-its-end-of-a-warriors-era/",
+    "domain": "tsn.ca",
+    "when": "Dec 30 · 17:00z"
+   },
+   {
+    "title": "West Bengal CM Suvendu Adhikari chairs high - level review meeting , issues directions to officials",
+    "url": "https://news.webindia123.com/news/Articles/India/20261230/4538729.html",
+    "domain": "news.webindia123.com",
+    "when": "Dec 30 · 18:30z"
+   },
+   {
+    "title": "Well - known Alabama company pushes into broader Southeast with acquisition",
+    "url": "https://www.al.com/news/birmingham/2026/12/well-known-alabama-company-pushes-into-broader-southeast-with-acquisition.html",
+    "domain": "al.com",
+    "when": "Dec 30 · 17:15z"
+   },
+   {
+    "title": "Genel Energy PLC : Settlement of the Acquisition Price and Permitted Dividend due to Scheme Shareholders | Company Announcement",
+    "url": "https://www.investegate.co.uk/announcement/eqs/genel-energy--genl/genel-energy-plc-settlement-of-the-acquisiti-/9948839",
     "domain": "investegate.co.uk",
-    "when": "Dec 28 · 22:15z"
+    "when": "Dec 30 · 13:45z"
+   },
+   {
+    "title": "TR - 1 : Notification of major holdings | Company Announcement",
+    "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+    "domain": "investegate.co.uk",
+    "when": "Dec 30 · 13:45z"
    }
   ]
  }
